@@ -102,8 +102,30 @@
         "end": 4
       },
       "normalised": "fino",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/finnaz-1",
+          "kind": "direct",
+          "basis": "reader",
+          "status": "proposed",
+          "matched_form": "fino",
+          "why": "wurda read (rune_key_form, candidate finnō)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "Sö 24 U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 1,
@@ -115,7 +137,7 @@
       },
       "normalised": "saligastiz",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     }
   ],
   "source": {

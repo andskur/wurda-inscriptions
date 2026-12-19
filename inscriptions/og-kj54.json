@@ -94,8 +94,30 @@
         "end": 6
       },
       "normalised": "braido",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/braidaz-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "braido",
+          "why": "wurda analyse (pack, Case=Acc|Gender=Fem|Number=Sing|Strength=Strong)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "Ög KJ54 $U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {

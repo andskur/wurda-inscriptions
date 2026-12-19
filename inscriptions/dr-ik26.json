@@ -103,7 +103,7 @@
       },
       "normalised": "tanulu",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 1,
@@ -114,8 +114,72 @@
         "end": 11
       },
       "normalised": "al",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/alana-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "al",
+          "why": "wurda analyse (pack, Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR IK26 U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/alana-2",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "al",
+          "why": "wurda analyse (pack, Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR IK26 U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/alaz-2",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "al",
+          "why": "wurda analyse (pack, Case=Voc|Number=Sing)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR IK26 U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 2,
@@ -126,8 +190,32 @@
         "end": 21
       },
       "normalised": "laukaz",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/laukaz-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "laukaz",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR IK26 U"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/laukaz",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/laukaz",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-1",
+              "term": "ᛚᚨᚢᚲᚨᛉ"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {
