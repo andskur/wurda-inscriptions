@@ -118,7 +118,7 @@
       },
       "normalised": "talijo",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 1,
@@ -130,7 +130,7 @@
       },
       "normalised": "gisaioj",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 2,
@@ -141,8 +141,30 @@
         "end": 30
       },
       "normalised": "wiliz",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/wiljana-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "wiliz",
+          "why": "wurda analyse (pack, Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR 206 $U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 3,
@@ -178,7 +200,7 @@
       },
       "normalised": "hleuno",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 6,
@@ -202,7 +224,7 @@
       },
       "normalised": "regu",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     }
   ],
   "source": {

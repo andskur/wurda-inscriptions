@@ -106,7 +106,7 @@
       },
       "normalised": "fahide",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 2,
@@ -117,8 +117,72 @@
         "end": 19
       },
       "normalised": "laþo",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/latho-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "laþo",
+          "why": "wurda analyse (pack, Case=Nom|Number=Sing)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR IK70 U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/latho-2",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "laþo",
+          "why": "wurda analyse (pack, Case=Acc|Number=Sing)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR IK70 U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/lathona-1",
+          "kind": "direct",
+          "basis": "reader",
+          "status": "proposed",
+          "matched_form": "laþo",
+          "why": "wurda read (rune_key_form, candidate laþō)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR IK70 U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 3,
@@ -130,7 +194,7 @@
       },
       "normalised": "þmhlsiiaeiaugrsþnbkeiaz",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     }
   ],
   "source": {

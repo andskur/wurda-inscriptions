@@ -101,8 +101,30 @@
         "end": 4
       },
       "normalised": "lamo",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/lamaz-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "lamo",
+          "why": "wurda analyse (pack, Case=Acc|Gender=Fem|Number=Sing|Strength=Strong)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR MS1995;322 U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 1,
@@ -114,7 +136,7 @@
       },
       "normalised": "talgida",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     }
   ],
   "source": {

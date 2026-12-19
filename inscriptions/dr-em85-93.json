@@ -93,8 +93,51 @@
         "end": 7
       },
       "normalised": "witro",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/witraz-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "witro",
+          "why": "wurda analyse (pack, Case=Acc|Gender=Fem|Number=Sing|Strength=Strong)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR EM85;93 $U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/witrona-1",
+          "kind": "direct",
+          "basis": "reader",
+          "status": "proposed",
+          "matched_form": "witro",
+          "why": "wurda read (rune_key_form, candidate witrō)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "DR EM85;93 $U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {

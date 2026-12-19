@@ -107,8 +107,51 @@
         "end": 3
       },
       "normalised": "hal",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/helana-1",
+          "kind": "direct",
+          "basis": "analyser",
+          "status": "proposed",
+          "matched_form": "hal",
+          "why": "wurda analyse (pack, Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "N KJ40 $U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda analyse",
+              "version": "0.1.1"
+            }
+          ]
+        },
+        {
+          "entry": "gem-pro/hellana-1",
+          "kind": "direct",
+          "basis": "reader",
+          "status": "proposed",
+          "matched_form": "hal",
+          "why": "wurda read (rune_key_form, candidate hall)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "N KJ40 $U"
+            },
+            {
+              "kind": "tool",
+              "tool": "wurda read",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 1,
@@ -120,7 +163,7 @@
       },
       "normalised": "maz",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 2,
@@ -132,7 +175,7 @@
       },
       "normalised": "ma",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 3,
@@ -144,7 +187,7 @@
       },
       "normalised": "una",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 4,
@@ -155,8 +198,32 @@
         "end": 24
       },
       "normalised": "alu",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/alu-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "alu",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "N KJ40 $U"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/alu",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/alu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-1",
+              "term": "ᚨᛚᚢ"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 5,
@@ -168,7 +235,7 @@
       },
       "normalised": "na",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 6,
@@ -179,8 +246,32 @@
         "end": 31
       },
       "normalised": "alu",
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "gem-pro/alu-1",
+          "kind": "direct",
+          "basis": "sources_agree",
+          "status": "accepted",
+          "matched_form": "alu",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "RUNTEXT",
+              "signum": "N KJ40 $U"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Reconstruction:Proto-Germanic/alu",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/alu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.10.01-1",
+              "term": "ᚨᛚᚢ"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 7,
@@ -192,7 +283,7 @@
       },
       "normalised": "nana",
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     }
   ],
   "source": {
