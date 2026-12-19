@@ -1,2 +1,65 @@
-# wurda-inscriptions
-Wurda Inscriptions Corpus (based on the Scandinavian Runic-text Database, ODbL 1.0 / DbCL 1.0)
+# Wurda Inscriptions Corpus
+
+The Wurda Inscriptions Corpus stores Scandinavian Elder Futhark (Proto-Norse
+period) runic inscription records and their links to stable Wurda lexicon
+entry IDs.
+
+This corpus is based on the Scandinavian Runic-text Database (Samnordisk
+runtextdatabas), Uppsala University:
+https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas
+(terms URL: http://www.nordiska.uu.se/forskn/samnord.htm). It is a modified,
+filtered subset with added lexicon links and is **not** the Scandinavian
+Runic-text Database itself.
+
+## Licences
+
+- **Database and contents** (`inscriptions/`, `reports/`): Open Data Commons
+  Open Database License (ODbL) 1.0 and Database Contents License (DbCL) 1.0.
+  See [LICENSE](LICENSE) and [ATTRIBUTION.md](ATTRIBUTION.md).
+- **Scripts** (`scripts/`): Mozilla Public License 2.0 (MPL-2.0). See
+  [LICENSE-MPL-2.0](LICENSE-MPL-2.0).
+- **Lexicon data separation**: The Proto-Germanic lexicon remains in
+  `wurda-lexicon-data` under CC BY-SA 4.0. This repository stores only links
+  from inscription tokens to lexicon IDs.
+
+## Scope and decisions
+
+- **Source**: Official Rundata 3.1 text files (`srd2014.zip`, updated
+  `2018-01-19`, SHA-256 pinned in [config/source.json](config/source.json)).
+  No other database and no hand-entered finds. Continental, Gothic, and
+  Anglo-Frisian finds are out of scope.
+- **Compounds**: Entry occurrences inside a compound or dithematic name count
+  as attested. Every link records `kind: "direct"` or `kind: "compound"` along
+  with the full carved/normalised inscription word.
+- **Acceptance policy**: Links where Wiktionary (unstarred Proto-Norse runic
+  descendant) and Rundata (normalised transliteration token) agree are accepted
+  automatically with `basis: "sources_agree"` and both sources cited. Every
+  other link is stored with `status: "proposed"` for maintainer review and is
+  never released into a pack until marked `reviewed` by an authorized reviewer
+  in [reviewers.yaml](reviewers.yaml).
+
+## Repository layout
+
+- [config/source.json](config/source.json): Pinned official Rundata 3.1
+  archive metadata, SHA-256 checksum, download date, and attribution wording.
+- [schemas/inscription.schema.json](schemas/inscription.schema.json): Draft
+  2020-12 JSON Schema for inscription records.
+- [schemas/reviewers.schema.json](schemas/reviewers.schema.json): Draft
+  2020-12 JSON Schema for `reviewers.yaml`.
+- [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for
+  `basis: "reviewed"` links.
+- `inscriptions/`: One JSON file per inscription (`<id>.json`).
+- `scripts/`: Deterministic validation, import, normalisation, and linking
+  scripts (MPL-2.0).
+- `reports/`: Import and linking reports (created by the importer and linker).
+
+## Validation
+
+Run schema validation and unit tests locally:
+
+```sh
+python3 scripts/validate.py
+python3 -m unittest discover -s scripts -p 'test_*.py'
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for ground rules.
