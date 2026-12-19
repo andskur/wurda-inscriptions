@@ -96,7 +96,34 @@
           "enum": ["proto_norse", "proto_norse_and_viking", "proto_norse_uncertain"]
         },
         "year_from": { "type": ["integer", "null"] },
-        "year_to": { "type": ["integer", "null"] }
+        "year_to": { "type": ["integer", "null"] },
+        "basis": { "type": ["string", "null"] }
+      }
+    },
+    "LetterId": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "variant", "status"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "variant": { "type": ["string", "null"] },
+        "status": {
+          "type": "string",
+          "enum": ["clear", "uncertain", "lost"]
+        }
+      }
+    },
+    "DamageSpan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "start", "end"],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": ["uncertain", "supplied", "lacuna", "unreadable"]
+        },
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 0 }
       }
     },
     "Line": {
@@ -105,7 +132,20 @@
       "required": ["index", "text"],
       "properties": {
         "index": { "type": "integer", "minimum": 0 },
-        "text": { "type": "string" }
+        "text": { "type": "string" },
+        "runes": { "type": ["string", "null"] },
+        "letter_ids": {
+          "type": ["array", "null"],
+          "items": { "$ref": "#/$defs/LetterId" }
+        },
+        "direction": {
+          "type": ["string", "null"],
+          "enum": [null, "ltr", "rtl", "boustrophedon"]
+        },
+        "damage": {
+          "type": ["array", "null"],
+          "items": { "$ref": "#/$defs/DamageSpan" }
+        }
       }
     },
     "Section": {
@@ -164,6 +204,7 @@
         },
         "language_label": { "type": "string", "minLength": 1 },
         "text": { "type": "string", "minLength": 1 },
+        "scholar": { "type": ["string", "null"] },
         "source": { "$ref": "#/$defs/ReadingSource" }
       }
     },

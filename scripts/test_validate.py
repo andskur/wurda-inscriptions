@@ -94,6 +94,12 @@ class ValidateTests(unittest.TestCase):
             errs = validate.validate_repo(root)
             self.assertTrue(any("unknown reviewer" in e for e in errs), errs)
 
+    def test_empty_reviewers_file_passes(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = _copy_minimal_repo(pathlib.Path(tmp))
+            (root / "reviewers.yaml").write_text("reviewers: {}\n", encoding="utf-8")
+            self.assertEqual(validate.validate_repo(root), [])
+
     def test_non_reviewed_cannot_carry_by_or_date(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = _copy_minimal_repo(pathlib.Path(tmp))
@@ -108,7 +114,7 @@ class ValidateTests(unittest.TestCase):
                     "basis": "sources_agree",
                     "status": "accepted",
                     "matched_form": "harja",
-                    "by": "andskur",
+                    "by": "reviewer1",
                     "date": "2026-12-19",
                     "sources": [
                         {
