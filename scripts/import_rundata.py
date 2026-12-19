@@ -19,8 +19,6 @@ import sys
 import zipfile
 from typing import Any
 
-import xlrd
-
 import normalise as norm
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -428,6 +426,8 @@ def import_archive(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> dict[st
         "url": source_cfg["official_url"],
         "licence": source_cfg["licence"],
     }
+
+    import xlrd  # lazy import so helper unit tests run without xlrd
 
     with zipfile.ZipFile(io.BytesIO(raw)) as zf:
         wb = xlrd.open_workbook(file_contents=zf.read("RUNDATA.xls"))
