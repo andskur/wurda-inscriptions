@@ -18,6 +18,7 @@ REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 def _copy_minimal_repo(dst: pathlib.Path) -> pathlib.Path:
     shutil.copytree(REPO_ROOT / "schemas", dst / "schemas")
     shutil.copytree(REPO_ROOT / "config", dst / "config")
+    shutil.copytree(REPO_ROOT / "data", dst / "data")
     shutil.copy(REPO_ROOT / "reviewers.yaml", dst / "reviewers.yaml")
     (dst / "inscriptions").mkdir(parents=True, exist_ok=True)
     shutil.copy(REPO_ROOT / "inscriptions" / "dr-207.json", dst / "inscriptions" / "dr-207.json")

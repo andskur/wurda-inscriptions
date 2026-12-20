@@ -12,6 +12,8 @@ from typing import Any
 import yaml
 from jsonschema import Draft202012Validator
 
+import import_rundata as imp
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
@@ -50,6 +52,16 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
     expected_sha = source_meta.get("sha256")
     if not isinstance(expected_sha, str) or len(expected_sha) != 64:
         errors.append(f"{source_path}: sha256 must be a 64-character lowercase hex string")
+
+    vocab_path = root / "data" / "vocabulary-sv-en.tsv"
+    vocab: dict[tuple[str, str], str] = {}
+    if not vocab_path.is_file():
+        errors.append(f"{vocab_path}: missing vocabulary table")
+    else:
+        try:
+            vocab = imp.load_vocabulary(vocab_path)
+        except ValueError as exc:
+            errors.append(str(exc))
 
     inscriptions_dir = root / "inscriptions"
     files = sorted(inscriptions_dir.glob("*.json")) if inscriptions_dir.is_dir() else []
@@ -91,6 +103,31 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
             errors.append(
                 f"{path}: source.sha256 '{data['source']['sha256']}' != config/source.json '{expected_sha}'"
             )
+
+        obj = data["object"]
+        for category, raw_key, sv_key, en_key in (
+            ("object_type", "type", "object_type_sv", "object_type_en"),
+            ("material_type", "material_type", "material_type_sv", "material_type_en"),
+            ("material", "material", "material_sv", "material_en"),
+        ):
+            raw_val = obj[raw_key]
+            sv_val = obj[sv_key]
+            en_val = obj[en_key]
+            if sv_val != raw_val:
+                errors.append(f"{path}: object.{sv_key} ({sv_val!r}) != object.{raw_key} ({raw_val!r})")
+            if raw_val is None:
+                if en_val is not None:
+                    errors.append(f"{path}: object.{en_key} must be null when object.{raw_key} is null")
+            elif vocab:
+                expected_en = vocab.get((category, raw_val))
+                if expected_en is None:
+                    errors.append(
+                        f"{path}: object.{raw_key} {raw_val!r} missing from data/vocabulary-sv-en.tsv ({category})"
+                    )
+                elif en_val != expected_en:
+                    errors.append(
+                        f"{path}: object.{en_key} ({en_val!r}) != vocabulary translation ({expected_en!r})"
+                    )
 
         translit_bytes = data["inscription"]["transliteration"].encode("utf-8")
         section_labels = {s["label"] for s in data["inscription"]["sections"]}

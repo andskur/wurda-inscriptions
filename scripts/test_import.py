@@ -92,6 +92,16 @@ class ImportHelpersTests(unittest.TestCase):
             s, e = tok["span"]["start"], tok["span"]["end"]
             self.assertEqual(tx_bytes[s:e].decode("utf-8"), tok["raw"])
 
+    def test_vocabulary_helpers(self) -> None:
+        vocab = imp.load_vocabulary()
+        self.assertEqual(imp.translate_vocab(vocab, "object_type", "kam"), "comb")
+        self.assertEqual(imp.translate_vocab(vocab, "object_type", "runsten"), "runestone")
+        self.assertEqual(imp.translate_vocab(vocab, "object_type", "ask"), "box")
+        self.assertEqual(imp.translate_vocab(vocab, "material", "ask"), "ash")
+        self.assertIsNone(imp.translate_vocab(vocab, "material", None))
+        with self.assertRaises(KeyError):
+            imp.translate_vocab(vocab, "object_type", "okänd_sak")
+
 
 if __name__ == "__main__":
     unittest.main()

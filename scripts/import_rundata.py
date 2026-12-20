@@ -22,6 +22,8 @@ from typing import Any
 import normalise as norm
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+VOCAB_PATH = ROOT / "data" / "vocabulary-sv-en.tsv"
+VOCAB_CATEGORIES = ("object_type", "material_type", "material")
 
 SEC_RE = re.compile(r"§([A-Z]+)")
 SEP_ONLY = set("·:×¤'+÷¶")
@@ -283,6 +285,101 @@ def clean_opt(val: Any) -> str | None:
     return s if s else None
 
 
+def load_vocabulary(vocab_path: pathlib.Path = VOCAB_PATH) -> dict[tuple[str, str], str]:
+    """Load the reviewed Swedish-to-English vocabulary TSV keyed by `(category, sv)`."""
+    vocab: dict[tuple[str, str], str] = {}
+    saw_header = False
+    for lineno, raw_line in enumerate(vocab_path.read_text(encoding="utf-8").splitlines(), start=1):
+        line = raw_line.strip("\n\r")
+        if not line or line.startswith("#"):
+            continue
+        if not saw_header:
+            if line != "category\tsv\ten":
+                raise ValueError(
+                    f"{vocab_path}:{lineno}: expected header 'category\\tsv\\ten', got {line!r}"
+                )
+            saw_header = True
+            continue
+        parts = line.split("\t")
+        if len(parts) != 3:
+            raise ValueError(f"{vocab_path}:{lineno}: expected 3 tab-separated columns, got {len(parts)}")
+        category, sv, en = parts
+        if category not in VOCAB_CATEGORIES:
+            raise ValueError(f"{vocab_path}:{lineno}: invalid category {category!r}")
+        if not sv or not en or sv != sv.strip() or en != en.strip():
+            raise ValueError(f"{vocab_path}:{lineno}: empty or padded term {parts!r}")
+        key = (category, sv)
+        if key in vocab:
+            raise ValueError(f"{vocab_path}:{lineno}: duplicate vocabulary entry {key!r}")
+        vocab[key] = en
+    if not saw_header:
+        raise ValueError(f"{vocab_path}: missing header row")
+    return vocab
+
+
+def translate_vocab(
+    vocab: dict[tuple[str, str], str],
+    category: str,
+    value: str | None,
+) -> str | None:
+    """Translate a Swedish object or material value using `vocab`; raise if missing."""
+    if value is None:
+        return None
+    key = (category, value)
+    if key not in vocab:
+        raise KeyError(f"missing vocabulary translation for category={category!r} sv={value!r}")
+    return vocab[key]
+
+
+def build_object_fields(
+    vocab: dict[tuple[str, str], str],
+    obj_type: str | None,
+    mat_type: str | None,
+    material: str | None,
+) -> dict[str, str | None]:
+    """Return verbatim and bilingual object/material metadata fields."""
+    return {
+        "type": obj_type,
+        "object_type_sv": obj_type,
+        "object_type_en": translate_vocab(vocab, "object_type", obj_type),
+        "material_type": mat_type,
+        "material_type_sv": mat_type,
+        "material_type_en": translate_vocab(vocab, "material_type", mat_type),
+        "material": material,
+        "material_sv": material,
+        "material_en": translate_vocab(vocab, "material", material),
+    }
+
+
+def apply_vocabulary_to_corpus(root: pathlib.Path = ROOT) -> int:
+    """Update only object/material `*_sv` and `*_en` fields in place without touching links."""
+    vocab = load_vocabulary(root / "data" / "vocabulary-sv-en.tsv")
+    inscriptions_dir = root / "inscriptions"
+    count = 0
+    for path in sorted(inscriptions_dir.glob("*.json")):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        obj = record["object"]
+        bilingual = build_object_fields(
+            vocab,
+            obj["type"],
+            obj["material_type"],
+            obj["material"],
+        )
+        new_obj = {
+            **bilingual,
+            "find_place": obj["find_place"],
+            "current_location": obj["current_location"],
+            "lost": obj["lost"],
+        }
+        record["object"] = new_obj
+        path.write_text(
+            json.dumps(record, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        count += 1
+    return count
+
+
 def strip_signum_prefix(line: str, signum: str) -> str:
     if not line.startswith(signum):
         raise ValueError(f"line {line!r} does not start with signum {signum!r}")
@@ -409,6 +506,7 @@ def format_import_report(
 
 def import_archive(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> dict[str, Any]:
     source_cfg = json.loads((root / "config" / "source.json").read_text(encoding="utf-8"))
+    vocab = load_vocabulary(root / "data" / "vocabulary-sv-en.tsv")
     raw = zip_path.read_bytes()
     actual_sha = hashlib.sha256(raw).hexdigest()
     expected_sha = source_cfg["sha256"]
@@ -508,9 +606,12 @@ def import_archive(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> dict[st
                 sig,
             ),
             "object": {
-                "type": clean_opt(row["Föremål"]),
-                "material_type": clean_opt(row["Materialtyp"]),
-                "material": clean_opt(row["Material"]),
+                **build_object_fields(
+                    vocab,
+                    clean_opt(row["Föremål"]),
+                    clean_opt(row["Materialtyp"]),
+                    clean_opt(row["Material"]),
+                ),
                 "find_place": {
                     "place": clean_opt(row["Plats"]),
                     "parish": clean_opt(row["Socken"]),
@@ -573,9 +674,20 @@ def import_archive(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> dict[st
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("archive", type=pathlib.Path, help="Path to srd2014.zip")
+    parser.add_argument("archive", nargs="?", type=pathlib.Path, help="Path to srd2014.zip")
     parser.add_argument("--root", type=pathlib.Path, default=ROOT, help="Repository root")
+    parser.add_argument(
+        "--apply-vocabulary",
+        action="store_true",
+        help="Add *_sv and *_en object/material fields in place without modifying tokens or links",
+    )
     args = parser.parse_args(argv)
+    if args.apply_vocabulary:
+        updated = apply_vocabulary_to_corpus(args.root)
+        print(json.dumps({"updated": updated}, indent=2, sort_keys=True))
+        return 0
+    if args.archive is None:
+        parser.error("archive path is required unless --apply-vocabulary is passed")
     summary = import_archive(args.archive, args.root)
     print(json.dumps(summary, indent=2, sort_keys=True))
     return 0

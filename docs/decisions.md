@@ -34,3 +34,21 @@ maintainer or a contributor with explicit consent. Any link with
 `basis: "reviewed"` must reference a key present in `reviewers.yaml`, so no
 reviewed link can be validated or released until the reviewer registry contains
 an approved entry.
+
+## Swedish-to-English object and material vocabulary
+
+Rundata 3.1 stores `Föremål`, `Materialtyp`, and `Material` in Swedish.
+`data/vocabulary-sv-en.tsv` maps every non-null corpus value across the three
+categories (`object_type`, `material_type`, and `material`) to its plain
+English dictionary translation. Compound phrases stay structured
+(`fragment av X` becomes `fragment of X`, and `C-typ` becomes `C-type`).
+Translations are written independently from standard Swedish dictionaries and
+are not copied from third-party websites or modified copies of Rundata.
+
+Keying by `(category, sv)` disambiguates homonyms such as `ask` (`box` as an
+`object_type` and `ash` as a wood `material`). Each inscription JSON keeps
+`type`, `material_type`, and `material` verbatim alongside the additive
+`object_type_sv`, `object_type_en`, `material_type_sv`, `material_type_en`,
+`material_sv`, and `material_en` fields. Both `scripts/import_rundata.py` and
+`scripts/validate.py` enforce complete coverage so an untranslated term fails
+validation immediately.
