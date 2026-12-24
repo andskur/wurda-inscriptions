@@ -128,11 +128,13 @@ VOWEL_SOUNDS = frozenset({"a", "ɛ", "e", "i", "o", "u", "y", "ø", "ɔ"})
 def _render_with_toggles(
     segs: list[tuple[str, str]],
     *,
+    ok_variant: str | None = None,
     ei_i: bool = False,
     ey_u: bool = False,
     nasal_velar_written: bool = False,
     nasal_nonvelar_omitted: bool = False,
     o_ass: bool = False,
+    o_ogonek_variant: str | None = None,
     r_yr: bool = False,
 ) -> str:
     """Apply the Younger Futhark orthography rules matching `wurda-alphabet`."""
@@ -143,8 +145,18 @@ def _render_with_toggles(
             continue
         dedup.append((snd, feat))
 
-    # Stage cluster: z -> t s
+    has_explicit_yr = any(snd == "ʀ" for snd, _ in dedup)
+
+    # Stage cluster: whole-word ok -> auk (variants: uk, ok)
     clust: list[tuple[str, str]] = []
+    if len(dedup) == 2 and dedup[0][0] == "o" and dedup[1][0] == "k":
+        if ok_variant == "uk":
+            return "uk"
+        if ok_variant == "ok":
+            return "ok"
+        return "auk"
+
+    # Stage cluster: z -> t s
     for snd, feat in dedup:
         if snd == "z":
             clust.append(("t", "oral"))
@@ -152,18 +164,26 @@ def _render_with_toggles(
         else:
             clust.append((snd, feat))
 
+    # Stage cluster: word-final r (when word has no explicit ʀ)
+    after_r: list[tuple[str, str]] = []
+    for idx, (snd, feat) in enumerate(clust):
+        if snd == "r" and idx > 0 and idx == len(clust) - 1 and not has_explicit_yr:
+            after_r.append(("R" if r_yr else "r", "lit"))
+        else:
+            after_r.append((snd, feat))
+
     # Stage cluster: ei / ey diphthongs (left-to-right non-overlapping)
     after_diph: list[tuple[str, str]] = []
     i = 0
-    while i < len(clust):
-        if i + 1 < len(clust) and clust[i][0] == "e" and clust[i + 1][0] == "i":
+    while i < len(after_r):
+        if i + 1 < len(after_r) and after_r[i][0] == "e" and after_r[i + 1][0] == "i":
             if ei_i:
                 after_diph.append(("i", "lit"))
             else:
                 after_diph.append(("a", "lit"))
                 after_diph.append(("i", "lit"))
             i += 2
-        elif i + 1 < len(clust) and clust[i][0] == "e" and clust[i + 1][0] == "y":
+        elif i + 1 < len(after_r) and after_r[i][0] == "e" and after_r[i + 1][0] == "y":
             if ey_u:
                 after_diph.append(("u", "lit"))
             else:
@@ -171,7 +191,7 @@ def _render_with_toggles(
                 after_diph.append(("u", "lit"))
             i += 2
         else:
-            after_diph.append(clust[i])
+            after_diph.append(after_r[i])
             i += 1
 
     # Stage cluster: nasals before stops
@@ -189,16 +209,23 @@ def _render_with_toggles(
 
     # Stage letter: map to standard Younger Futhark transliteration
     out: list[str] = []
-    for idx, (snd, feat) in enumerate(after_nas):
+    for snd, feat in after_nas:
         if feat == "lit":
             out.append(snd)
         elif snd == "a" and feat == "nasal":
             out.append("o")
         elif snd == "o":
             out.append("o" if o_ass else "u")
+        elif snd == "ɔ":
+            if o_ogonek_variant == "o":
+                out.append("o")
+            elif o_ogonek_variant == "u":
+                out.append("u")
+            else:
+                out.append("a")
         elif snd in ("a", "ɛ"):
             out.append("a")
-        elif snd in ("u", "y", "ø", "ɔ", "w"):
+        elif snd in ("u", "y", "ø", "w"):
             out.append("u")
         elif snd in ("i", "e", "j"):
             out.append("i")
@@ -213,10 +240,7 @@ def _render_with_toggles(
         elif snd == "x":
             out.append("h")
         elif snd == "r":
-            if idx > 0 and r_yr:
-                out.append("R")
-            else:
-                out.append("r")
+            out.append("r")
         elif snd == "ʀ":
             out.append("R")
         else:
@@ -228,28 +252,35 @@ def write_younger_futhark(word: str, max_alternatives: int = 16) -> tuple[str, l
     """Return `(main_translit, alternative_translits)` matching `wurda-alphabet` rules."""
     segs = _segment_old_norse(word)
     main = _render_with_toggles(segs)
-    toggle_keys = [
-        "ei_i",
-        "ey_u",
-        "nasal_velar_written",
-        "nasal_nonvelar_omitted",
-        "o_ass",
-        "r_yr",
+    # Each entry is (replaces_group, kwargs) matching `writer.rs` generate_alternatives.
+    choices: list[tuple[str, dict[str, Any]]] = [
+        ("ok", {"ok_variant": "uk"}),
+        ("ok", {"ok_variant": "ok"}),
+        ("r", {"r_yr": True}),
+        ("ei", {"ei_i": True}),
+        ("ey", {"ey_u": True}),
+        ("nv", {"nasal_velar_written": True}),
+        ("nnv", {"nasal_nonvelar_omitted": True}),
+        ("o", {"o_ass": True}),
+        ("og", {"o_ogonek_variant": "o"}),
+        ("og", {"o_ogonek_variant": "u"}),
     ]
     seen = {main}
     alts: list[str] = []
-    # Single toggles, then pairs (matching Alphabet::write).
-    for k in toggle_keys:
+    for _, kw in choices:
         if len(alts) >= max_alternatives:
             break
-        cand = _render_with_toggles(segs, **{k: True})
+        cand = _render_with_toggles(segs, **kw)
         if cand not in seen:
             seen.add(cand)
             alts.append(cand)
-    for k1, k2 in itertools.combinations(toggle_keys, 2):
+    for (g1, kw1), (g2, kw2) in itertools.combinations(choices, 2):
+        if g1 == g2:
+            continue
         if len(alts) >= max_alternatives:
             break
-        cand = _render_with_toggles(segs, **{k1: True, k2: True})
+        merged = {**kw1, **kw2}
+        cand = _render_with_toggles(segs, **merged)
         if cand not in seen:
             seen.add(cand)
             alts.append(cand)
@@ -257,9 +288,14 @@ def write_younger_futhark(word: str, max_alternatives: int = 16) -> tuple[str, l
 
 
 def _trial_all_nasal_omitted(word: str) -> str:
-    """Original trial rule baseline (all m/n before stops omitted, no o-ass variant)."""
+    """Original stage-1 trial rule baseline (all m/n before stops omitted, ǫ -> u, ok -> uk)."""
     segs = _segment_old_norse(word)
-    return _render_with_toggles(segs, nasal_nonvelar_omitted=True)
+    return _render_with_toggles(
+        segs,
+        ok_variant="uk",
+        o_ogonek_variant="u",
+        nasal_nonvelar_omitted=True,
+    )
 
 
 def evaluate_archive(
@@ -515,9 +551,9 @@ def format_report(data: dict[str, Any]) -> str:
         "",
         "| Rule set | Comparison | Exact match | With alternatives |",
         "| --- | --- | ---: | ---: |",
-        f"| Current rules (split nasal-stop, `o-ass` variant) | `r` and `R` merged | {data['exact_merged']:,} / {data['total_tokens']:,} ({100*data['exact_merged']/n:.2f}%) | {data['alt_merged']:,} / {data['total_tokens']:,} ({100*data['alt_merged']/n:.2f}%) |",
-        f"| Current rules (split nasal-stop, `o-ass` variant) | strict `r` vs `R` | {data['exact_strict']:,} / {data['total_tokens']:,} ({100*data['exact_strict']/n:.2f}%) | {data['alt_strict']:,} / {data['total_tokens']:,} ({100*data['alt_strict']/n:.2f}%) |",
-        f"| Trial baseline (all nasal-stop omitted) | `r` and `R` merged | {data['trial_exact_merged']:,} / {data['total_tokens']:,} ({100*data['trial_exact_merged']/n:.2f}%) | - |",
+        f"| Current rules (split nasal-stop, `ǫ -> a`, word-final `R`, `ok -> auk`) | `r` and `R` merged | {data['exact_merged']:,} / {data['total_tokens']:,} ({100*data['exact_merged']/n:.2f}%) | {data['alt_merged']:,} / {data['total_tokens']:,} ({100*data['alt_merged']/n:.2f}%) |",
+        f"| Current rules (split nasal-stop, `ǫ -> a`, word-final `R`, `ok -> auk`) | strict `r` vs `R` | {data['exact_strict']:,} / {data['total_tokens']:,} ({100*data['exact_strict']/n:.2f}%) | {data['alt_strict']:,} / {data['total_tokens']:,} ({100*data['alt_strict']/n:.2f}%) |",
+        f"| Trial baseline (all nasal-stop omitted, `ǫ -> u`, `ok -> uk`) | `r` and `R` merged | {data['trial_exact_merged']:,} / {data['total_tokens']:,} ({100*data['trial_exact_merged']/n:.2f}%) | - |",
         "",
         "## Key letter checks in Viking Age `RUNTEXT`",
         "",
@@ -528,7 +564,7 @@ def format_report(data: dict[str, Any]) -> str:
         "",
         "## Top 30 mismatches (with `r` and `R` merged, after alternatives)",
         "",
-        "Many top differences reflect genuine Viking Age East/West Norse lexical or dialect variation (for example `ok` written `auk`, `eptir` written `iftiR`/`aftiR`, `sinn` vs `sin`), not rule defects.",
+        "Many top differences reflect genuine Viking Age East/West Norse lexical or dialect variation (for example `eptir` written `iftiR`/`aftiR`, `reisti` vs `risþi`, `sinn` vs `sin`), not rule defects.",
         "",
         "| FVN word | Rule prediction | Attested `RUNTEXT` | Count |",
         "| --- | --- | --- | ---: |",

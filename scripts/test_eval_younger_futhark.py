@@ -22,7 +22,13 @@ class EvalYoungerFutharkTests(unittest.TestCase):
 
         main, alts = eyf.write_younger_futhark("Haraldr")
         self.assertEqual(main, "haraltr")
-        self.assertIn("haRaltR", alts)
+        self.assertIn("haraltR", alts)
+        self.assertNotIn("haRaltR", alts)
+
+        main, alts = eyf.write_younger_futhark("ok")
+        self.assertEqual(main, "auk")
+        self.assertIn("uk", alts)
+        self.assertIn("ok", alts)
 
         main, _ = eyf.write_younger_futhark("þegn")
         self.assertEqual(main, "þikn")
@@ -43,18 +49,31 @@ class EvalYoungerFutharkTests(unittest.TestCase):
         self.assertEqual(main, "runaR")
         self.assertNotIn("RunaR", alts)
 
-        self.assertEqual(eyf.write_younger_futhark("ǫnd")[0], "unt")
-        self.assertEqual(eyf.write_younger_futhark("önd")[0], "unt")
-        self.assertIn("ut", eyf.write_younger_futhark("ǫnd")[1])
+        self.assertEqual(eyf.write_younger_futhark("ǫnd")[0], "ant")
+        self.assertEqual(eyf.write_younger_futhark("önd")[0], "ant")
+        self.assertIn("at", eyf.write_younger_futhark("ǫnd")[1])
+        self.assertIn("ont", eyf.write_younger_futhark("ǫnd")[1])
+        self.assertIn("unt", eyf.write_younger_futhark("ǫnd")[1])
         self.assertEqual(eyf.write_younger_futhark("ą")[0], "o")
         self.assertEqual(eyf.write_younger_futhark("x")[0], "ks")
         self.assertEqual(eyf.write_younger_futhark("z")[0], "ts")
         self.assertEqual(eyf.write_younger_futhark("ey")[0], "au")
         self.assertIn("u", eyf.write_younger_futhark("ey")[1])
-        # Consecutive vowels do not collapse as consonant geminates.
+        # Consecutive vowels do not collapse as consonant geminates, and non-final r stays r.
         main, alts = eyf.write_younger_futhark("vráa")
         self.assertEqual(main, "uraa")
-        self.assertIn("uRaa", alts)
+        self.assertNotIn("uRaa", alts)
+        main, alts = eyf.write_younger_futhark("armr")
+        self.assertEqual(main, "armr")
+        self.assertIn("armR", alts)
+        self.assertNotIn("aRmR", alts)
+        main, alts = eyf.write_younger_futhark("bróðir")
+        self.assertEqual(main, "bruþir")
+        self.assertIn("bruþiR", alts)
+        self.assertNotIn("bRuþiR", alts)
+        main, alts = eyf.write_younger_futhark("þriʀ")
+        self.assertEqual(main, "þriR")
+        self.assertEqual(alts, [])
 
     def test_token_cleaning_and_sha_check(self) -> None:
         self.assertEqual(
