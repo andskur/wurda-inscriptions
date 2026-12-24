@@ -26,7 +26,7 @@ Based on the Scandinavian Runic-text Database, Uppsala University (ODbL),
 - Records naming `stavlösa` in `Runtyper`: **16**
 - Aligned pure 16-rune token pairs evaluated: **8,212**
 - Distinct normalised FVN words evaluated: **1,354**
-- Prediction source: **wurda-alphabet engine (e8298942741448c14daa81b5c08504099072a26b)**
+- Prediction source: **wurda-alphabet engine (cbec3c25124cc79414ee3fa4af3486e695cdb2ae)**
 - Engine/Python parity check: **1,354** words checked, **0** mismatches
 
 Note: Rundata names the rune variant for only a small fraction of Viking Age records. Do not use these counts to claim how common a variant was.
@@ -35,9 +35,9 @@ Note: Rundata names the rune variant for only a small fraction of Viking Age rec
 
 | Rule set | Comparison | Exact match | With alternatives |
 | --- | --- | ---: | ---: |
-| Current rules (split nasal-stop, `o-ass` variant) | `r` and `R` merged | 3,986 / 8,212 (48.54%) | 4,640 / 8,212 (56.50%) |
-| Current rules (split nasal-stop, `o-ass` variant) | strict `r` vs `R` | 3,754 / 8,212 (45.71%) | 4,593 / 8,212 (55.93%) |
-| Trial baseline (all nasal-stop omitted) | `r` and `R` merged | 3,935 / 8,212 (47.92%) | - |
+| Current rules (split nasal-stop, `ǫ -> a`, word-final `R`, `ok -> auk`) | `r` and `R` merged | 4,583 / 8,212 (55.81%) | 5,487 / 8,212 (66.82%) |
+| Current rules (split nasal-stop, `ǫ -> a`, word-final `R`, `ok -> auk`) | strict `r` vs `R` | 4,348 / 8,212 (52.95%) | 5,462 / 8,212 (66.51%) |
+| Trial baseline (all nasal-stop omitted, `ǫ -> u`, `ok -> uk`) | `r` and `R` merged | 3,935 / 8,212 (47.92%) | - |
 
 ## Key letter checks in Viking Age `RUNTEXT`
 
@@ -48,16 +48,13 @@ Note: Rundata names the rune variant for only a small fraction of Viking Age rec
 
 ## Top 30 mismatches (with `r` and `R` merged, after alternatives)
 
-Many top differences reflect genuine Viking Age East/West Norse lexical or dialect variation (for example `ok` written `auk`, `eptir` written `iftiR`/`aftiR`, `sinn` vs `sin`), not rule defects.
+Many top differences reflect genuine Viking Age East/West Norse lexical or dialect variation (for example `eptir` written `iftiR`/`aftiR`, `reisti` vs `risþi`, `sinn` vs `sin`), not rule defects.
 
 | FVN word | Rule prediction | Attested `RUNTEXT` | Count |
 | --- | --- | --- | ---: |
-| `ok` | `uk` | `auk` | 402 |
-| `fǫður` | `fuþur` | `faþur` | 236 |
 | `eptir` | `ibtir` | `iftiR` | 111 |
 | `eptir` | `ibtir` | `aftiR` | 49 |
 | `reisti` | `raisti` | `risþi` | 42 |
-| `ǫnd` | `unt` | `ant` | 38 |
 | `setti` | `siti` | `sati` | 29 |
 | `þenna` | `þina` | `þansi` | 29 |
 | `á` | `a` | `on` | 23 |
@@ -67,14 +64,12 @@ Many top differences reflect genuine Viking Age East/West Norse lexical or diale
 | `gerði` | `kirþi` | `karþi` | 20 |
 | `gera` | `kira` | `kiara` | 20 |
 | `sonr` | `sunr` | `sun` | 18 |
-| `bjǫrn` | `biurn` | `biarn` | 18 |
 | `brú` | `bru` | `bro` | 18 |
 | `þenna` | `þina` | `þino` | 18 |
 | `ept` | `ibt` | `aft` | 17 |
-| `ok` | `uk` | `ak` | 17 |
+| `ok` | `auk` | `ak` | 17 |
 | `eptir` | `ibtir` | `aftir` | 17 |
 | `eptir` | `ibtir` | `iftR` | 15 |
-| `hǫggva` | `hukua` | `hakua` | 15 |
 | `þenna` | `þina` | `þana` | 15 |
 | `á` | `a` | `o` | 15 |
 | `sá` | `sa` | `saR` | 15 |
@@ -82,6 +77,11 @@ Many top differences reflect genuine Viking Age East/West Norse lexical or diale
 | `kuml` | `kuml` | `kubl` | 14 |
 | `var` | `uar` | `uas` | 14 |
 | `eptir` | `ibtir` | `iftir` | 13 |
+| `fǫður` | `faþur` | `sin` | 12 |
+| `þenna` | `þina` | `þasi` | 12 |
+| `eptir` | `ibtir` | `abtiR` | 12 |
+| `bónda` | `bunta` | `boanta` | 11 |
+| `er` | `ir` | `is` | 11 |
 
 ## Selected golden test inscriptions
 
