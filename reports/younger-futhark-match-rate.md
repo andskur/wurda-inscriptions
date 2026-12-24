@@ -25,6 +25,9 @@ Based on the Scandinavian Runic-text Database, Uppsala University (ODbL),
 - Records naming `långkvist` in `Runtyper`: **35**
 - Records naming `stavlösa` in `Runtyper`: **16**
 - Aligned pure 16-rune token pairs evaluated: **8,212**
+- Distinct normalised FVN words evaluated: **1,354**
+- Prediction source: **wurda-alphabet engine (e8298942741448c14daa81b5c08504099072a26b)**
+- Engine/Python parity check: **1,354** words checked, **0** mismatches
 
 Note: Rundata names the rune variant for only a small fraction of Viking Age records. Do not use these counts to claim how common a variant was.
 
@@ -32,9 +35,9 @@ Note: Rundata names the rune variant for only a small fraction of Viking Age rec
 
 | Rule set | Comparison | Exact match | With alternatives |
 | --- | --- | ---: | ---: |
-| Current rules (split nasal-stop, `o-ass` variant) | `r` and `R` merged | 3,987 / 8,212 (48.55%) | 4,641 / 8,212 (56.51%) |
-| Current rules (split nasal-stop, `o-ass` variant) | strict `r` vs `R` | 3,755 / 8,212 (45.73%) | 4,594 / 8,212 (55.94%) |
-| Trial baseline (all nasal-stop omitted) | `r` and `R` merged | 3,936 / 8,212 (47.93%) | - |
+| Current rules (split nasal-stop, `o-ass` variant) | `r` and `R` merged | 3,986 / 8,212 (48.54%) | 4,640 / 8,212 (56.50%) |
+| Current rules (split nasal-stop, `o-ass` variant) | strict `r` vs `R` | 3,754 / 8,212 (45.71%) | 4,593 / 8,212 (55.93%) |
+| Trial baseline (all nasal-stop omitted) | `r` and `R` merged | 3,935 / 8,212 (47.92%) | - |
 
 ## Key letter checks in Viking Age `RUNTEXT`
 

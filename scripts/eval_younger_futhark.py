@@ -122,6 +122,9 @@ def _segment_old_norse(word: str) -> list[tuple[str, str]]:
     return segs
 
 
+VOWEL_SOUNDS = frozenset({"a", "ɛ", "e", "i", "o", "u", "y", "ø", "ɔ"})
+
+
 def _render_with_toggles(
     segs: list[tuple[str, str]],
     *,
@@ -133,10 +136,10 @@ def _render_with_toggles(
     r_yr: bool = False,
 ) -> str:
     """Apply the Younger Futhark orthography rules matching `wurda-alphabet`."""
-    # Collapse consecutive identical sounds (non.gemination + yf.geminate).
+    # Collapse consecutive identical consonants (non.gemination + yf.geminate); vowels never geminate.
     dedup: list[tuple[str, str]] = []
     for snd, feat in segs:
-        if dedup and dedup[-1] == (snd, feat):
+        if snd not in VOWEL_SOUNDS and dedup and dedup[-1] == (snd, feat):
             continue
         dedup.append((snd, feat))
 
@@ -259,7 +262,13 @@ def _trial_all_nasal_omitted(word: str) -> str:
     return _render_with_toggles(segs, nasal_nonvelar_omitted=True)
 
 
-def evaluate_archive(zip_path: pathlib.Path, source_cfg: dict[str, Any]) -> dict[str, Any]:
+def evaluate_archive(
+    zip_path: pathlib.Path,
+    source_cfg: dict[str, Any],
+    *,
+    engine_predictions: dict[str, dict[str, Any]] | None = None,
+    engine_rev: str | None = None,
+) -> dict[str, Any]:
     """Evaluate all clearly read Viking Age word pairs in `srd2014.zip`."""
     raw = zip_path.read_bytes()
     actual_sha = hashlib.sha256(raw).hexdigest()
@@ -304,6 +313,9 @@ def evaluate_archive(zip_path: pathlib.Path, source_cfg: dict[str, Any]) -> dict
     init_r = 0
     init_R = 0
     golden_meta: list[dict[str, str]] = []
+    unique_fvn_words: set[str] = set()
+    parity_mismatches: list[dict[str, Any]] = []
+    parity_checked: set[str] = set()
 
     sig_idx = headers.index("Signum")
     per_idx = headers.index("Period/Datering")
@@ -378,8 +390,29 @@ def evaluate_archive(zip_path: pathlib.Path, source_cfg: dict[str, Any]) -> dict
             if not ok:
                 continue
             total_tokens += 1
+            unique_fvn_words.add(norm_fvn)
             word_counts[norm_fvn][rtok] += 1
-            main, alts = write_younger_futhark(norm_fvn)
+            py_main, py_alts = write_younger_futhark(norm_fvn)
+            if engine_predictions is not None:
+                if norm_fvn not in engine_predictions:
+                    raise ValueError(f"missing engine prediction for word: {norm_fvn}")
+                pred = engine_predictions[norm_fvn]
+                main = str(pred["main"])
+                alts = [str(a) for a in pred.get("alts", [])]
+                if norm_fvn not in parity_checked:
+                    parity_checked.add(norm_fvn)
+                    if main != py_main or set(alts) != set(py_alts):
+                        parity_mismatches.append(
+                            {
+                                "word": norm_fvn,
+                                "engine_main": main,
+                                "python_main": py_main,
+                                "engine_alts": sorted(alts),
+                                "python_alts": sorted(py_alts),
+                            }
+                        )
+            else:
+                main, alts = py_main, py_alts
             all_forms = [main, *alts]
             all_merged = {f.replace("R", "r") for f in all_forms}
             rt_merged = rtok.replace("R", "r")
@@ -423,6 +456,14 @@ def evaluate_archive(zip_path: pathlib.Path, source_cfg: dict[str, Any]) -> dict
             for (fvn, pred, att), cnt in mismatches.most_common(30)
         ],
         "golden_inscriptions": golden_meta,
+        "unique_fvn_words": sorted(unique_fvn_words),
+        "prediction_source": (
+            f"wurda-alphabet engine{f' ({engine_rev})' if engine_rev else ''}"
+            if engine_predictions is not None
+            else "Python rule mirror"
+        ),
+        "parity_checked_count": len(parity_checked),
+        "parity_mismatches": parity_mismatches,
     }
 
 
@@ -458,6 +499,15 @@ def format_report(data: dict[str, Any]) -> str:
         f"- Records naming `långkvist` in `Runtyper`: **{data['runtyper_counts']['långkvist']}**",
         f"- Records naming `stavlösa` in `Runtyper`: **{data['runtyper_counts']['stavlösa']}**",
         f"- Aligned pure 16-rune token pairs evaluated: **{data['total_tokens']:,}**",
+        f"- Distinct normalised FVN words evaluated: **{len(data.get('unique_fvn_words', [])):,}**",
+        f"- Prediction source: **{data.get('prediction_source', 'Python rule mirror')}**",
+        *(
+            [
+                f"- Engine/Python parity check: **{data['parity_checked_count']:,}** words checked, **{len(data['parity_mismatches'])}** mismatches"
+            ]
+            if data.get("parity_checked_count")
+            else []
+        ),
         "",
         "Note: Rundata names the rune variant for only a small fraction of Viking Age records. Do not use these counts to claim how common a variant was.",
         "",
@@ -509,10 +559,54 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", type=pathlib.Path, default=ROOT, help="Repository root")
     parser.add_argument("--out", type=pathlib.Path, default=None, help="Output Markdown report path")
     parser.add_argument("--json-out", type=pathlib.Path, default=None, help="Optional JSON summary path")
+    parser.add_argument(
+        "--dump-words",
+        type=pathlib.Path,
+        default=None,
+        help="Optional path to write the sorted unique FVN word list (one per line)",
+    )
+    parser.add_argument(
+        "--engine-predictions",
+        type=pathlib.Path,
+        default=None,
+        help="Optional JSON map from FVN word to {main, alts} produced by wurda-alphabet",
+    )
+    parser.add_argument(
+        "--engine-rev",
+        type=str,
+        default=None,
+        help="Optional wurda-alphabet commit SHA recorded in the report header",
+    )
+    parser.add_argument(
+        "--allow-parity-mismatch",
+        action="store_true",
+        help="Do not fail if --engine-predictions differs from the Python fallback model",
+    )
     args = parser.parse_args(argv)
 
+    engine_predictions = None
+    if args.engine_predictions is not None:
+        engine_predictions = json.loads(args.engine_predictions.read_text(encoding="utf-8"))
+
     source_cfg = json.loads((args.root / "config" / "source.json").read_text(encoding="utf-8"))
-    data = evaluate_archive(args.archive, source_cfg)
+    data = evaluate_archive(
+        args.archive,
+        source_cfg,
+        engine_predictions=engine_predictions,
+        engine_rev=args.engine_rev,
+    )
+    if engine_predictions is not None and data["parity_mismatches"] and not args.allow_parity_mismatch:
+        sample = json.dumps(data["parity_mismatches"][:10], ensure_ascii=False, indent=2)
+        raise SystemExit(
+            f"engine/Python parity check failed on {len(data['parity_mismatches'])} word(s):\n{sample}"
+        )
+
+    if args.dump_words is not None:
+        args.dump_words.parent.mkdir(parents=True, exist_ok=True)
+        args.dump_words.write_text(
+            "\n".join(data["unique_fvn_words"]) + "\n", encoding="utf-8"
+        )
+
     report = format_report(data)
 
     out_path = args.out or (args.root / "reports" / "younger-futhark-match-rate.md")
@@ -528,10 +622,12 @@ def main(argv: list[str] | None = None) -> int:
             {
                 "viking_age_records": data["viking_age_records"],
                 "total_tokens": data["total_tokens"],
+                "unique_words": len(data["unique_fvn_words"]),
                 "exact_merged": data["exact_merged"],
                 "alt_merged": data["alt_merged"],
                 "exact_strict": data["exact_strict"],
                 "alt_strict": data["alt_strict"],
+                "parity_mismatches": len(data["parity_mismatches"]),
                 "report": str(out_path),
             },
             indent=2,

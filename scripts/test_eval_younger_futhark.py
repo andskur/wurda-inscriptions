@@ -51,6 +51,10 @@ class EvalYoungerFutharkTests(unittest.TestCase):
         self.assertEqual(eyf.write_younger_futhark("z")[0], "ts")
         self.assertEqual(eyf.write_younger_futhark("ey")[0], "au")
         self.assertIn("u", eyf.write_younger_futhark("ey")[1])
+        # Consecutive vowels do not collapse as consonant geminates.
+        main, alts = eyf.write_younger_futhark("vráa")
+        self.assertEqual(main, "uraa")
+        self.assertIn("uRaa", alts)
 
     def test_token_cleaning_and_sha_check(self) -> None:
         self.assertEqual(
@@ -68,6 +72,42 @@ class EvalYoungerFutharkTests(unittest.TestCase):
             bad.write_bytes(b"not-a-valid-archive")
             with self.assertRaises(ValueError):
                 eyf.evaluate_archive(bad, {"sha256": "0" * 64})
+
+    def test_report_records_engine_prediction_source_and_parity(self) -> None:
+        report = eyf.format_report(
+            {
+                "source": {
+                    "database": "TestDB",
+                    "version": "1.0",
+                    "updated": "2026-01-01",
+                    "archive": "test.zip",
+                    "sha256": "0" * 64,
+                    "licence": "ODbL-1.0",
+                    "official_url": "https://example.org",
+                },
+                "viking_age_records": 1,
+                "runtyper_counts": {"kortkvist": 1, "långkvist": 0, "stavlösa": 0},
+                "total_tokens": 1,
+                "unique_fvn_words": ["konungʀ"],
+                "prediction_source": "wurda-alphabet engine (abc1234)",
+                "parity_checked_count": 1,
+                "parity_mismatches": [],
+                "exact_merged": 1,
+                "alt_merged": 1,
+                "exact_strict": 1,
+                "alt_strict": 1,
+                "trial_exact_merged": 1,
+                "r_runar": {},
+                "r_austr": {},
+                "init_r": 0,
+                "init_R": 0,
+                "stein_top": [],
+                "top_mismatches": [],
+                "golden_inscriptions": [],
+            }
+        )
+        self.assertIn("wurda-alphabet engine (abc1234)", report)
+        self.assertIn("0** mismatches", report)
 
 
 if __name__ == "__main__":
