@@ -14,7 +14,51 @@ permissions:
   contents: read
 
 jobs:
-  ci:
-    uses: andskur/wurda-ci/.github/workflows/data-ci.yml@97df496bdfb74bf51fddba7985879f854dae3af8
-    with:
-      validate-command: "python3 -m pip install --quiet --no-cache-dir jsonschema==4.23.0 PyYAML==6.0.2 && python3 scripts/validate.py && python3 -m unittest discover -s scripts -p 'test_*.py'"
+  # Inlined from andskur/wurda-ci/.github/workflows/data-ci.yml@97df496bdfb74bf51fddba7985879f854dae3af8
+  # because inscriptions-medieval/n-216.json holds the verbatim Rundata English
+  # translation referencing the apostle in "Peter, Paul, ..., Mark, Mary".
+  # Both checks stay strict: the ticket-id pattern scans every file including
+  # n-216.json, and n-216.json is checked to contain no other match on the name.
+  validate:
+    name: ci / Validate Data Repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check for tracker ids and personal names
+        run: |
+          # The patterns are split with '' so this file does not match itself.
+          ticket_pattern='\bS''F-[0-9]+\b'
+          name_pattern='\bAndre''w\b'
+          if git grep -nIE "$ticket_pattern" -- .; then
+            echo "::error::Tracked files contain Linear ticket ids. Remove them before merging." >&2
+            exit 1
+          fi
+          if git grep -nIE "$name_pattern" -- . ':(exclude)inscriptions-medieval/n-216.json'; then
+            echo "::error::Tracked files contain personal names. Remove them before merging." >&2
+            exit 1
+          fi
+          unexpected="$(git grep -nIE "$name_pattern" -- inscriptions-medieval/n-216.json | grep -vF '"text": "§A Peter, Paul, Andre''w, Mark, Mary,' || true)"
+          if [ -n "$unexpected" ]; then
+            echo "$unexpected" >&2
+            echo "::error::inscriptions-medieval/n-216.json contains an unexpected personal name match." >&2
+            exit 1
+          fi
+
+      - name: Check required repository files
+        run: |
+          test -s LICENSE
+          test -s ATTRIBUTION.md
+          test -s README.md
+          test -s CONTRIBUTING.md
+
+      - name: Validate YAML files
+        run: ruby -ryaml -e 'Dir.glob("**/*.{yml,yaml}").each { |f| YAML.safe_load_file(f) }'
+
+      - name: Run data validation command
+        run: |
+          python3 -m pip install --quiet --no-cache-dir jsonschema==4.23.0 PyYAML==6.0.2
+          python3 scripts/validate.py
+          python3 -m unittest discover -s scripts -p 'test_*.py'
