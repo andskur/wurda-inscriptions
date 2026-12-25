@@ -37,7 +37,7 @@ SOURCES: dict[str, tuple[str, tuple[str, ...]]] = {
     "natmus": ("National Museum of Denmark (Nationalmuseet)", ("https://samlinger.natmus.dk/",)),
     "commons": (
         "Wikimedia Commons",
-        ("https://commons.wikimedia.org/", "https://upload.wikimedia.org/"),
+        ("https://commons.wikimedia.org/", "https://upload.wikimedia.org/", "https://thumb.wikimedia.org/"),
     ),
 }
 

@@ -18,8 +18,10 @@ import json
 import pathlib
 import re
 import sys
+import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from typing import Any
 
@@ -28,7 +30,10 @@ from PIL import Image, ImageCms, ImageOps
 import photos as plist
 
 FORMAT_VERSION = 1
-USER_AGENT = "inscription-photo-collector/0.1"
+USER_AGENT = "inscription-photo-collector/0.2 (https://wurda.net)"
+# Wikimedia asks automated visitors to go slowly: one picture at a time, with a pause.
+WIKIMEDIA_PAUSE = 15
+_wikimedia = threading.Lock()
 MAX_SIDE = 1000
 WEBP_QUALITY = 75
 VERSION_RE = re.compile(r"^\d{4}\.\d{2}\.\d{2}-\d+$")
@@ -44,6 +49,15 @@ def fetch(url: str, cache: pathlib.Path, attempts: int = 5) -> bytes:
     path = cache / cache_name(url)
     if path.is_file():
         return path.read_bytes()
+    if urllib.parse.urlsplit(url).hostname in ("upload.wikimedia.org", "thumb.wikimedia.org"):
+        with _wikimedia:
+            data = _download(url, path, attempts)
+            time.sleep(WIKIMEDIA_PAUSE)
+            return data
+    return _download(url, path, attempts)
+
+
+def _download(url: str, path: pathlib.Path, attempts: int) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     for attempt in range(1, attempts + 1):
         try:
@@ -54,7 +68,8 @@ def fetch(url: str, cache: pathlib.Path, attempts: int = 5) -> bytes:
             if exc.code not in (429, 500, 502, 503, 504) or attempt == attempts:
                 raise
             retry_after = exc.headers.get("Retry-After", "")
-            time.sleep(int(retry_after) + 1 if retry_after.isdigit() else 10 * attempt)
+            asked = int(retry_after) + 1 if retry_after.isdigit() else 0
+            time.sleep(max(asked, 10 * attempt))
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == attempts:
                 raise
@@ -63,6 +78,15 @@ def fetch(url: str, cache: pathlib.Path, attempts: int = 5) -> bytes:
     tmp.write_bytes(data)
     tmp.replace(path)
     return data
+
+
+def on_white(image: Image.Image) -> Image.Image:
+    """Put a picture with transparent parts on white, so that they don't turn black."""
+    if not image.has_transparency_data:
+        return image
+    layer = image.convert("RGBA")
+    white = Image.new("RGBA", layer.size, "white")
+    return Image.alpha_composite(white, layer).convert("RGB")
 
 
 def to_srgb(image: Image.Image) -> Image.Image:
@@ -87,7 +111,7 @@ def render(data: bytes, crop: list[int] | None) -> tuple[bytes, int, int]:
             if left + width > image.width or top + height > image.height:
                 raise ValueError(f"crop {crop} is outside the {image.width} x {image.height} image")
             image = image.crop((left, top, left + width, top + height))
-        image = to_srgb(image)
+        image = to_srgb(on_white(image))
     image.thumbnail((MAX_SIDE, MAX_SIDE), Image.Resampling.LANCZOS)
     out = io.BytesIO()
     image.save(out, "WEBP", quality=WEBP_QUALITY, method=6)

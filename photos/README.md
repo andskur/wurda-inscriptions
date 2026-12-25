@@ -24,11 +24,13 @@ The list covers every Wurda corpus, not only the Scandinavian one, because inscr
 
 Many pictures of the Swedish National Heritage Board are archive sheets with several mounted photos. `crop` cuts one photo out of the sheet. The four numbers are left, top, width and height in pixels of the full picture. Creators named for the whole sheet are credited for the photo.
 
-## Pictures that are not copied
+## Pictures from Wikimedia Commons
 
-Wikimedia's servers allow our build machine only slow downloads of thumbnails and refuse the full-size files, so for now the pictures from Wikimedia Commons are not part of the collection. Their lines have `remote`, the address, width and height of a thumbnail in one of Wikimedia's standard sizes (on `thumb.wikimedia.org`, as its own file pages link it), and no `source_sha256`. The apps load these pictures straight from Wikimedia, which [allows this](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/technical) but does not recommend it, because anyone can change, rename or delete a file there.
+For Wikimedia Commons, `source_image` is a thumbnail in one of Wikimedia's standard sizes, at most 960 pixels wide, on `thumb.wikimedia.org`. Wikimedia's servers let our build machine download thumbnails slowly but refuse the full-size files. The build script therefore asks for one Wikimedia picture at a time and pauses after each one. Wikimedia can make a thumbnail again, which changes its SHA-256. Look at the new picture before you update the value.
 
-These pictures were chosen by their Commons description, category, file name, author and licence. Nobody has compared them with the inscription by eye yet. Files whose description left a doubt were left out.
+Six pictures are so small that Wikimedia only has the full-size file, so they are not copied. Their lines have `remote`, the address, width and height of the file, and no `source_sha256`. The apps load these six straight from Wikimedia, which [allows this](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/technical) but does not recommend it, because anyone can change, rename or delete a file there. The six are Düwel/Gebühr1981;168, Öl 7, U 933, U 938, U 939 and U 940.
+
+These pictures were chosen by their Commons description, category, file name, author and licence. Every copied one was then looked at, to see that it shows an inscription and has the right `kind`. The six that are not copied have not been looked at.
 
 ## Commands
 

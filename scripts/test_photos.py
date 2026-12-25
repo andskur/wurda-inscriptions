@@ -169,6 +169,19 @@ class BuildTests(PhotoCase):
             red, _, blue = image.convert("RGB").getpixel((15, 20))
         self.assertGreater(blue, red)
 
+    def test_transparent_parts_become_white(self) -> None:
+        raw = io.BytesIO()
+        Image.new("RGBA", (60, 40), (0, 0, 0, 0)).save(raw, "PNG")
+        self.data = raw.getvalue()
+        out, index = self.build(_photo(self.data))
+        with Image.open(out / index["inscriptions"]["dr-207"]["photos"][0]["file"]) as image:
+            self.assertGreater(min(image.convert("RGB").getpixel((30, 20))), 250)
+
+    def test_copied_wikimedia_thumbnail_is_valid(self) -> None:
+        thumb = _remote()["remote"]["url"]  # type: ignore[index]
+        row = _photo(self.data, source="commons", source_page=_remote()["source_page"], source_image=thumb)
+        self.assertEqual(self.errors(row), "")
+
     def test_crop_outside_the_image_fails(self) -> None:
         with self.assertRaisesRegex(ValueError, "outside"):
             self.build(_photo(self.data, crop=[30, 0, 31, 40]))
