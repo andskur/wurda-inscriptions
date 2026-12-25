@@ -80,6 +80,8 @@ lists have a word on a stone from Gotland they name the same entry, and
 ("his") goes to the entry from Zoëga (`non/sinn-4`) and *sem* ("as") to the one
 from Wiktionary (`non/sem-1`), as in the other two lists, so that a word is not
 counted in two places.
+*Ný* on G 170 stays without a link: the dictionary has only "the new or waxing
+moon", and Rundata translates "seven nights after New [Year]".
 
 Medieval runes have signs of their own (for e, g, d, p, y and others), so these
 records are drawn in medieval runes and never in the Younger Futhark.
