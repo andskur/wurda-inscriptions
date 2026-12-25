@@ -1,0 +1,242 @@
+{
+  "format_version": 1,
+  "id": "dr-299",
+  "signum": "DR 299",
+  "rundata_signum": "DR 299 †M",
+  "other_signa": [
+    "L 1994",
+    "DK Sk 78"
+  ],
+  "language": "non",
+  "object": {
+    "type": "kyrkklocka",
+    "object_type_sv": "kyrkklocka",
+    "object_type_en": "church bell",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Hardeberga kyrka",
+      "parish": "Hardeberga sn",
+      "district": "Torna hd, Skåne",
+      "municipality": "Lund",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[pær krusis ok sihnum : fgiaþ : ¶ : prokul : omne : malihnum +]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[pær krusis ok sihnum : fgiaþ :"
+          },
+          {
+            "index": 1,
+            "text": ": prokul : omne : malihnum +]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Per crucis hoc signum fugiat procul omne malignum.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 299 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Per crucis hoc signum fugiat procul omne malignum.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 299 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "With this sign of the cross will all evil flee far away.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 299 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "[pær",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "pær",
+      "fvn": "Per",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "krusis",
+      "span": {
+        "start": 6,
+        "end": 12
+      },
+      "normalised": "krusis",
+      "fvn": "crucis",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ok",
+      "span": {
+        "start": 13,
+        "end": 15
+      },
+      "normalised": "ok",
+      "fvn": "hoc",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "sihnum",
+      "span": {
+        "start": 16,
+        "end": 22
+      },
+      "normalised": "sihnum",
+      "fvn": "signum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/signa-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "signum",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 299 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "signa",
+              "url": "https://en.wiktionary.org/wiki/signa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "signa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "fgiaþ",
+      "span": {
+        "start": 25,
+        "end": 31
+      },
+      "normalised": "fgiaþ",
+      "fvn": "fugiat",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "prokul",
+      "span": {
+        "start": 39,
+        "end": 45
+      },
+      "normalised": "prokul",
+      "fvn": "procul",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "omne",
+      "span": {
+        "start": 48,
+        "end": 52
+      },
+      "normalised": "omne",
+      "fvn": "omne",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "malihnum",
+      "span": {
+        "start": 55,
+        "end": 63
+      },
+      "normalised": "malihnum",
+      "fvn": "malignum",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

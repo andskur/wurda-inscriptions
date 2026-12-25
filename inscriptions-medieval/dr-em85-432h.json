@@ -1,0 +1,423 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-432h",
+  "signum": "DR EM85;432H",
+  "rundata_signum": "DR EM85;432H M",
+  "other_signa": [
+    "DK Sk 12"
+  ],
+  "language": "mixed",
+  "object": {
+    "type": "putsinskrift",
+    "object_type_sv": "putsinskrift",
+    "object_type_en": "plaster inscription",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Lyngsjö kyrka",
+      "parish": "Lyngsjö sn",
+      "district": "Gärds hd, Skåne",
+      "municipality": "Kristianstad",
+      "country": "SE"
+    },
+    "current_location": "På västmurens innervägg i tornet.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "gesus k^rist ¶ -ni ÷ þan ær mik ÷ skref",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "gesus k^rist"
+          },
+          {
+            "index": 1,
+            "text": "-ni ÷ þan ær mik ÷ skref"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Iesus \"Krist ... þann ær mik skræif.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;432H M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Jésús \"Kristr ... þann er mik skrifaði.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;432H M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Jesus Christ ... he who wrote me.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;432H M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "gesus",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "gesus",
+      "fvn": "Jésús",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "k^rist",
+      "span": {
+        "start": 6,
+        "end": 12
+      },
+      "normalised": "krist",
+      "fvn": "Kristr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/kristr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Kristr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Kristr",
+              "url": "https://en.wiktionary.org/wiki/Kristr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Kristr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "-ni",
+      "span": {
+        "start": 16,
+        "end": 19
+      },
+      "normalised": "-ni",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "þan",
+      "span": {
+        "start": 23,
+        "end": 27
+      },
+      "normalised": "þan",
+      "fvn": "þann",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þann",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sá",
+              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "ær",
+      "span": {
+        "start": 28,
+        "end": 31
+      },
+      "normalised": "ær",
+      "fvn": "er",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/er-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/er-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/er-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/erja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "erja",
+              "url": "https://en.wiktionary.org/wiki/erja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "erja"
+            }
+          ]
+        },
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vera",
+              "url": "https://en.wiktionary.org/wiki/vera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "vera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "mik",
+      "span": {
+        "start": 32,
+        "end": 35
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/mik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mik",
+              "url": "https://en.wiktionary.org/wiki/mik",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "mik"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "skref",
+      "span": {
+        "start": 39,
+        "end": 44
+      },
+      "normalised": "skref",
+      "fvn": "skrifaði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/skrifa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "skrifaði",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;432H M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "skrifa",
+              "url": "https://en.wiktionary.org/wiki/skrifa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "skrifa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

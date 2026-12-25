@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "id": "n-a361",
+  "signum": "N A361",
+  "rundata_signum": "N A361 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "bergvägg",
+    "object_type_sv": "bergvägg",
+    "object_type_en": "rock face",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "täljsten",
+    "material_sv": "täljsten",
+    "material_en": "soapstone",
+    "find_place": {
+      "place": "Esøya",
+      "parish": "Vevelstad sn",
+      "district": "Nordland fylke",
+      "municipality": "Vevelstad",
+      "country": "NO"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þorkæir",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þorkæir"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Þorgeirr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N A361 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Þorgeirr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N A361 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Þorgeirr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N A361 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "þorkæir",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "þorkæir",
+      "fvn": "Þorgeirr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/thorgeirr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Þorgeirr",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A361 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Þorgeirr",
+              "url": "https://en.wiktionary.org/wiki/%C3%9Eorgeirr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Þorgeirr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

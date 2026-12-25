@@ -1,0 +1,382 @@
+{
+  "format_version": 1,
+  "id": "or-barnes24",
+  "signum": "Or Barnes24",
+  "rundata_signum": "Or Barnes24 M",
+  "other_signa": [
+    "Br Barnes24"
+  ],
+  "language": "non",
+  "object": {
+    "type": "gravkummel",
+    "object_type_sv": "gravkummel",
+    "object_type_en": "burial mound",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Maeshowe",
+      "parish": null,
+      "district": "Orkney",
+      "municipality": null,
+      "country": "GB"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M m 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A iorsalafarar brutu orkôuh · lif mtsæilia ia^rls §B ræist",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": "norska",
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "iorsalafarar brutu orkôuh · lif mtsæilia ia^rls"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ræist"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A Jórsalafarar brutu \"Orkhaug. \"Hlíf, matselja jarls, §B reist.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Or Barnes24 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Jórsalafarar brutu \"Orkhaug. \"Hlíf, matselja jarls, §B reist.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Or Barnes24 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Jerusalem-travellers broke Orkhaugr. Hlíf, the earl's houskeeper, §B carved.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Or Barnes24 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "iorsalafarar",
+      "span": {
+        "start": 4,
+        "end": 16
+      },
+      "normalised": "iorsalafarar",
+      "fvn": "Jórsalafarar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/jorsalafari-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "jórsalafarar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes24 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "jórsalafari",
+              "url": "https://en.wiktionary.org/wiki/j%C3%B3rsalafari",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "jórsalafari"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "brutu",
+      "span": {
+        "start": 17,
+        "end": 22
+      },
+      "normalised": "brutu",
+      "fvn": "brutu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/briuta-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "brutu",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes24 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "briúta",
+              "url": "https://en.wiktionary.org/wiki/bri%C3%BAta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "briúta"
+            }
+          ]
+        },
+        {
+          "entry": "non/brjota-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "brutu",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes24 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "brjóta",
+              "url": "https://en.wiktionary.org/wiki/brj%C3%B3ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "brjóta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "orkôuh",
+      "span": {
+        "start": 23,
+        "end": 30
+      },
+      "normalised": "orkôuh",
+      "fvn": "Orkhaug",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "lif",
+      "span": {
+        "start": 34,
+        "end": 37
+      },
+      "normalised": "lif",
+      "fvn": "Hlíf",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "mtsæilia",
+      "span": {
+        "start": 38,
+        "end": 47
+      },
+      "normalised": "mtsæilia",
+      "fvn": "matselja",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/matselja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "matselja",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes24 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "matselja",
+              "url": "https://en.wiktionary.org/wiki/matselja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "matselja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "ia^rls",
+      "span": {
+        "start": 48,
+        "end": 54
+      },
+      "normalised": "iarls",
+      "fvn": "jarls",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/jarl-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "jarls",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes24 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "jarl",
+              "url": "https://en.wiktionary.org/wiki/jarl",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "jarl"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "ræist",
+      "span": {
+        "start": 59,
+        "end": 65
+      },
+      "normalised": "ræist",
+      "fvn": "reist",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/risa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "reist",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes24 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rísa",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADsa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "rísa"
+            }
+          ]
+        },
+        {
+          "entry": "non/rista-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "reist",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes24 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rísta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADsta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "rísta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

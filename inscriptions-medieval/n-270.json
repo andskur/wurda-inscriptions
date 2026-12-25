@@ -1,0 +1,251 @@
+{
+  "format_version": 1,
+  "id": "n-270",
+  "signum": "N 270",
+  "rundata_signum": "N 270 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "rund sten",
+    "object_type_sv": "rund sten",
+    "object_type_en": null,
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "marmor",
+    "material_sv": "marmor",
+    "material_en": "marble",
+    "find_place": {
+      "place": "?",
+      "parish": "?",
+      "district": "?",
+      "municipality": "?",
+      "country": "NO"
+    },
+    "current_location": "Stavanger museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A ha^ra^lr §B ko^n^u^nkr leifr §C ur",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ha^ra^lr"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ko^n^u^nkr leifr"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ur"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Haraldr §B konungr \"Leifr §C ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 270 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Haraldr §B konungr \"Leifr §C ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 270 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Haraldr §B King Leifr §C ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 270 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "ha^ra^lr",
+      "span": {
+        "start": 4,
+        "end": 12
+      },
+      "normalised": "haralr",
+      "fvn": "Haraldr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/haraldr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Haraldr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 270 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Haraldr",
+              "url": "https://en.wiktionary.org/wiki/Haraldr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Haraldr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§B",
+      "raw": "ko^n^u^nkr",
+      "span": {
+        "start": 17,
+        "end": 27
+      },
+      "normalised": "konunkr",
+      "fvn": "konungr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/konungr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "konungr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 270 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "konungr",
+              "url": "https://en.wiktionary.org/wiki/konungr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "konungr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "leifr",
+      "span": {
+        "start": 28,
+        "end": 33
+      },
+      "normalised": "leifr",
+      "fvn": "Leifr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/leifr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Leifr",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 270 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Leifr",
+              "url": "https://en.wiktionary.org/wiki/Leifr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Leifr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§C",
+      "raw": "ur",
+      "span": {
+        "start": 38,
+        "end": 40
+      },
+      "normalised": "ur",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

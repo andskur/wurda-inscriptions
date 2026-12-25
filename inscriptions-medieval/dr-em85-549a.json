@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-549a",
+  "signum": "DR EM85;549A",
+  "rundata_signum": "DR EM85;549A M",
+  "other_signa": [
+    "DK Sk 48"
+  ],
+  "language": "non",
+  "object": {
+    "type": "putsinskrift",
+    "object_type_sv": "putsinskrift",
+    "object_type_en": "plaster inscription",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Östra Vemmerlövs kyrka",
+      "parish": "Östra Vemmerlövs sn",
+      "district": "Järestads hd, Skåne",
+      "municipality": "Simrishamn",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "krist",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "krist"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Krist",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;549A M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Kristr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;549A M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Christ",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;549A M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "krist",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "krist",
+      "fvn": "Kristr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/kristr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Kristr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;549A M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Kristr",
+              "url": "https://en.wiktionary.org/wiki/Kristr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Kristr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

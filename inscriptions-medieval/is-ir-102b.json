@@ -1,0 +1,573 @@
+{
+  "format_version": 1,
+  "id": "is-ir-102b",
+  "signum": "IS IR;102B",
+  "rundata_signum": "IS IR;102B M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "runsten i form av femsidigt prisma",
+    "object_type_sv": "runsten i form av femsidigt prisma",
+    "object_type_en": "five-sided prismatic runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "basalt",
+    "material_sv": "basalt",
+    "material_en": "basalt",
+    "find_place": {
+      "place": "Húsafell",
+      "parish": null,
+      "district": "Borgarfjarðar sýsla",
+      "municipality": null,
+      "country": "IS"
+    },
+    "current_location": "Þjóðminjasafn (nr. 80)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1479",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "her ÷ huiler ÷ iuar : ualgards ÷ son : suein ÷ o(k) ¶ annar ÷ air ÷ sem ÷ gud ÷ þeira ÷ sal ÷ hafi '÷",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "her ÷ huiler ÷ iuar : ualgards ÷ son : suein ÷ o(k)"
+          },
+          {
+            "index": 1,
+            "text": "annar ÷ air ÷ sem ÷ gud ÷ þeira ÷ sal ÷ hafi '÷"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Hér hvílir \"Ívarr \"Valgarðs sonr, sveinn, ok annarr \"Ari(?), sem \"Guð þeira sál hafi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IS IR;102B M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Hér hvílir \"Ívarr \"Valgarðs sonr, sveinn, ok annarr \"Ari(?), sem \"Guð þeira sál hafi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IS IR;102B M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Here rests Ívarr Valgarðr's son, a lad, and also Ari(?); may God have their souls.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IS IR;102B M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "her",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "her",
+      "fvn": "Hér",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/her-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hér",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hér",
+              "url": "https://en.wiktionary.org/wiki/h%C3%A9r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hér"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "huiler",
+      "span": {
+        "start": 7,
+        "end": 13
+      },
+      "normalised": "huiler",
+      "fvn": "hvílir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hvila-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hvílir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hvíla",
+              "url": "https://en.wiktionary.org/wiki/hv%C3%ADla",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hvíla"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "iuar",
+      "span": {
+        "start": 17,
+        "end": 21
+      },
+      "normalised": "iuar",
+      "fvn": "Ívarr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/ivarr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Ívarr",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Ívarr",
+              "url": "https://en.wiktionary.org/wiki/%C3%8Dvarr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Ívarr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "ualgards",
+      "span": {
+        "start": 24,
+        "end": 32
+      },
+      "normalised": "ualgards",
+      "fvn": "Valgarðs",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "son",
+      "span": {
+        "start": 36,
+        "end": 39
+      },
+      "normalised": "son",
+      "fvn": "sonr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "suein",
+      "span": {
+        "start": 42,
+        "end": 47
+      },
+      "normalised": "suein",
+      "fvn": "sveinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sveinn-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sveinn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sveinn",
+              "url": "https://en.wiktionary.org/wiki/sveinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sveinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "o(k)",
+      "span": {
+        "start": 51,
+        "end": 55
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "annar",
+      "span": {
+        "start": 59,
+        "end": 64
+      },
+      "normalised": "annar",
+      "fvn": "annarr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/annarr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "annarr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "annarr",
+              "url": "https://en.wiktionary.org/wiki/annarr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "annarr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "air",
+      "span": {
+        "start": 68,
+        "end": 71
+      },
+      "normalised": "air",
+      "fvn": "Ari(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "sem",
+      "span": {
+        "start": 75,
+        "end": 78
+      },
+      "normalised": "sem",
+      "fvn": "sem",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sem-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sem",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sem",
+              "url": "https://en.wiktionary.org/wiki/sem",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sem"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "gud",
+      "span": {
+        "start": 82,
+        "end": 85
+      },
+      "normalised": "gud",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "þeira",
+      "span": {
+        "start": 89,
+        "end": 95
+      },
+      "normalised": "þeira",
+      "fvn": "þeira",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/their-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þeira",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þeir",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEeir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þeir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§A",
+      "raw": "sal",
+      "span": {
+        "start": 99,
+        "end": 102
+      },
+      "normalised": "sal",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sál",
+              "url": "https://en.wiktionary.org/wiki/sál",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sál"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "§A",
+      "raw": "hafi",
+      "span": {
+        "start": 106,
+        "end": 110
+      },
+      "normalised": "hafi",
+      "fvn": "hafi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hafa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hafi",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;102B M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hafa",
+              "url": "https://en.wiktionary.org/wiki/hafa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hafa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

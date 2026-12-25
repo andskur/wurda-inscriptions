@@ -1,0 +1,573 @@
+{
+  "format_version": 1,
+  "id": "n-151",
+  "signum": "N 151",
+  "rundata_signum": "N 151 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "träinskrift",
+    "object_type_sv": "träinskrift",
+    "object_type_en": "wood inscription",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Atrå kirke",
+      "parish": "Atrå sn",
+      "district": "Telemark fylke",
+      "municipality": "Tinn",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (nr. 952 c)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1180",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þostæin bengæir ræit runar þessar sutah þan er nesr net iolom",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þostæin bengæir ræit runar þessar sutah þan er nesr net iolom"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Þorsteinn \"Bengeirr reit rúnar þessar sunnudag þann, er næstr ... jólum.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 151 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Þorsteinn \"Bengeirr reit rúnar þessar sunnudag þann, er næstr ... jólum.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 151 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Þorsteinn Sore-spear wrote these runes on the Sunday which is closest ... Christmas.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 151 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "þostæin",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "þostæin",
+      "fvn": "Þorsteinn",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/thorsteinn-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Þorsteinn",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Þorsteinn",
+              "url": "https://en.wiktionary.org/wiki/%C3%9Eorsteinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Þorsteinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "bengæir",
+      "span": {
+        "start": 10,
+        "end": 18
+      },
+      "normalised": "bengæir",
+      "fvn": "Bengeirr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ræit",
+      "span": {
+        "start": 19,
+        "end": 24
+      },
+      "normalised": "ræit",
+      "fvn": "reit",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rita-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reit",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ríta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ríta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "runar",
+      "span": {
+        "start": 25,
+        "end": 30
+      },
+      "normalised": "runar",
+      "fvn": "rúnar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/run-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rúnar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rún",
+              "url": "https://en.wiktionary.org/wiki/r%C3%BAn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "rún"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "þessar",
+      "span": {
+        "start": 31,
+        "end": 38
+      },
+      "normalised": "þessar",
+      "fvn": "þessar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þessar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "sutah",
+      "span": {
+        "start": 39,
+        "end": 44
+      },
+      "normalised": "sutah",
+      "fvn": "sunnudag",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sunnudagr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sunnudag",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sunnudagr",
+              "url": "https://en.wiktionary.org/wiki/sunnudagr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sunnudagr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "þan",
+      "span": {
+        "start": 45,
+        "end": 49
+      },
+      "normalised": "þan",
+      "fvn": "þann",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þann",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sá",
+              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "er",
+      "span": {
+        "start": 50,
+        "end": 52
+      },
+      "normalised": "er",
+      "fvn": "er",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/er-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/er-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/er-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/erja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "erja",
+              "url": "https://en.wiktionary.org/wiki/erja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "erja"
+            }
+          ]
+        },
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vera",
+              "url": "https://en.wiktionary.org/wiki/vera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "vera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "nesr",
+      "span": {
+        "start": 53,
+        "end": 57
+      },
+      "normalised": "nesr",
+      "fvn": "næstr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/naestr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "næstr",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "næstr",
+              "url": "https://en.wiktionary.org/wiki/næstr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "næstr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "net",
+      "span": {
+        "start": 58,
+        "end": 61
+      },
+      "normalised": "net",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "iolom",
+      "span": {
+        "start": 62,
+        "end": 67
+      },
+      "normalised": "iolom",
+      "fvn": "jólum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/jol-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "jólum",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 151 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "jól",
+              "url": "https://en.wiktionary.org/wiki/j%C3%B3l",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "jól"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

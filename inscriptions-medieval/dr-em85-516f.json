@@ -1,0 +1,393 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-516f",
+  "signum": "DR EM85;516F",
+  "rundata_signum": "DR EM85;516F $M",
+  "other_signa": [
+    "DK NJy 24"
+  ],
+  "language": "mixed",
+  "object": {
+    "type": "putsinskrift",
+    "object_type_sv": "putsinskrift",
+    "object_type_en": "plaster inscription",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Aggersborgs kirke",
+      "parish": "Aggersborg sn",
+      "district": "Øster Han hd, Nørrejylland",
+      "municipality": "Vesthimmerland",
+      "country": "DK"
+    },
+    "current_location": "På långhusets nordvägg.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "g^u^þ ÷ g^(ø)-æ ÷ t^ho^rlis^h ÷ o^r ÷ hæræ ÷ s^tat ÷ t^he^r ÷ pet^(e)^r ÷ s^(u)(a)^(l)^(e) ÷ m^æ^s ÷ s^s^re^f ÷ a^m^(e)(n)",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "g^u^þ ÷ g^(ø)-æ ÷ t^ho^rlis^h ÷ o^r ÷ hæræ ÷ s^tat ÷ t^he^r ÷ pet^(e)^r ÷ s^(u)(a)^(l)^(e) ÷ m^æ^s ÷ s^s^re^f ÷ a^m^(e)(n)"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Guþ ... \"Þorlek or \"Hæra. Stand þær! \"Pætær \"Svali mik skræif. Amen.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;516F $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Guð ... \"Þorleikr ór \"Hæra. Stand þar! \"Pétr \"Svali mik skrifaði. Amen.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;516F $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "God ... Þorleikr of Hær. Stand there! Pétr Swallow wrote me. Amen.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;516F $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "g^u^þ",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "guþ",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;516F $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "g^(ø)-æ",
+      "span": {
+        "start": 10,
+        "end": 19
+      },
+      "normalised": "gø-æ",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "t^ho^rlis^h",
+      "span": {
+        "start": 23,
+        "end": 34
+      },
+      "normalised": "thorlish",
+      "fvn": "Þorleikr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "o^r",
+      "span": {
+        "start": 38,
+        "end": 41
+      },
+      "normalised": "or",
+      "fvn": "ór",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/or-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ór",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;516F $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ór",
+              "url": "https://en.wiktionary.org/wiki/%C3%B3r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ór"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "hæræ",
+      "span": {
+        "start": 45,
+        "end": 51
+      },
+      "normalised": "hæræ",
+      "fvn": "Hæra",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "s^tat",
+      "span": {
+        "start": 55,
+        "end": 60
+      },
+      "normalised": "stat",
+      "fvn": "Stand",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "t^he^r",
+      "span": {
+        "start": 64,
+        "end": 70
+      },
+      "normalised": "ther",
+      "fvn": "þar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thar-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;516F $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þar",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEar",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þar"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "pet^(e)^r",
+      "span": {
+        "start": 74,
+        "end": 83
+      },
+      "normalised": "peter",
+      "fvn": "Pétr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "s^(u)(a)^(l)^(e)",
+      "span": {
+        "start": 87,
+        "end": 103
+      },
+      "normalised": "suale",
+      "fvn": "Svali",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "m^æ^s",
+      "span": {
+        "start": 107,
+        "end": 113
+      },
+      "normalised": "mæs",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/mik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;516F $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mik",
+              "url": "https://en.wiktionary.org/wiki/mik",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "mik"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "s^s^re^f",
+      "span": {
+        "start": 117,
+        "end": 125
+      },
+      "normalised": "ssref",
+      "fvn": "skrifaði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/skrifa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "skrifaði",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;516F $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "skrifa",
+              "url": "https://en.wiktionary.org/wiki/skrifa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "skrifa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "a^m^(e)(n)",
+      "span": {
+        "start": 129,
+        "end": 139
+      },
+      "normalised": "amen",
+      "fvn": "Amen",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

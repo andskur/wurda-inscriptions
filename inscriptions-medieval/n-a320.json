@@ -1,0 +1,290 @@
+{
+  "format_version": 1,
+  "id": "n-a320",
+  "signum": "N A320",
+  "rundata_signum": "N A320 $M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "pinne",
+    "object_type_sv": "pinne",
+    "object_type_en": "stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "furu",
+    "material_sv": "furu",
+    "material_en": "pine",
+    "find_place": {
+      "place": "Oslogt. 6, Gamlebyen, Oslo",
+      "parish": "Oslo",
+      "district": null,
+      "municipality": "Oslo",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (C37175, G74632)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M s 1100-t - b 1200-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1299,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "÷ (g)unar · nem · þa · -(u)--- : h(æ)-o--...",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "÷ (g)unar · nem · þa · -(u)--- : h(æ)-o--..."
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Gunnarr, nem þá ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N A320 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Gunnarr, nem þá ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N A320 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Gunnarr learn these ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N A320 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "(g)unar",
+      "span": {
+        "start": 3,
+        "end": 10
+      },
+      "normalised": "gunar",
+      "fvn": "Gunnarr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "nem",
+      "span": {
+        "start": 14,
+        "end": 17
+      },
+      "normalised": "nem",
+      "fvn": "nem",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nema-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "nem",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A320 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "nema",
+              "url": "https://en.wiktionary.org/wiki/nema",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "nema"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "þa",
+      "span": {
+        "start": 21,
+        "end": 24
+      },
+      "normalised": "þa",
+      "fvn": "þá",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/tha-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "þá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A320 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þá",
+              "url": "https://en.wiktionary.org/wiki/%C3%BE%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þá"
+            }
+          ]
+        },
+        {
+          "entry": "non/tha-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "þá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A320 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þá",
+              "url": "https://en.wiktionary.org/wiki/%C3%BE%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þá"
+            }
+          ]
+        },
+        {
+          "entry": "non/tha-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "þá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A320 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þá",
+              "url": "https://en.wiktionary.org/wiki/%C3%BE%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þá"
+            }
+          ]
+        },
+        {
+          "entry": "non/tha-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "þá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A320 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þá",
+              "url": "https://en.wiktionary.org/wiki/þá",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "-(u)---",
+      "span": {
+        "start": 28,
+        "end": 35
+      },
+      "normalised": "-u---",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "h(æ)-o--...",
+      "span": {
+        "start": 38,
+        "end": 50
+      },
+      "normalised": "hæ-o--...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

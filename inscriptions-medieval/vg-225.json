@@ -1,0 +1,158 @@
+{
+  "format_version": 1,
+  "id": "vg-225",
+  "signum": "Vg 225",
+  "rundata_signum": "Vg 225 M",
+  "other_signa": [],
+  "language": "unknown",
+  "object": {
+    "type": "sigillstamp",
+    "object_type_sv": "sigillstamp",
+    "object_type_en": null,
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "brons",
+    "material_sv": "brons",
+    "material_en": "bronze",
+    "find_place": {
+      "place": "Vintorp",
+      "parish": "Börstigs sn",
+      "district": "Frökinds hd",
+      "municipality": "Falköping",
+      "country": "SE"
+    },
+    "current_location": "Borås museum (nr. 5368)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M b 1300-t",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ {S ASE : KOPMAN} ¶ s",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ {S ASE : KOPMAN}"
+          },
+          {
+            "index": 1,
+            "text": "s"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "{S[igillum] \"Asi \"Kaupmaðr} <s>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 225 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "{S[igillum] \"Ási \"Kaupmaðr} <s>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 225 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "{Sigillum Ási Merchant} <s>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 225 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "{S",
+      "span": {
+        "start": 2,
+        "end": 4
+      },
+      "normalised": "S",
+      "fvn": "{S[igillum]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ASE",
+      "span": {
+        "start": 5,
+        "end": 8
+      },
+      "normalised": "ASE",
+      "fvn": "Ási",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "KOPMAN}",
+      "span": {
+        "start": 11,
+        "end": 18
+      },
+      "normalised": "KOPMAN",
+      "fvn": "Kaupmaðr}",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "s",
+      "span": {
+        "start": 22,
+        "end": 23
+      },
+      "normalised": "s",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-534",
+  "signum": "DR EM85;534",
+  "rundata_signum": "DR EM85;534 M",
+  "other_signa": [
+    "DR EM85",
+    "534A",
+    "DK SkL 41"
+  ],
+  "language": "non",
+  "object": {
+    "type": "laggskålsbotten [1]",
+    "object_type_sv": "laggskålsbotten [1]",
+    "object_type_en": null,
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Lund, kv. Apotekaren 4",
+      "parish": "Lund",
+      "district": "Skåne",
+      "municipality": "Lund",
+      "country": "SE"
+    },
+    "current_location": "Lunds kulturhistoriska museum (KM 70361:137)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "o^la^uus mæ pos(i)",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "o^la^uus mæ pos(i)"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Olavus me possi[det].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;534 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Olavus me possi[det].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;534 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Olavus owns me.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;534 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "o^la^uus",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "olauus",
+      "fvn": "Olavus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "mæ",
+      "span": {
+        "start": 9,
+        "end": 12
+      },
+      "normalised": "mæ",
+      "fvn": "me",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "pos(i)",
+      "span": {
+        "start": 13,
+        "end": 19
+      },
+      "normalised": "posi",
+      "fvn": "possi[det]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

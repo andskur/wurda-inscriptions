@@ -1,0 +1,207 @@
+{
+  "format_version": 1,
+  "id": "dr-14",
+  "signum": "DR 14",
+  "rundata_signum": "DR 14 M",
+  "other_signa": [
+    "L 1841",
+    "DK SJy 61"
+  ],
+  "language": "non",
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Bjolderup",
+      "parish": "Bjolderup sn",
+      "district": "Rise hd, Sønderjylland",
+      "municipality": "Aabenraa",
+      "country": "DK"
+    },
+    "current_location": "Museum vorgesch. Altertümer i Kiel",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1200",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ketil urnæ ligir hir",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ketil urnæ ligir hir"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Kætil \"Urnæ liggir her.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 14 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Ketill \"Urni liggr hér.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 14 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ketill Urni lies here.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 14 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "ketil",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "ketil",
+      "fvn": "Ketill",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "urnæ",
+      "span": {
+        "start": 6,
+        "end": 11
+      },
+      "normalised": "urnæ",
+      "fvn": "Urni",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ligir",
+      "span": {
+        "start": 12,
+        "end": 17
+      },
+      "normalised": "ligir",
+      "fvn": "liggr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/liggja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "liggr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "liggja",
+              "url": "https://en.wiktionary.org/wiki/liggja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "liggja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "hir",
+      "span": {
+        "start": 18,
+        "end": 21
+      },
+      "normalised": "hir",
+      "fvn": "hér",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/her-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hér",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hér",
+              "url": "https://en.wiktionary.org/wiki/h%C3%A9r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hér"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

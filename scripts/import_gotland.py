@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MPL-2.0
-"""Import the medieval inscriptions of Gotland from official Rundata 3.1 (srd2014.zip).
+"""Import the medieval and undated inscriptions of Gotland from official Rundata 3.1 (srd2014.zip).
 
-Selects the records with the signature `G` whose Period/Datering starts with `M`.
+Selects the records with the signature `G` whose Period/Datering starts with `M` or is `?`.
 Gotland's Viking Age and Proto-Norse records are in the other two corpora. Rundata's text,
 signs, sections and readings are kept verbatim.
 
@@ -31,18 +31,21 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONFIG = "gotland-medieval.json"
 SIGNATURE = "G"
 PERIOD_M_RE = re.compile(r"^M\b")
+UNDATED = "?"
 SEPARATORS = r"\s·:×¤'+÷¶|"
 CARVED_WORD_RE = re.compile(rf"[^{SEPARATORS}]+")
 BRACKETS_ONLY_RE = re.compile(r"^[()\[\]]+$")
 
 
-def is_medieval_gotland(signum: str, period: str) -> bool:
-    """Whether a Rundata row is a medieval inscription from Gotland."""
-    return signum.split()[:1] == [SIGNATURE] and bool(PERIOD_M_RE.match(period))
+def is_medieval_or_undated_gotland(signum: str, period: str) -> bool:
+    """Whether a Rundata row is a medieval or undated inscription from Gotland."""
+    return signum.split()[:1] == [SIGNATURE] and (period == UNDATED or bool(PERIOD_M_RE.match(period)))
 
 
 def parse_dating(text: str) -> tuple[str, int | None, int | None, str | None]:
-    """Period code, years and basis of a medieval dating."""
+    """Period code, years and basis of a medieval dating or of `?`."""
+    if text == UNDATED:
+        return "undated", None, None, None
     _, year_from, year_to, basis = imp_v.parse_viking_dating(text)
     period = "medieval_uncertain" if text.startswith("M?") else "medieval"
     return period, year_from, year_to, basis
@@ -118,9 +121,10 @@ def tokenise(translit: str, fvn: str) -> list[dict[str, Any]]:
     return tokens
 
 
-def parse_sections(translit: str) -> list[dict[str, Any]]:
-    """Sections as in the Viking Age corpus, with the medieval period."""
-    return [{**s, "period": "medieval"} for s in imp_v.parse_viking_sections("V", translit)]
+def parse_sections(dating: str, translit: str) -> list[dict[str, Any]]:
+    """Sections as in the Viking Age corpus, with the period of the inscription."""
+    period = "undated" if dating == UNDATED else "medieval"
+    return [{**s, "period": period} for s in imp_v.parse_viking_sections("V", translit)]
 
 
 def import_gotland(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> dict[str, Any]:
@@ -173,12 +177,13 @@ def import_gotland(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> dict[st
         if sig.split()[:1] != [SIGNATURE]:
             continue
         counts["gotland"] += 1
-        if not is_medieval_gotland(sig, per):
+        if not is_medieval_or_undated_gotland(sig, per):
             base, _ = imp.split_signum_and_flags(sig)
             if imp.slugify_signum(base) not in taken:
-                omitted.append((sig, per or "(none)", "not_dated_to_the_middle_ages"))
+                omitted.append((sig, per or "(none)", "no_period_or_younger"))
             continue
         counts["selected"] += 1
+        counts["undated"] += per == UNDATED
         body = {name: imp.strip_signum_prefix(lines[i - 1], sig) for name, lines in texts.items()}
         translit = body["RUNTEXT"]
         if not re.search(r"[^\s.\[\]()°¬?§A-Z-]", translit):
@@ -252,7 +257,7 @@ def import_gotland(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> dict[st
             "inscription": {
                 "transliteration": translit,
                 "ornamental": False,
-                "sections": parse_sections(translit),
+                "sections": parse_sections(per, translit),
                 "rune_variant": None,
                 "rune_types_raw": imp.clean_opt(row["Runtyper"]),
                 "style": imp.clean_opt(row["Stilgruppering"]),
@@ -281,11 +286,12 @@ def write_report(
         "# Import Report: Medieval Gotland",
         "",
         f"Source archive: `{cfg['archive']}` (SHA-256 `{cfg['sha256']}`, {cfg['version']}, updated {cfg['updated']}).",
-        "Records with the signature `G` whose `Period/Datering` starts with `M`.",
+        "Records with the signature `G` whose `Period/Datering` starts with `M` or is `?`.",
         "Gotland's older records are in `inscriptions/` and `inscriptions-viking/`.",
         "",
         f"- Records from Gotland in `RUNDATA.xls`: {counts['gotland']}",
-        f"- Dated to the Middle Ages: {counts['selected']}",
+        f"- Dated to the Middle Ages: {counts['selected'] - counts['undated']}",
+        f"- Undated: {counts['undated']}",
         f"- Written to `{cfg['inscriptions_dir']}/`: {counts['written']}",
         f"- Carved words: {counts['tokens']}",
         f"- With the `FVN` word at the same position: {counts['with_fvn']}",
@@ -293,7 +299,7 @@ def write_report(
         "",
         "## Left out",
         "",
-        "Medieval records without a readable rune, and records from Gotland that are in none of the three corpora.",
+        "Records without a readable rune, and records from Gotland that are in none of the three corpora.",
         "",
         "| Signum | Period/Datering | Reason |",
         "| --- | --- | --- |",

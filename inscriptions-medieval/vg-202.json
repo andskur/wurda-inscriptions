@@ -1,0 +1,259 @@
+{
+  "format_version": 1,
+  "id": "vg-202",
+  "signum": "Vg 202",
+  "rundata_signum": "Vg 202 †M",
+  "other_signa": [
+    "L 1938"
+  ],
+  "language": "non",
+  "object": {
+    "type": "dörrbeslag",
+    "object_type_sv": "dörrbeslag",
+    "object_type_en": "door fitting",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "järn",
+    "material_sv": "järn",
+    "material_en": "iron",
+    "find_place": {
+      "place": "Fredsbergs kyrka",
+      "parish": "Fredsbergs sn",
+      "district": "Vadsbo hd",
+      "municipality": "Töreboda",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M s 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[sær : ma(g)a^l trab ormin : suen ant^ræs]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[sær : ma(g)a^l trab ormin : suen ant^ræs]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Ser: \"Mikael drap orminn. \"Svæinn. \"Andreas.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 202 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Sér: \"Mikjáll drap orminn. \"Sveinn. \"Andreas.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 202 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "See: Mikjáll killed the snake. Sveinn. Andreas.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 202 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "[sær",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "sær",
+      "fvn": "Sér:",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ma(g)a^l",
+      "span": {
+        "start": 8,
+        "end": 16
+      },
+      "normalised": "magal",
+      "fvn": "Mikjáll",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "trab",
+      "span": {
+        "start": 17,
+        "end": 21
+      },
+      "normalised": "trab",
+      "fvn": "drap",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/drepa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "drap",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 202 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "drepa",
+              "url": "https://en.wiktionary.org/wiki/drepa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "drepa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "ormin",
+      "span": {
+        "start": 22,
+        "end": 27
+      },
+      "normalised": "ormin",
+      "fvn": "orminn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ormr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "orminn",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 202 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ormr",
+              "url": "https://en.wiktionary.org/wiki/ormr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ormr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "suen",
+      "span": {
+        "start": 30,
+        "end": 34
+      },
+      "normalised": "suen",
+      "fvn": "Sveinn",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/sveinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Sveinn",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 202 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Sveinn",
+              "url": "https://en.wiktionary.org/wiki/Sveinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Sveinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "ant^ræs]",
+      "span": {
+        "start": 35,
+        "end": 44
+      },
+      "normalised": "antræs",
+      "fvn": "Andreas",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -22,12 +22,13 @@ def linked(rec: dict) -> dict[str, str]:
 
 
 class ImportTests(unittest.TestCase):
-    def test_selects_only_medieval_gotland(self) -> None:
-        self.assertTrue(imp_g.is_medieval_gotland("G 13 M", "M trol. 1300-t"))
-        self.assertTrue(imp_g.is_medieval_gotland("G 357 M?", "M? Ej äldre än 1500-t"))
-        self.assertFalse(imp_g.is_medieval_gotland("G 110 $", "V"))
-        self.assertFalse(imp_g.is_medieval_gotland("Gs 1 M", "M"))
-        self.assertFalse(imp_g.is_medieval_gotland("G 202 †SENTIDA", "Sentida 1568, 1621"))
+    def test_selects_medieval_and_undated_gotland(self) -> None:
+        self.assertTrue(imp_g.is_medieval_or_undated_gotland("G 13 M", "M trol. 1300-t"))
+        self.assertTrue(imp_g.is_medieval_or_undated_gotland("G 357 M?", "M? Ej äldre än 1500-t"))
+        self.assertTrue(imp_g.is_medieval_or_undated_gotland("G 279", "?"))
+        self.assertFalse(imp_g.is_medieval_or_undated_gotland("G 110 $", "V"))
+        self.assertFalse(imp_g.is_medieval_or_undated_gotland("Gs 1 M", "M"))
+        self.assertFalse(imp_g.is_medieval_or_undated_gotland("G 202 †SENTIDA", "Sentida 1568, 1621"))
 
     def test_damaged_places_keep_the_words_aligned(self) -> None:
         words = imp_g.align("ok : ... : giera : stain", "ok ... gera stein")
@@ -66,7 +67,7 @@ class LinkTests(unittest.TestCase):
         link_g.link_record(rec, self.words)
         horse = next(t for t in rec["tokens"] if t["raw"] == "iu")
         self.assertEqual([ln["entry"] for ln in horse["links"]], ["non/jor-1"])
-        self.assertEqual(horse["links"][0]["basis"], "fvn_analyse_unique")
+        self.assertIn("data/viking-words.tsv", horse["links"][0]["why"])
         self.assertIsNone(horse["unlinked_reason"])
 
     def test_unread_runes_are_not_linked(self) -> None:

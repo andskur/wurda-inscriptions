@@ -1,0 +1,424 @@
+{
+  "format_version": 1,
+  "id": "n-264",
+  "signum": "N 264",
+  "rundata_signum": "N 264 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "mursten",
+    "object_type_sv": "mursten",
+    "object_type_en": "wall stone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "täljsten",
+    "material_sv": "täljsten",
+    "material_en": "soapstone",
+    "find_place": {
+      "place": "Utstein kloster",
+      "parish": "Mosterøy sn",
+      "district": "Rogaland fylke",
+      "municipality": "Rennesøy",
+      "country": "NO"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A [biþer : kiþi-] §BP + biþir firir · sial · [ranuils ·+] §BQ + biþir firir · sial · [ransual a^u-]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[biþer : kiþi-]"
+          }
+        ]
+      },
+      {
+        "label": "§BP",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ biþir firir · sial · [ranuils ·+]"
+          }
+        ]
+      },
+      {
+        "label": "§BQ",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ biþir firir · sial · [ransual a^u-]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A Biðið fyri[r] §BP Biðið fyrir sál \"Randviðs(?). §BQ Biðið fyrir sál \"Ragnvalds ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 264 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Biðið fyri[r] §BP Biðið fyrir sál \"Randviðs(?). §BQ Biðið fyrir sál \"Ragnvalds ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 264 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Pray for §BP Pray for Randviðr's(?) soul. §BQ Pray for Ragnvaldr's soul ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 264 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "[biþer",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "biþer",
+      "fvn": "Biðið",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "kiþi-]",
+      "span": {
+        "start": 14,
+        "end": 21
+      },
+      "normalised": "kiþi-",
+      "fvn": "fyri[r]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§BP",
+      "raw": "biþir",
+      "span": {
+        "start": 29,
+        "end": 35
+      },
+      "normalised": "biþir",
+      "fvn": "Biðið",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bidja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "biðið",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 264 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "biðja",
+              "url": "https://en.wiktionary.org/wiki/bi%C3%B0ja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "biðja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§BP",
+      "raw": "firir",
+      "span": {
+        "start": 36,
+        "end": 41
+      },
+      "normalised": "firir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 264 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fyrir",
+              "url": "https://en.wiktionary.org/wiki/fyrir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "fyrir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§BP",
+      "raw": "sial",
+      "span": {
+        "start": 45,
+        "end": 49
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 264 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sál",
+              "url": "https://en.wiktionary.org/wiki/sál",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sál"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§BP",
+      "raw": "[ranuils",
+      "span": {
+        "start": 53,
+        "end": 61
+      },
+      "normalised": "ranuils",
+      "fvn": "Randviðs(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§BQ",
+      "raw": "biþir",
+      "span": {
+        "start": 74,
+        "end": 80
+      },
+      "normalised": "biþir",
+      "fvn": "Biðið",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bidja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "biðið",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 264 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "biðja",
+              "url": "https://en.wiktionary.org/wiki/bi%C3%B0ja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "biðja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§BQ",
+      "raw": "firir",
+      "span": {
+        "start": 81,
+        "end": 86
+      },
+      "normalised": "firir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 264 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fyrir",
+              "url": "https://en.wiktionary.org/wiki/fyrir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "fyrir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§BQ",
+      "raw": "sial",
+      "span": {
+        "start": 90,
+        "end": 94
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 264 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sál",
+              "url": "https://en.wiktionary.org/wiki/sál",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sál"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§BQ",
+      "raw": "[ransual",
+      "span": {
+        "start": 98,
+        "end": 106
+      },
+      "normalised": "ransual",
+      "fvn": "Ragnvalds",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "§BQ",
+      "raw": "a^u-]",
+      "span": {
+        "start": 107,
+        "end": 112
+      },
+      "normalised": "au-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

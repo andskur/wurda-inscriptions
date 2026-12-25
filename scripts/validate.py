@@ -34,6 +34,10 @@ def check_schema(
         errors.append(f"{path}: {loc}: {err.message}")
 
 
+# Folders of the medieval corpora with their configuration files.
+MEDIEVAL_CORPORA = (("inscriptions-medieval", "medieval.json"), ("inscriptions-gotland", "gotland-medieval.json"))
+
+
 def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
     errors: list[str] = []
 
@@ -105,20 +109,26 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
                 )
             )
 
-    gotland_files = sorted((root / "inscriptions-gotland").glob("*.json"))
-    if gotland_files:
-        taken = {p.stem for d in ("inscriptions", "inscriptions-viking") for p in (root / d).glob("*.json")}
-        errors.extend(
-            f"{path}: id '{path.stem}' also appears in another corpus"
-            for path in gotland_files
-            if path.stem in taken
-        )
-        gotland_cfg = json.loads((root / "config" / "gotland-medieval.json").read_text(encoding="utf-8"))
+    taken = {p.stem for d in ("inscriptions", "inscriptions-viking") for p in (root / d).glob("*.json")}
+    for folder, config in MEDIEVAL_CORPORA:
+        med_files = sorted((root / folder).glob("*.json"))
+        if not med_files:
+            continue
+        for mf in med_files:
+            if mf.stem in taken:
+                errors.append(
+                    f"{mf}: id '{mf.stem}' also appears in another corpus (corpora must not share IDs)"
+                )
+        taken.update(p.stem for p in med_files)
+        med_cfg_path = root / "config" / config
+        med_sha = expected_sha
+        if med_cfg_path.is_file():
+            med_sha = json.loads(med_cfg_path.read_text(encoding="utf-8")).get("sha256")
         errors.extend(
             _validate_corpus_dir(
-                gotland_files,
+                med_files,
                 inscription_schema,
-                gotland_cfg.get("sha256"),
+                med_sha,
                 vocab,
                 known_reviewers,
                 require_vocab_en=False,
@@ -194,7 +204,7 @@ def _validate_corpus_dir(
                         errors.append(
                             f"{path}: object.{raw_key} {raw_val!r} missing from data/vocabulary-sv-en.tsv ({category})"
                         )
-                elif en_val != expected_en:
+                elif en_val != expected_en and (require_vocab_en or en_val is not None):
                     errors.append(
                         f"{path}: object.{en_key} ({en_val!r}) != vocabulary translation ({expected_en!r})"
                     )
@@ -247,12 +257,14 @@ def main() -> int:
     count = len(list((ROOT / "inscriptions").glob("*.json")))
     viking_dir = ROOT / "inscriptions-viking"
     v_count = len(list(viking_dir.glob("*.json"))) if viking_dir.is_dir() else 0
-    if v_count:
-        g_count = len(list((ROOT / "inscriptions-gotland").glob("*.json")))
+    med_count = sum(len(list((ROOT / folder).glob("*.json"))) for folder, _ in MEDIEVAL_CORPORA)
+    if v_count and med_count:
         print(
-            f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse, {v_count} Viking Age"
-            f" and {g_count} medieval inscription file(s)."
+            f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse, "
+            f"{v_count} Viking Age, and {med_count} medieval inscription file(s)."
         )
+    elif v_count:
+        print(f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse and {v_count} Viking Age inscription file(s).")
     else:
         print(f"Validated reviewers.yaml, config/source.json, and {count} inscription file(s).")
     return 0

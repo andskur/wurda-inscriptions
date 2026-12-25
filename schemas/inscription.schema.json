@@ -46,6 +46,10 @@
       "type": "array",
       "items": { "$ref": "#/$defs/Reading" }
     },
+    "language": {
+      "type": "string",
+      "enum": ["non", "latin", "mixed", "unknown"]
+    },
     "tokens": {
       "type": "array",
       "items": { "$ref": "#/$defs/Token" }
@@ -113,7 +117,8 @@
             "viking_and_medieval",
             "viking_uncertain",
             "medieval",
-            "medieval_uncertain"
+            "medieval_uncertain",
+            "undated"
           ]
         },
         "year_from": { "type": ["integer", "null"] },
@@ -178,7 +183,7 @@
         "variant_group": { "type": ["string", "null"] },
         "period": {
           "type": "string",
-          "enum": ["proto_norse", "viking", "medieval", "other"]
+          "enum": ["proto_norse", "viking", "medieval", "undated", "other"]
         },
         "lines": {
           "type": "array",
@@ -203,7 +208,7 @@
           "type": ["array", "null"],
           "items": {
             "type": "string",
-            "enum": ["long-branch", "short-twig", "staveless"]
+            "enum": ["long-branch", "short-twig", "staveless", "medieval"]
           }
         },
         "rune_types_raw": {
@@ -405,6 +410,7 @@
             "lacuna",
             "uncertain_reading",
             "latin_script",
+            "latin_text",
             "futhark_row",
             "non_lexical",
             "name_unmatched",

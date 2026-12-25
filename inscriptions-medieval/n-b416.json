@@ -1,0 +1,1015 @@
+{
+  "format_version": 1,
+  "id": "n-b416",
+  "signum": "N B416",
+  "rundata_signum": "N B416 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "fyrkantig pinne",
+    "object_type_sv": "fyrkantig pinne",
+    "object_type_en": "four-sided stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Gullskoen, Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 0/37672",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1250-1300 (?)",
+    "period": "medieval",
+    "year_from": 1250,
+    "year_to": 1300,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A ... -ø(g)na^n t^reng · a · bloþ(e) · (s)(p)(r)(e)ngir §B --ota · r^æyni · ga^utu- · ra^nar · lioma · (g)o^no^n-s · -o-- §C -þ · urab(e)t^r(e) · hlufu §D - · hia · o^rlæik · þin^num · æinskis · u^ærþr · um · kumna · færþir",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... -ø(g)na^n t^reng · a · bloþ(e) · (s)(p)(r)(e)ngir"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "--ota · r^æyni · ga^utu- · ra^nar · lioma · (g)o^no^n-s · -o--"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "-þ · urab(e)t^r(e) · hlufu"
+          }
+        ]
+      },
+      {
+        "label": "§D",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "- · hia · o^rlæik · þin^num · æinskis · u^ærþr · um · kumna · færþir"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A ... [fr]oknan dreng, á blóði sprengir, §B <--ota> reyni gautu[m] \"Ránar ljóma konun[g]s [d]ó[mi]. §C ... <urabitri> <hlufu> §D ... hjá ôrleik þínum einskis verðr um gumna ferðir.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B416 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A ... [fr]oknan dreng, á blóði sprengir, §B <--ota> reyni gautu[m] \"Ránar ljóma konun[g]s [d]ó[mi]. §C ... <urabitri> <hlufu> §D ... hjá ôrleik þínum einskis verðr um gumna ferðir.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B416 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "[Norska] §A ... den modige mannen, med blodet sprenger, §B ... (mot) prøve-gauter (= menn) Ráns (= havgudinnens) glans (dvs. gull) med kongens (dom). §D ... [min sparsommelighet?] er ingenting verd blant grupper av mennesker i forhold til din gavmildhet.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B416 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "-ø(g)na^n",
+      "span": {
+        "start": 8,
+        "end": 18
+      },
+      "normalised": "-øgnan",
+      "fvn": "[fr]oknan",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "t^reng",
+      "span": {
+        "start": 19,
+        "end": 25
+      },
+      "normalised": "treng",
+      "fvn": "dreng",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/drengr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "dreng",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "drengr",
+              "url": "https://en.wiktionary.org/wiki/drengr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "drengr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "a",
+      "span": {
+        "start": 29,
+        "end": 30
+      },
+      "normalised": "a",
+      "fvn": "á",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/a-10",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-11",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-7",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-8",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-9",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/aer-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ær",
+              "url": "https://en.wiktionary.org/wiki/%C3%A6r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ær"
+            }
+          ]
+        },
+        {
+          "entry": "non/ai-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ái",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1i",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ái"
+            }
+          ]
+        },
+        {
+          "entry": "non/eiga-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eiga",
+              "url": "https://en.wiktionary.org/wiki/eiga",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "eiga"
+            }
+          ]
+        },
+        {
+          "entry": "non/o-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ǫ́",
+              "url": "https://en.wiktionary.org/wiki/%C7%AB%CC%81",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ǫ́"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "bloþ(e)",
+      "span": {
+        "start": 34,
+        "end": 42
+      },
+      "normalised": "bloþe",
+      "fvn": "blóði",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "(s)(p)(r)(e)ngir",
+      "span": {
+        "start": 46,
+        "end": 62
+      },
+      "normalised": "sprengir",
+      "fvn": "sprengir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "--ota",
+      "span": {
+        "start": 67,
+        "end": 72
+      },
+      "normalised": "--ota",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "r^æyni",
+      "span": {
+        "start": 76,
+        "end": 83
+      },
+      "normalised": "ræyni",
+      "fvn": "reyni",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reyna-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "reyni",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reyna",
+              "url": "https://en.wiktionary.org/wiki/reyna",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "reyna"
+            }
+          ]
+        },
+        {
+          "entry": "non/reynir-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "reyni",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reynir",
+              "url": "https://en.wiktionary.org/wiki/reynir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "reynir"
+            }
+          ]
+        },
+        {
+          "entry": "non/reynir-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "reyni",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reynir",
+              "url": "https://en.wiktionary.org/wiki/reynir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "reynir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "ga^utu-",
+      "span": {
+        "start": 87,
+        "end": 94
+      },
+      "normalised": "gautu-",
+      "fvn": "gautu[m]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 8,
+      "section": "§B",
+      "raw": "ra^nar",
+      "span": {
+        "start": 98,
+        "end": 104
+      },
+      "normalised": "ranar",
+      "fvn": "Ránar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "lioma",
+      "span": {
+        "start": 108,
+        "end": 113
+      },
+      "normalised": "lioma",
+      "fvn": "ljóma",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ljoma-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "ljóma",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ljóma",
+              "url": "https://en.wiktionary.org/wiki/ljóma",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ljóma"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§B",
+      "raw": "(g)o^no^n-s",
+      "span": {
+        "start": 117,
+        "end": 128
+      },
+      "normalised": "gonon-s",
+      "fvn": "konun[g]s",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 11,
+      "section": "§B",
+      "raw": "-o--",
+      "span": {
+        "start": 132,
+        "end": 136
+      },
+      "normalised": "-o--",
+      "fvn": "[d]ó[mi]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 12,
+      "section": "§C",
+      "raw": "-þ",
+      "span": {
+        "start": 141,
+        "end": 144
+      },
+      "normalised": "-þ",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 13,
+      "section": "§C",
+      "raw": "urab(e)t^r(e)",
+      "span": {
+        "start": 148,
+        "end": 161
+      },
+      "normalised": "urabetre",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 14,
+      "section": "§C",
+      "raw": "hlufu",
+      "span": {
+        "start": 165,
+        "end": 170
+      },
+      "normalised": "hlufu",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 15,
+      "section": "§D",
+      "raw": "hia",
+      "span": {
+        "start": 180,
+        "end": 183
+      },
+      "normalised": "hia",
+      "fvn": "hjá",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "hjá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hjá",
+              "url": "https://en.wiktionary.org/wiki/hj%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hjá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "§D",
+      "raw": "o^rlæik",
+      "span": {
+        "start": 187,
+        "end": 195
+      },
+      "normalised": "orlæik",
+      "fvn": "ôrleik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/orleikr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "ǫrleik",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ǫrleikr",
+              "url": "https://en.wiktionary.org/wiki/%C7%ABrleikr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ǫrleikr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 17,
+      "section": "§D",
+      "raw": "þin^num",
+      "span": {
+        "start": 199,
+        "end": 207
+      },
+      "normalised": "þinnum",
+      "fvn": "þínum",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 18,
+      "section": "§D",
+      "raw": "æinskis",
+      "span": {
+        "start": 211,
+        "end": 219
+      },
+      "normalised": "æinskis",
+      "fvn": "einskis",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 19,
+      "section": "§D",
+      "raw": "u^ærþr",
+      "span": {
+        "start": 223,
+        "end": 231
+      },
+      "normalised": "uærþr",
+      "fvn": "verðr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/verda-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "verðr",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "verða",
+              "url": "https://en.wiktionary.org/wiki/ver%C3%B0a",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "verða"
+            }
+          ]
+        },
+        {
+          "entry": "non/verdr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "verðr",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "verðr",
+              "url": "https://en.wiktionary.org/wiki/ver%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "verðr"
+            }
+          ]
+        },
+        {
+          "entry": "non/verdr-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "verðr",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "verðr",
+              "url": "https://en.wiktionary.org/wiki/ver%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "verðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 20,
+      "section": "§D",
+      "raw": "um",
+      "span": {
+        "start": 235,
+        "end": 237
+      },
+      "normalised": "um",
+      "fvn": "um",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/um-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "um",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "um",
+              "url": "https://en.wiktionary.org/wiki/um",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "um"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 21,
+      "section": "§D",
+      "raw": "kumna",
+      "span": {
+        "start": 241,
+        "end": 246
+      },
+      "normalised": "kumna",
+      "fvn": "gumna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gumi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gumna",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gumi",
+              "url": "https://en.wiktionary.org/wiki/gumi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "gumi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 22,
+      "section": "§D",
+      "raw": "færþir",
+      "span": {
+        "start": 250,
+        "end": 258
+      },
+      "normalised": "færþir",
+      "fvn": "ferðir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ferd-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "ferðir",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ferð",
+              "url": "https://en.wiktionary.org/wiki/fer%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ferð"
+            }
+          ]
+        },
+        {
+          "entry": "non/ferja-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "ferðir",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B416 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ferja",
+              "url": "https://en.wiktionary.org/wiki/ferja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ferja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

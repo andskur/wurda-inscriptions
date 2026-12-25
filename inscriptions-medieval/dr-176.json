@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "id": "dr-176",
+  "signum": "DR 176",
+  "rundata_signum": "DR 176 M",
+  "other_signa": [
+    "DK Fyn 39"
+  ],
+  "language": "non",
+  "object": {
+    "type": "rökelsekar",
+    "object_type_sv": "rökelsekar",
+    "object_type_en": "censer",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "bronslegering",
+    "material_sv": "bronslegering",
+    "material_en": "bronze alloy",
+    "find_place": {
+      "place": "Hundstrup",
+      "parish": "Hundstrup sn",
+      "district": "Sallinge hd, Fyn",
+      "municipality": "Svendborg",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet (D. 10259)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1200-1250",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1250,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "magistæ^r røþ",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "magistæ^r røþ"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Magister \"Røþ.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 176 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Magister \"Rauðr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 176 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Master Red.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 176 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "magistæ^r",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": "magistær",
+      "fvn": "Magister",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "røþ",
+      "span": {
+        "start": 11,
+        "end": 16
+      },
+      "normalised": "røþ",
+      "fvn": "Rauðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

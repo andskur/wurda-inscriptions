@@ -1,0 +1,472 @@
+{
+  "format_version": 1,
+  "id": "dr-111",
+  "signum": "DR 111",
+  "rundata_signum": "DR 111 $M",
+  "other_signa": [
+    "L 1837",
+    "DK MJy 62"
+  ],
+  "language": "non",
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Gesing 1",
+      "parish": "Gjesing sn (Gesing)",
+      "district": "Skast hd, Nørrejylland",
+      "municipality": "Esbjerg",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet (nr DLXVI)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M s 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A þuæþ ÷ gæþi ÷ þRni ÷ øæuf : Rfæ : þRriæ ÷ æbi ÷ sun ÷ la^khæ §B (÷) yis ÷ beþ(i)(R) ÷ m[ar](i) : (n)aa^bisR^ll ÷ niklaøs : gæti §C {HORDER}u{S}/{HO}r{DE}ru{S}",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þuæþ ÷ gæþi ÷ þRni ÷ øæuf : Rfæ : þRriæ ÷ æbi ÷ sun ÷ la^khæ"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(÷) yis ÷ beþ(i)(R) ÷ m[ar](i) : (n)aa^bisR^ll ÷ niklaøs : gæti"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "{HORDER}u{S}/{HO}r{DE}ru{S}"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"<þuæþ> gærþi þænni hwælf yfæ \"Þyrger \"Æbba sun \"Lagæ §B <yis> <beþiR> <mari> ... \"Niklaos gæti. §C \"{Horder}u{s}/\"{Ho}r{de}ru{s}.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 111 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"<þuæþ> gerði þetta hvalf yfir \"Þyrgeir \"Ebba son \"Lági §B <yis> <beþiR> <mari> ... \"Nikulás gæti. §C \"{Horder}u{s}/\"{Ho}r{de}ru{s}.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 111 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A <þuæþ> made this vault over Þyrgeirr Short Ebbi's son. §B <yis> <beþiR> <mari> ... May Nikulás protect. §C Horderus.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 111 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "þuæþ",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "þuæþ",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "gæþi",
+      "span": {
+        "start": 15,
+        "end": 21
+      },
+      "normalised": "gæþi",
+      "fvn": "gerði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gerði",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 111 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gera",
+              "url": "https://en.wiktionary.org/wiki/gera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "gera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "þRni",
+      "span": {
+        "start": 25,
+        "end": 30
+      },
+      "normalised": "þRni",
+      "fvn": "þetta",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þetta",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 111 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "øæuf",
+      "span": {
+        "start": 34,
+        "end": 40
+      },
+      "normalised": "øæuf",
+      "fvn": "hvalf",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "Rfæ",
+      "span": {
+        "start": 43,
+        "end": 47
+      },
+      "normalised": "Rfæ",
+      "fvn": "yfir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/yfir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "yfir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 111 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "yfir",
+              "url": "https://en.wiktionary.org/wiki/yfir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "yfir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "þRriæ",
+      "span": {
+        "start": 50,
+        "end": 57
+      },
+      "normalised": "þRriæ",
+      "fvn": "Þyrgeir",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "æbi",
+      "span": {
+        "start": 61,
+        "end": 65
+      },
+      "normalised": "æbi",
+      "fvn": "Ebba",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "sun",
+      "span": {
+        "start": 69,
+        "end": 72
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 111 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "la^khæ",
+      "span": {
+        "start": 76,
+        "end": 83
+      },
+      "normalised": "lakhæ",
+      "fvn": "Lági",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "yis",
+      "span": {
+        "start": 93,
+        "end": 96
+      },
+      "normalised": "yis",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 10,
+      "section": "§B",
+      "raw": "beþ(i)(R)",
+      "span": {
+        "start": 100,
+        "end": 110
+      },
+      "normalised": "beþiR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§B",
+      "raw": "m[ar](i)",
+      "span": {
+        "start": 114,
+        "end": 122
+      },
+      "normalised": "mari",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 12,
+      "section": "§B",
+      "raw": "(n)aa^bisR^ll",
+      "span": {
+        "start": 125,
+        "end": 138
+      },
+      "normalised": "naabisRll",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 13,
+      "section": "§B",
+      "raw": "niklaøs",
+      "span": {
+        "start": 142,
+        "end": 150
+      },
+      "normalised": "niklaøs",
+      "fvn": "Nikulás",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 14,
+      "section": "§B",
+      "raw": "gæti",
+      "span": {
+        "start": 153,
+        "end": 158
+      },
+      "normalised": "gæti",
+      "fvn": "gæti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gaeta-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gæti",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 111 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gæta",
+              "url": "https://en.wiktionary.org/wiki/g%C3%A6ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "gæta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "§C",
+      "raw": "{HORDER}u{S}/{HO}r{DE}ru{S}",
+      "span": {
+        "start": 163,
+        "end": 190
+      },
+      "normalised": "HORDERuS/HOrDEruS",
+      "fvn": "{Horder}u{s}/\"{Ho}r{de}ru{s}",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

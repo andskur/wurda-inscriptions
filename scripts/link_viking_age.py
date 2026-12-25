@@ -129,6 +129,47 @@ def load_pack_index(
     return pack_version, entries, by_lemma_exact, by_form_exact
 
 
+def load_word_list(path: pathlib.Path) -> dict[tuple[str, bool], list[tuple[frozenset[str], str]]]:
+    """Read data/viking-words.tsv: (fvn, is_name) -> [(signa_set, entry_id)]."""
+    words: dict[tuple[str, bool], list[tuple[frozenset[str], str]]] = collections.defaultdict(list)
+    if not path.exists():
+        return words
+    lines = [ln for ln in path.read_text(encoding="utf-8").splitlines() if ln and ln[0] != "#"]
+    for line in lines[1:]:
+        parts = line.split("\t")
+        if len(parts) < 4:
+            raise ValueError(f"{path}: malformed row {line!r}")
+        fvn, kind, signa, entry = parts[0], parts[1], parts[2], parts[3]
+        if kind not in ("word", "name"):
+            raise ValueError(f"{path}: unknown kind {kind!r}")
+        only = frozenset(s.strip() for s in signa.split(",") if s.strip())
+        key_word = norm_fvn(fvn)
+        words[(key_word, kind == "name")].append((only, entry))
+    return words
+
+
+def lookup_word_list(
+    words: dict[tuple[str, bool], list[tuple[frozenset[str], str]]],
+    norm: str,
+    is_name: bool,
+    signum: str,
+) -> str | None:
+    """Return the unique verified entry ID for (norm, is_name, signum), or None."""
+    rows = words.get((norm, is_name), [])
+    if not rows:
+        return None
+    # Specific signum matches override unscoped defaults when both exist.
+    specific = {entry for only, entry in rows if only and signum in only}
+    if len(specific) == 1:
+        return next(iter(specific))
+    if len(specific) > 1:
+        return None
+    general = {entry for only, entry in rows if not only}
+    if len(general) == 1:
+        return next(iter(general))
+    return None
+
+
 def is_diacritic_exact(
     norm: str, eid: str, entry: dict[str, Any], by_form_exact: dict[str, set[str]]
 ) -> bool:
@@ -142,8 +183,26 @@ def decide_token(
     exact_lemmas: list[str],
     entries: dict[str, dict[str, Any]],
     by_form_exact: dict[str, set[str]],
+    *,
+    signum: str = "",
+    word_list: dict[tuple[str, bool], list[tuple[frozenset[str], str]]] | None = None,
 ) -> tuple[str, str, list[str], str]:
-    """Return (status, basis, candidate_entry_ids, why)."""
+    """Return (status, basis, candidate_entry_ids, why).
+
+    Only pairs verified against Rundata's English translations in `data/viking-words.tsv`
+    are accepted (`basis = "translated_word_list"`). A unique dictionary match is never
+    accepted automatically, because the true lemma may lack stored forms.
+    """
+    if word_list is not None:
+        verified = lookup_word_list(word_list, norm, is_name, signum)
+        if verified is not None and verified in entries:
+            return (
+                "accepted",
+                "translated_word_list",
+                [verified],
+                "verified against Rundata English translation in data/viking-words.tsv",
+            )
+
     cand_ids: set[str] = set()
     for hit in analyse_hits:
         eid = hit.get("entry_id")
@@ -160,7 +219,7 @@ def decide_token(
                 "proposed",
                 "fvn_name_unmatched",
                 propn_ids,
-                f"proper name rule demoted below 98% gate ({len(propn_ids)} PROPN candidate(s))",
+                f"proper name not in verified word list ({len(propn_ids)} PROPN candidate(s))",
             )
         return ("unlinked", "name_unmatched", [], "no PROPN candidate in pack")
 
@@ -168,22 +227,6 @@ def decide_token(
         return ("unlinked", "no_entry", [], "no non-guess candidate in pack")
 
     ordered = sorted(cand_ids)
-    if len(ordered) == 1:
-        eid = ordered[0]
-        if is_diacritic_exact(norm, eid, entries[eid], by_form_exact):
-            return (
-                "accepted",
-                "fvn_analyse_unique",
-                ordered,
-                "unique non-guess entry match (diacritic-exact)",
-            )
-        return (
-            "proposed",
-            "fvn_analyse_ambiguous",
-            ordered,
-            "unique candidate matches only after diacritic folding",
-        )
-
     exact_ids = [
         eid for eid in ordered if is_diacritic_exact(norm, eid, entries[eid], by_form_exact)
     ]
@@ -191,7 +234,7 @@ def decide_token(
         "proposed",
         "fvn_analyse_ambiguous",
         ordered,
-        f"{len(ordered)} candidates ({len(exact_ids)} diacritic-exact)",
+        f"not in verified word list ({len(ordered)} candidate(s), {len(exact_ids)} diacritic-exact)",
     )
 
 
@@ -238,6 +281,7 @@ def main() -> int:
     ap.add_argument("--pack", type=pathlib.Path, required=True)
     ap.add_argument("--wurda-bin", type=pathlib.Path, required=True)
     ap.add_argument("--cache", type=pathlib.Path, required=True)
+    ap.add_argument("--words-tsv", type=pathlib.Path)
     ap.add_argument("--sample-out", type=pathlib.Path)
     ap.add_argument("--seed", type=int, default=20261228)
     ap.add_argument("--sample-size", type=int, default=200)
@@ -248,6 +292,8 @@ def main() -> int:
     repo = args.repo.resolve()
     vdir = repo / "inscriptions-viking"
     files = sorted(vdir.glob("*.json"))
+    words_path = args.words_tsv if args.words_tsv else repo / "data" / "viking-words.tsv"
+    word_list = load_word_list(words_path)
     pack_version, entries, by_lemma_exact, by_form_exact = load_pack_index(args.jsonl)
 
     records: list[tuple[pathlib.Path, dict[str, Any]]] = []
@@ -335,7 +381,7 @@ def main() -> int:
                     tok["unlinked_reason"] = "unmatched_pending"
                 counts["no_fvn_aligned"] += 1
                 continue
-            if is_uncertain_or_supplied(tok["raw"], fvn):
+            if "/" in tok["raw"] or "/" in fvn or is_uncertain_or_supplied(tok["raw"], fvn):
                 tok["links"] = []
                 tok["unlinked_reason"] = (
                     "lacuna"
@@ -360,6 +406,8 @@ def main() -> int:
                 by_lemma_exact.get(norm, []),
                 entries,
                 by_form_exact,
+                signum=data["signum"],
+                word_list=word_list,
             )
 
             if status == "accepted":

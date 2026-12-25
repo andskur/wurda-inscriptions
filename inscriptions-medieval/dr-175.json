@@ -1,0 +1,352 @@
+{
+  "format_version": 1,
+  "id": "dr-175",
+  "signum": "DR 175",
+  "rundata_signum": "DR 175 M",
+  "other_signa": [
+    "L 1959",
+    "DK Fyn 33"
+  ],
+  "language": "mixed",
+  "object": {
+    "type": "rökelsekar",
+    "object_type_sv": "rökelsekar",
+    "object_type_en": "censer",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "bronslegering",
+    "material_sv": "bronslegering",
+    "material_en": "bronze alloy",
+    "find_place": {
+      "place": "Hesselager",
+      "parish": "Hesselager sn",
+      "district": "Gudme hd, Fyn",
+      "municipality": "Svendborg",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet (440)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1200-1250",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1250,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ mæst^æ^r : iako^p ÷ ry^þ ÷ a^f sinnæbu^uhr ÷ gør^æ · mik : gesus krist",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ mæst^æ^r : iako^p ÷ ry^þ ÷ a^f sinnæbu^uhr ÷ gør^æ · mik : gesus krist"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Mæstær \"Iakop \"Røþ af \"Swinæburg gørþæ mik. \"Iesus \"Krist.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 175 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Meistari \"Jakob \"Rauðr af \"Svineburg gerði mik. \"Jésús \"Kristr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 175 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Master Jakob Red of Svineburg made me. Jesus Christ.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 175 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "mæst^æ^r",
+      "span": {
+        "start": 2,
+        "end": 12
+      },
+      "normalised": "mæstær",
+      "fvn": "Meistari",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/meistari-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "meistari",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 175 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "meistari",
+              "url": "https://en.wiktionary.org/wiki/meistari",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "meistari"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "iako^p",
+      "span": {
+        "start": 15,
+        "end": 21
+      },
+      "normalised": "iakop",
+      "fvn": "Jakob",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ry^þ",
+      "span": {
+        "start": 25,
+        "end": 30
+      },
+      "normalised": "ryþ",
+      "fvn": "Rauðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "a^f",
+      "span": {
+        "start": 34,
+        "end": 37
+      },
+      "normalised": "af",
+      "fvn": "af",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/af-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "af",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 175 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "af",
+              "url": "https://en.wiktionary.org/wiki/af",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "af"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "sinnæbu^uhr",
+      "span": {
+        "start": 38,
+        "end": 50
+      },
+      "normalised": "sinnæbuuhr",
+      "fvn": "Svineburg",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "gør^æ",
+      "span": {
+        "start": 54,
+        "end": 61
+      },
+      "normalised": "gøræ",
+      "fvn": "gerði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gerði",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 175 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gera",
+              "url": "https://en.wiktionary.org/wiki/gera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "gera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "mik",
+      "span": {
+        "start": 65,
+        "end": 68
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/mik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 175 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mik",
+              "url": "https://en.wiktionary.org/wiki/mik",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "mik"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "gesus",
+      "span": {
+        "start": 71,
+        "end": 76
+      },
+      "normalised": "gesus",
+      "fvn": "Jésús",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "krist",
+      "span": {
+        "start": 77,
+        "end": 82
+      },
+      "normalised": "krist",
+      "fvn": "Kristr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/kristr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Kristr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 175 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Kristr",
+              "url": "https://en.wiktionary.org/wiki/Kristr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Kristr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -13,6 +13,7 @@ A carved word is linked when
 - the word list has exactly one entry for that word on that inscription.
 
 A word without such a link keeps what `scripts/link_viking_age.py` found for it, so run that script first.
+Its links can have the same basis, so `why` names the word list that a link comes from.
 """
 
 from __future__ import annotations
@@ -32,6 +33,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 WORDS = pathlib.Path("data") / "gotland-words.tsv"
 FOLDERS = ("inscriptions-gotland", "inscriptions-viking")
 BASIS = "translated_word_list"
+WHY = f"verified against Rundata English translation in {WORDS.as_posix()}"
 CLEAN_WORD_RE = re.compile(r"[^\W\d_]+")
 UNREAD_RE = re.compile(r"[-?/{}<>]|\.\.\.")
 
@@ -68,7 +70,7 @@ def link_record(rec: dict[str, Any], words: WordList) -> collections.Counter[str
     aligned = imp_g.align(translit, fvn_text)
     for tok in rec["tokens"]:
         counts["words"] += 1
-        tok["links"] = [ln for ln in tok["links"] if ln["basis"] != BASIS]
+        tok["links"] = [ln for ln in tok["links"] if ln.get("why") != WHY]
         start = len(raw_bytes[: tok["span"]["start"]].decode("utf-8"))
         word, is_name = imp_v.strip_fvn_word(aligned[start]) if start in aligned else (None, False)
         if word is not None:
@@ -94,6 +96,7 @@ def link_record(rec: dict[str, Any], words: WordList) -> collections.Counter[str
                 "basis": BASIS,
                 "status": "accepted",
                 "matched_form": word,
+                "why": WHY,
                 "sources": [
                     {
                         "kind": "rundata",
@@ -120,9 +123,9 @@ def link(root: pathlib.Path) -> dict[str, Any]:
             rec = json.loads(path.read_text(encoding="utf-8"))
             total.update(link_record(rec, words))
             total["inscriptions"] += 1
-            total["with_links"] += any(ln["basis"] == BASIS for t in rec["tokens"] for ln in t["links"])
+            total["with_links"] += any(ln.get("why") == WHY for t in rec["tokens"] for ln in t["links"])
             for tok in rec["tokens"]:
-                entries.update(ln["entry"] for ln in tok["links"] if ln["basis"] == BASIS)
+                entries.update(ln["entry"] for ln in tok["links"] if ln.get("why") == WHY)
                 if tok["unlinked_reason"] == "no_entry" and not tok["is_name"]:
                     missing[tok["fvn"]] += 1
             path.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

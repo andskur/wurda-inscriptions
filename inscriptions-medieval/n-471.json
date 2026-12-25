@@ -1,0 +1,401 @@
+{
+  "format_version": 1,
+  "id": "n-471",
+  "signum": "N 471",
+  "rundata_signum": "N 471 †M",
+  "other_signa": [
+    "L 1931"
+  ],
+  "language": "non",
+  "object": {
+    "type": "mursten",
+    "object_type_sv": "mursten",
+    "object_type_en": "wall stone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Nidaros domkirke, Trondheim",
+      "parish": "Trondheim",
+      "district": "Sør-Trøndelag fylke",
+      "municipality": "Trondheim",
+      "country": "NO"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P [þorualr sigurþr ristit ru--ar þisi] §Q [þorualr ÷ sigurþr ÷ ristit ÷ runor · þesa ÷]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[þorualr sigurþr ristit ru--ar þisi]"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[þorualr ÷ sigurþr ÷ ristit ÷ runor · þesa ÷]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P \"Þorvaldr \"Sigurðr ristit rú[n]ar þessar. §Q \"Þorvaldr \"Sigurðr ristit rúnar þessar.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 471 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P \"Þorvaldr \"Sigurðr ristit rú[n]ar þessar. §Q \"Þorvaldr \"Sigurðr ristit rúnar þessar.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 471 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P Þorvaldr (and) Sigurðr carved these runes §Q Þorvaldr (and) Sigurðr carved these runes",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 471 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "[þorualr",
+      "span": {
+        "start": 4,
+        "end": 13
+      },
+      "normalised": "þorualr",
+      "fvn": "Þorvaldr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§P",
+      "raw": "sigurþr",
+      "span": {
+        "start": 14,
+        "end": 22
+      },
+      "normalised": "sigurþr",
+      "fvn": "Sigurðr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/sigurdr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Sigurðr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 471 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Sigurðr",
+              "url": "https://en.wiktionary.org/wiki/Sigur%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Sigurðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§P",
+      "raw": "ristit",
+      "span": {
+        "start": 23,
+        "end": 29
+      },
+      "normalised": "ristit",
+      "fvn": "ristit",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rista-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ristit",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 471 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rísta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADsta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "rísta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§P",
+      "raw": "ru--ar",
+      "span": {
+        "start": 30,
+        "end": 36
+      },
+      "normalised": "ru--ar",
+      "fvn": "rú[n]ar",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§P",
+      "raw": "þisi]",
+      "span": {
+        "start": 37,
+        "end": 43
+      },
+      "normalised": "þisi",
+      "fvn": "þessar",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "§Q",
+      "raw": "[þorualr",
+      "span": {
+        "start": 48,
+        "end": 57
+      },
+      "normalised": "þorualr",
+      "fvn": "Þorvaldr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§Q",
+      "raw": "sigurþr",
+      "span": {
+        "start": 61,
+        "end": 69
+      },
+      "normalised": "sigurþr",
+      "fvn": "Sigurðr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/sigurdr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Sigurðr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 471 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Sigurðr",
+              "url": "https://en.wiktionary.org/wiki/Sigur%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Sigurðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§Q",
+      "raw": "ristit",
+      "span": {
+        "start": 73,
+        "end": 79
+      },
+      "normalised": "ristit",
+      "fvn": "ristit",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rista-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ristit",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 471 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rísta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADsta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "rísta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§Q",
+      "raw": "runor",
+      "span": {
+        "start": 83,
+        "end": 88
+      },
+      "normalised": "runor",
+      "fvn": "rúnar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/run-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rúnar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 471 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rún",
+              "url": "https://en.wiktionary.org/wiki/r%C3%BAn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "rún"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§Q",
+      "raw": "þesa",
+      "span": {
+        "start": 92,
+        "end": 97
+      },
+      "normalised": "þesa",
+      "fvn": "þessar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þessar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 471 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

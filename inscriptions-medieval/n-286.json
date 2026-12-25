@@ -1,0 +1,201 @@
+{
+  "format_version": 1,
+  "id": "n-286",
+  "signum": "N 286",
+  "rundata_signum": "N 286 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "dopfunt",
+    "object_type_sv": "dopfunt",
+    "object_type_en": "baptismal font",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "täljsten",
+    "material_sv": "täljsten",
+    "material_en": "soapstone",
+    "find_place": {
+      "place": "Os kirke",
+      "parish": "Os sn",
+      "district": "Hordaland fylke",
+      "municipality": "Os",
+      "country": "NO"
+    },
+    "current_location": "Bergens museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1200-t",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1299,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P aka^l ia §Q aka^lit",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "aka^l ia"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "aka^lit"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P ákall ... §Q ákallit",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 286 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P ákall ... §Q ákallit",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 286 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P invocation ... §Q the invocation",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 286 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "aka^l",
+      "span": {
+        "start": 4,
+        "end": 9
+      },
+      "normalised": "akal",
+      "fvn": "ákall",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/akall-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ákall",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 286 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ákall",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1kall",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ákall"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§P",
+      "raw": "ia",
+      "span": {
+        "start": 10,
+        "end": 12
+      },
+      "normalised": "ia",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§Q",
+      "raw": "aka^lit",
+      "span": {
+        "start": 17,
+        "end": 24
+      },
+      "normalised": "akalit",
+      "fvn": "ákallit",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/akall-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "ákallit",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 286 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ákall",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1kall",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ákall"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

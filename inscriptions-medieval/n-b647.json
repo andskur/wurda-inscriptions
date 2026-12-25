@@ -1,0 +1,412 @@
+{
+  "format_version": 1,
+  "id": "n-b647",
+  "signum": "N B647",
+  "rundata_signum": "N B647 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "pinne",
+    "object_type_sv": "pinne",
+    "object_type_en": "stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 76/22393",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(f)(a)(f)(o)-o-o--o--a---þ-- §B fufafefifoþoþaþiþu §C fund ÷ pund ÷ rund ÷ gund ÷ lund ÷ hind ¶ sund ÷ þond",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fufafefifoþoþaþiþu"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fund ÷ pund ÷ rund ÷ gund ÷ lund ÷ hind"
+          },
+          {
+            "index": 1,
+            "text": "sund ÷ þond"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... §B ... §C fund, pund, rund, gund, lund, hind, sund, þond",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B647 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... §B ... §C fund, pund, rund, gund, lund, hind, sund, þond",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B647 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... §B ... §C fund, pund, rund, gund, lund, hind, sund, ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B647 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§B",
+      "raw": "fufafefifoþoþaþiþu",
+      "span": {
+        "start": 34,
+        "end": 56
+      },
+      "normalised": "fufafefifoþoþaþiþu",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§C",
+      "raw": "fund",
+      "span": {
+        "start": 61,
+        "end": 65
+      },
+      "normalised": "fund",
+      "fvn": "fund",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fundr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "fund",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B647 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fundr",
+              "url": "https://en.wiktionary.org/wiki/fundr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "fundr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§C",
+      "raw": "pund",
+      "span": {
+        "start": 69,
+        "end": 73
+      },
+      "normalised": "pund",
+      "fvn": "pund",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/pund-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "pund",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B647 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "pund",
+              "url": "https://en.wiktionary.org/wiki/pund",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "pund"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§C",
+      "raw": "rund",
+      "span": {
+        "start": 77,
+        "end": 81
+      },
+      "normalised": "rund",
+      "fvn": "rund",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§C",
+      "raw": "gund",
+      "span": {
+        "start": 85,
+        "end": 89
+      },
+      "normalised": "gund",
+      "fvn": "gund",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "§C",
+      "raw": "lund",
+      "span": {
+        "start": 93,
+        "end": 97
+      },
+      "normalised": "lund",
+      "fvn": "lund",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lund-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lund",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B647 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lund",
+              "url": "https://en.wiktionary.org/wiki/lund",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "lund"
+            }
+          ]
+        },
+        {
+          "entry": "non/lundr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lund",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B647 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lundr",
+              "url": "https://en.wiktionary.org/wiki/lundr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "lundr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§C",
+      "raw": "hind",
+      "span": {
+        "start": 101,
+        "end": 105
+      },
+      "normalised": "hind",
+      "fvn": "hind",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hind-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "hind",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B647 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hind",
+              "url": "https://en.wiktionary.org/wiki/hind",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hind"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§C",
+      "raw": "sund",
+      "span": {
+        "start": 109,
+        "end": 113
+      },
+      "normalised": "sund",
+      "fvn": "sund",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sund-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sund",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B647 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sund",
+              "url": "https://en.wiktionary.org/wiki/sund",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sund"
+            }
+          ]
+        },
+        {
+          "entry": "non/sund-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sund",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B647 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sund",
+              "url": "https://en.wiktionary.org/wiki/sund",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sund"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§C",
+      "raw": "þond",
+      "span": {
+        "start": 117,
+        "end": 122
+      },
+      "normalised": "þond",
+      "fvn": "þond",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

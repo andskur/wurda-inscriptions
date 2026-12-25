@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "id": "dr-252",
+  "signum": "DR 252",
+  "rundata_signum": "DR 252 $M",
+  "other_signa": [
+    "DK Sj 19"
+  ],
+  "language": "non",
+  "object": {
+    "type": "tegelsten",
+    "object_type_sv": "tegelsten",
+    "object_type_en": "brick",
+    "material_type": "övrigt",
+    "material_type_sv": "övrigt",
+    "material_type_en": "other",
+    "material": "tegel",
+    "material_sv": "tegel",
+    "material_en": "brick",
+    "find_place": {
+      "place": "Ledøje",
+      "parish": "Ledøje sn",
+      "district": "Smørum hd, Sjælland",
+      "municipality": "Egedal",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet (2881 a-b)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M s 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "al(-)naet : ri",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "al(-)naet : ri"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"<al-naet> re[st](?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 252 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"<al-naet> rei[st](?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 252 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "<al-naet> carved(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 252 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "al(-)naet",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "al-naet",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ri",
+      "span": {
+        "start": 12,
+        "end": 14
+      },
+      "normalised": "ri",
+      "fvn": "rei[st](?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

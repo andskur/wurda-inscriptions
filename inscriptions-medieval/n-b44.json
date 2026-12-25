@@ -1,0 +1,271 @@
+{
+  "format_version": 1,
+  "id": "n-b44",
+  "signum": "N B44",
+  "rundata_signum": "N B44 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "pinne",
+    "object_type_sv": "pinne",
+    "object_type_en": "stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 0/11476",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A (s)ra(a)n h(i)r §B ioan tua þorkil æ(y)ri ana^rt^uær þioþkæir §C fuþorkhniastbmly",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(s)ra(a)n h(i)r"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ioan tua þorkil æ(y)ri ana^rt^uær þioþkæir"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþorkhniastbmly"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A ... ... §B \"Jóhan tvá \"Þorkell eyri ... \"Þjóðgeirr. §C <fuþorkhniastbmly>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B44 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A ... ... §B \"Jóhan tvá \"Þorkell eyri ... \"Þjóðgeirr. §C <fuþorkhniastbmly>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B44 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A ... §B Jóhan, two, Þorkell øre ... Þjóðgeirr. §C <fuþorkhniastbmly>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B44 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "(s)ra(a)n",
+      "span": {
+        "start": 4,
+        "end": 13
+      },
+      "normalised": "sraan",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "h(i)r",
+      "span": {
+        "start": 14,
+        "end": 19
+      },
+      "normalised": "hir",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "ioan",
+      "span": {
+        "start": 24,
+        "end": 28
+      },
+      "normalised": "ioan",
+      "fvn": "Jóhan",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "tua",
+      "span": {
+        "start": 29,
+        "end": 32
+      },
+      "normalised": "tua",
+      "fvn": "tvá",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/tveir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "tvá",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B44 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "tveir",
+              "url": "https://en.wiktionary.org/wiki/tveir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "tveir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "þorkil",
+      "span": {
+        "start": 33,
+        "end": 40
+      },
+      "normalised": "þorkil",
+      "fvn": "Þorkell",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "æ(y)ri",
+      "span": {
+        "start": 41,
+        "end": 48
+      },
+      "normalised": "æyri",
+      "fvn": "eyri",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "ana^rt^uær",
+      "span": {
+        "start": 49,
+        "end": 60
+      },
+      "normalised": "anartuær",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "þioþkæir",
+      "span": {
+        "start": 61,
+        "end": 72
+      },
+      "normalised": "þioþkæir",
+      "fvn": "Þjóðgeirr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 8,
+      "section": "§C",
+      "raw": "fuþorkhniastbmly",
+      "span": {
+        "start": 77,
+        "end": 94
+      },
+      "normalised": "fuþorkhniastbmly",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "futhark_row"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

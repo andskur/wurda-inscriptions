@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "id": "or-barnes3",
+  "signum": "Or Barnes3",
+  "rundata_signum": "Or Barnes3 M",
+  "other_signa": [
+    "Br Barnes3"
+  ],
+  "language": "non",
+  "object": {
+    "type": "gravkummel",
+    "object_type_sv": "gravkummel",
+    "object_type_en": "burial mound",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Maeshowe",
+      "parish": null,
+      "district": "Orkney",
+      "municipality": null,
+      "country": "GB"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M m 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þorer fomir",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": "norska",
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þorer fomir"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Þórir \"Fómir(?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Or Barnes3 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Þórir \"Fómir(?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Or Barnes3 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Þórir Fómir(?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Or Barnes3 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "þorer",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "þorer",
+      "fvn": "Þórir",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/thorir-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Þórir",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes3 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Þórir",
+              "url": "https://en.wiktionary.org/wiki/%C3%9E%C3%B3rir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Þórir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "fomir",
+      "span": {
+        "start": 7,
+        "end": 12
+      },
+      "normalised": "fomir",
+      "fvn": "Fómir(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

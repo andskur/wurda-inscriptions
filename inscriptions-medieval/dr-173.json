@@ -1,0 +1,238 @@
+{
+  "format_version": 1,
+  "id": "dr-173",
+  "signum": "DR 173",
+  "rundata_signum": "DR 173 M",
+  "other_signa": [
+    "L 1958",
+    "DK Fyn 37"
+  ],
+  "language": "mixed",
+  "object": {
+    "type": "rökelsekar",
+    "object_type_sv": "rökelsekar",
+    "object_type_en": "censer",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "bronslegering",
+    "material_sv": "bronslegering",
+    "material_en": "bronze alloy",
+    "find_place": {
+      "place": "Fåborg",
+      "parish": "Fåborg sn",
+      "district": "Sallinge hd, Fyn",
+      "municipality": "Faaborg-Midtfyn",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet (702)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1200-1250",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1250,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ma^gist^æ^r ÷ ia^ko^bus ÷ ruffus ÷ fabær ÷ me fesiþ ÷ guþ ÷ si",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ma^gist^æ^r ÷ ia^ko^bus ÷ ruffus ÷ fabær ÷ me fesiþ ÷ guþ ÷ si"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Magister \"Iacobus \"Rufus faber me fecit. \"Guþ si[gne].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 173 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Magister \"Iacobus \"Rufus faber me fecit. \"Guð si[gni].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 173 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Master Iacobus Red, smith, made me. May God bless.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 173 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "ma^gist^æ^r",
+      "span": {
+        "start": 0,
+        "end": 12
+      },
+      "normalised": "magistær",
+      "fvn": "Magister",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ia^ko^bus",
+      "span": {
+        "start": 16,
+        "end": 25
+      },
+      "normalised": "iakobus",
+      "fvn": "Iacobus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ruffus",
+      "span": {
+        "start": 29,
+        "end": 35
+      },
+      "normalised": "ruffus",
+      "fvn": "Rufus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "fabær",
+      "span": {
+        "start": 39,
+        "end": 45
+      },
+      "normalised": "fabær",
+      "fvn": "faber",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "me",
+      "span": {
+        "start": 49,
+        "end": 51
+      },
+      "normalised": "me",
+      "fvn": "me",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "fesiþ",
+      "span": {
+        "start": 52,
+        "end": 58
+      },
+      "normalised": "fesiþ",
+      "fvn": "fecit",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "guþ",
+      "span": {
+        "start": 62,
+        "end": 66
+      },
+      "normalised": "guþ",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 173 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "si",
+      "span": {
+        "start": 70,
+        "end": 72
+      },
+      "normalised": "si",
+      "fvn": "si[gni]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

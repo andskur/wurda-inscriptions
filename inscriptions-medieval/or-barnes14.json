@@ -1,0 +1,230 @@
+{
+  "format_version": 1,
+  "id": "or-barnes14",
+  "signum": "Or Barnes14",
+  "rundata_signum": "Or Barnes14 M",
+  "other_signa": [
+    "Br Barnes14"
+  ],
+  "language": "non",
+  "object": {
+    "type": "gravkummel",
+    "object_type_sv": "gravkummel",
+    "object_type_en": "burial mound",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Maeshowe",
+      "parish": null,
+      "district": "Orkney",
+      "municipality": null,
+      "country": "GB"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M m 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "iorsalamin burtu hauk þ(æ)--",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": "norska",
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "iorsalamin burtu hauk þ(æ)--"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Jórsalamenn brutu haug þe[nna].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Or Barnes14 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Jórsalamenn brutu haug þe[nna].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Or Barnes14 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Jerusalem men (crusaders) broke this mound.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Or Barnes14 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "iorsalamin",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": "iorsalamin",
+      "fvn": "Jórsalamenn",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "burtu",
+      "span": {
+        "start": 11,
+        "end": 16
+      },
+      "normalised": "burtu",
+      "fvn": "brutu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/briuta-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "brutu",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "briúta",
+              "url": "https://en.wiktionary.org/wiki/bri%C3%BAta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "briúta"
+            }
+          ]
+        },
+        {
+          "entry": "non/brjota-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "brutu",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "brjóta",
+              "url": "https://en.wiktionary.org/wiki/brj%C3%B3ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "brjóta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "hauk",
+      "span": {
+        "start": 17,
+        "end": 21
+      },
+      "normalised": "hauk",
+      "fvn": "haug",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/haugr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "haug",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "haugr",
+              "url": "https://en.wiktionary.org/wiki/haugr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "haugr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "þ(æ)--",
+      "span": {
+        "start": 22,
+        "end": 30
+      },
+      "normalised": "þæ--",
+      "fvn": "þe[nna]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

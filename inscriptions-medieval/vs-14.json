@@ -1,0 +1,365 @@
+{
+  "format_version": 1,
+  "id": "vs-14",
+  "signum": "Vs 14",
+  "rundata_signum": "Vs 14 M",
+  "other_signa": [
+    "L 1950"
+  ],
+  "language": "non",
+  "object": {
+    "type": "dörrbeslag",
+    "object_type_sv": "dörrbeslag",
+    "object_type_en": "door fitting",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "järn",
+    "material_sv": "järn",
+    "material_en": "iron",
+    "find_place": {
+      "place": "Björksta kyrka",
+      "parish": "Björksta sn",
+      "district": "Yttertjurbo hd",
+      "municipality": "Västerås",
+      "country": "SE"
+    },
+    "current_location": "SHM (10028:8)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M b 1300-t",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "guþ ÷÷ sig^ne ÷÷ iþær ÷÷ mæstær ÷÷ ruþinger ÷: ok ÷ bo ÷ fris ÷÷ o ÷ alfa ÷",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "guþ ÷÷ sig^ne ÷÷ iþær ÷÷ mæstær ÷÷ ruþinger ÷: ok ÷ bo ÷ fris ÷÷ o ÷ alfa ÷"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Guð signi iðar, mæistar \"RauðingR ok \"Boi \"Friss. O, Alfa",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vs 14 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Guð signi yðr, meistar \"Rauðingr ok \"Búi \"Fríss. O, Alfa",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vs 14 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "God may bless you, master Rauðingr and Búi Fríss. O, Alfa",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vs 14 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "guþ",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "guþ",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vs 14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "sig^ne",
+      "span": {
+        "start": 10,
+        "end": 16
+      },
+      "normalised": "signe",
+      "fvn": "signi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/signa-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "signi",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vs 14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "signa",
+              "url": "https://en.wiktionary.org/wiki/signa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "signa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "iþær",
+      "span": {
+        "start": 22,
+        "end": 28
+      },
+      "normalised": "iþær",
+      "fvn": "yðr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ydr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "yðr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vs 14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "yðr",
+              "url": "https://en.wiktionary.org/wiki/yðr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "yðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "mæstær",
+      "span": {
+        "start": 34,
+        "end": 42
+      },
+      "normalised": "mæstær",
+      "fvn": "meistar",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "ruþinger",
+      "span": {
+        "start": 48,
+        "end": 57
+      },
+      "normalised": "ruþinger",
+      "fvn": "Rauðingr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "ok",
+      "span": {
+        "start": 62,
+        "end": 64
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vs 14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "bo",
+      "span": {
+        "start": 68,
+        "end": 70
+      },
+      "normalised": "bo",
+      "fvn": "Búi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "fris",
+      "span": {
+        "start": 74,
+        "end": 78
+      },
+      "normalised": "fris",
+      "fvn": "Fríss",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "o",
+      "span": {
+        "start": 84,
+        "end": 85
+      },
+      "normalised": "o",
+      "fvn": "O",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "alfa",
+      "span": {
+        "start": 89,
+        "end": 93
+      },
+      "normalised": "alfa",
+      "fvn": "Alfa",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/alfr-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "alfa",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vs 14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "alfr",
+              "url": "https://en.wiktionary.org/wiki/alfr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "alfr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}
