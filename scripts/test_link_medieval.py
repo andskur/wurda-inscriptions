@@ -68,6 +68,18 @@ class LinkMedievalTests(unittest.TestCase):
         self.assertIsNone(lm.find_word_list_entry(wl, "sá", False, "N B566"))
         self.assertEqual(lm.find_word_list_entry(wl, "Guð", True, "DR 167"), "non/gud-1")
         self.assertEqual(lm.find_word_list_entry(wl, "Kristr", True, "DR 175"), "non/kristr-1")
+        self.assertEqual(lm.find_word_list_entry(wl, "mik", False, "N B13"), "non/ek-1")
+        self.assertEqual(lm.find_word_list_entry(wl, "mín", False, "DR 306"), "non/ek-1")
+        self.assertEqual(lm.find_word_list_entry(wl, "mín", False, "N 636"), "non/ek-1")
+        self.assertEqual(lm.find_word_list_entry(wl, "mín", False, "N B13"), "non/ek-1")
+        self.assertEqual(lm.find_word_list_entry(wl, "mín", False, "N B625"), "non/ek-1")
+        self.assertEqual(lm.find_word_list_entry(wl, "mín", False, "DE StOl6"), "non/minn-3")
+        self.assertEqual(lm.find_word_list_entry(wl, "mín", False, "N A209"), "non/minn-3")
+        self.assertEqual(lm.find_word_list_entry(wl, "mín", False, "N B17"), "non/minn-3")
+        self.assertEqual(lm.find_word_list_entry(wl, "mín", False, "N B448"), "non/minn-3")
+        self.assertIsNone(lm.find_word_list_entry(wl, "mín", False, "N A248"))
+        tok_a248 = {"raw": "min", "fvn": "mín", "is_name": False, "unlinked_reason": None}
+        self.assertEqual(lm.decide_token(tok_a248, "non", "N A248", wl, {}, {})[:2], ("excluded", "latin_text"))
 
 
 if __name__ == "__main__":

@@ -33,9 +33,15 @@ def region_group(signum: str) -> str:
 
 
 def to_norwegian_base_translit(signum: str, raw: str) -> str:
-    """Map regional Rundata transliteration onto wurda-alphabet's Norwegian base."""
+    """Map regional Rundata transliteration onto wurda-alphabet's Norwegian base.
+
+    Source: Rundata 3.1 `bskr_rdm.pdf` pp. 3 and 5 (inspected as page images).
+    In Maeshowe (`Or Barnes*`), `o` is ᚮ as elsewhere, `ô` is ᚯ, and `ø` is a
+    three-stroke variant of ᚯ (drawn as ᚯ here because Unicode lacks a
+    separate code point).
+    """
     if signum.startswith("Or Barnes"):
-        return "".join({"ø": "o", "ô": "ø"}.get(ch, ch) for ch in raw)
+        return "".join({"ô": "ø"}.get(ch, ch) for ch in raw)
     prefix = signum.split()[0]
     if prefix in {"N", "GR", "IS", "Or", "FR", "Sh", "IM", "IR", "Sc", "E"}:
         return raw
@@ -111,8 +117,8 @@ def main() -> int:
         "",
         "## Regional transliteration convention rule (from Rundata `bskr_rdm.pdf` pp. 4-5 and corpus check)",
         "",
-        "- **Norwegian convention** (`s=ᛌ`, `c=ᛋ`, `y=ᛦ`, `Y=ᚤ`, `o=ᚮ`, `ø=ᚯ`): `N`, `GR`, `IS`, `Or` (non-Maeshowe), `FR`, `Sh`, `IM`, `IR`, `Sc`, `E`.",
-        "- **Maeshowe convention** (Norwegian base with `ø=ᚮ`, `ô=ᚯ` swapped): `Or Barnes*`.",
+        "- **Norwegian convention** (`s=ᛌ`, `c=ᛋ`, `y=ᛦ`, `Y=ᚤ`, `o=ᚮ`, `ø=ᚯ`): `N`, `GR`, `IS`, `Or` (non-Maeshowe). Also applied to `FR`, `Sh`, `IM`, `IR`, `Sc`, and `E` for consistency with the engine; Rundata does not specify whether Norwegian or Danish/Swedish shapes were used for `s`/`y` in those six prefixes (and `IR` has 0 medieval records), so the engine adds a note under the runes.",
+        "- **Maeshowe convention** (`Or Barnes*`): `o=ᚮ` as elsewhere, `ô=ᚯ`, and `ø` is a three-stroke form of `ᚯ` (`bskr_rdm.pdf` pp. 3 and 5, read as images; drawn as `ᚯ` because Unicode has no separate sign for it, with a note under the runes).",
         "- **Standard medieval convention** (`s=ᛋ`, `c=ᛌ`, `y=ᚤ`, `R=ᛦ`, `o=ᚮ`, `ø=ᚯ`): `DR`, Sweden (`Vg`, `U`, `Sm`, `Ög`, `Sö`, `Öl`, `Vs`, `Vr`, `Nä`, `D`, `Bo`, etc.), continent.",
         "",
         "## Match rates by region",

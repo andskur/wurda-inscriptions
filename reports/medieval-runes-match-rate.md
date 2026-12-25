@@ -4,18 +4,18 @@ Measured with `wurda-alphabet` `e25427b` (`non.medieval-runes`, default Norwegia
 
 ## Regional transliteration convention rule (from Rundata `bskr_rdm.pdf` pp. 4-5 and corpus check)
 
-- **Norwegian convention** (`s=ᛌ`, `c=ᛋ`, `y=ᛦ`, `Y=ᚤ`, `o=ᚮ`, `ø=ᚯ`): `N`, `GR`, `IS`, `Or` (non-Maeshowe), `FR`, `Sh`, `IM`, `IR`, `Sc`, `E`.
-- **Maeshowe convention** (Norwegian base with `ø=ᚮ`, `ô=ᚯ` swapped): `Or Barnes*`.
+- **Norwegian convention** (`s=ᛌ`, `c=ᛋ`, `y=ᛦ`, `Y=ᚤ`, `o=ᚮ`, `ø=ᚯ`): `N`, `GR`, `IS`, `Or` (non-Maeshowe). Also applied to `FR`, `Sh`, `IM`, `IR`, `Sc`, and `E` for consistency with the engine; Rundata does not specify whether Norwegian or Danish/Swedish shapes were used for `s`/`y` in those six prefixes (and `IR` has 0 medieval records), so the engine adds a note under the runes.
+- **Maeshowe convention** (`Or Barnes*`): `o=ᚮ` as elsewhere, `ô=ᚯ`, and `ø` is a three-stroke form of `ᚯ` (`bskr_rdm.pdf` pp. 3 and 5, read as images; drawn as `ᚯ` because Unicode has no separate sign for it, with a note under the runes).
 - **Standard medieval convention** (`s=ᛋ`, `c=ᛌ`, `y=ᚤ`, `R=ᛦ`, `o=ᚮ`, `ø=ᚯ`): `DR`, Sweden (`Vg`, `U`, `Sm`, `Ög`, `Sö`, `Öl`, `Vs`, `Vr`, `Nä`, `D`, `Bo`, etc.), continent.
 
 ## Match rates by region
 
 | Region | Clean tokens | Exact primary match | Match in primary or alternatives |
 | --- | ---: | ---: | ---: |
-| Norway | 2188 | 1350 (61.7%) | 1528 (69.8%) |
-| Denmark | 301 | 110 (36.5%) | 148 (49.2%) |
-| Sweden | 491 | 185 (37.7%) | 272 (55.4%) |
-| North Atlantic | 326 | 151 (46.3%) | 187 (57.4%) |
+| Norway | 1968 | 1238 (62.9%) | 1405 (71.4%) |
+| Denmark | 273 | 104 (38.1%) | 136 (49.8%) |
+| Sweden | 431 | 172 (39.9%) | 252 (58.5%) |
+| North Atlantic | 299 | 141 (47.2%) | 173 (57.9%) |
 
 ## Notes on East Norse vs West Norse normalisation
 
@@ -25,28 +25,28 @@ Rundata's `FVN` file normalises every inscription to strict Old West Norse (for 
 
 ### Norway
 
-- 24x `reist`: predicted `ᚱᛂᛁᛌᛏ` vs carved `ᚱᛅᛁᛌᛏ` (in alts)
-- 10x `mik`: predicted `ᛘᛁᚴ` vs carved `ᛘᛂᚴ`
+- 23x `reist`: predicted `ᚱᛂᛁᛌᛏ` vs carved `ᚱᛅᛁᛌᛏ` (in alts)
+- 9x `mik`: predicted `ᛘᛁᚴ` vs carved `ᛘᛂᚴ`
 - 7x `ok`: predicted `ᚮᚴ` vs carved `ᛆᚢᚴ`
 - 6x `ok`: predicted `ᚮᚴ` vs carved `ᚮᚢᚴ`
-- 6x `er`: predicted `ᛂᚱ` vs carved `ᛅᚱ` (in alts)
 - 6x `stein`: predicted `ᛌᛏᛂᛁᚿ` vs carved `ᛌᛏᛅᛁᚿ` (in alts)
 - 6x `konu`: predicted `ᚴᚮᚿᚢ` vs carved `ᚴᚮᚿᚮ`
-- 5x `gerði`: predicted `ᚵᛂᚱᚦᛁ` vs carved `ᚵᛂᚱᚦᛂ`
+- 5x `er`: predicted `ᛂᚱ` vs carved `ᛅᚱ` (in alts)
 - 5x `fyrir`: predicted `ᚠᛦᚱᛁᚱ` vs carved `ᚠᛁᚱᛁᚱ`
+- 4x `gerði`: predicted `ᚵᛂᚱᚦᛁ` vs carved `ᚵᛂᚱᚦᛂ`
 - 4x `reit`: predicted `ᚱᛂᛁᛏ` vs carved `ᚱᛅᛁᛏ` (in alts)
 - 4x `þessar`: predicted `ᚦᛂᛌᛆᚱ` vs carved `ᚦᛅᛌᛆᚱ` (in alts)
 - 4x `reist`: predicted `ᚱᛂᛁᛌᛏ` vs carved `ᚱᛁᛌᛏ`
-- 4x `vel`: predicted `ᚢᛂᛚ` vs carved `ᚢᛅᛚ` (in alts)
-- 4x `er`: predicted `ᛂᚱ` vs carved `ᛂᛌ`
 - 4x `hafa`: predicted `ᚼᛆᚠᛆ` vs carved `ᚼᛆᚢᛆ`
+- 3x `gerði`: predicted `ᚵᛂᚱᚦᛁ` vs carved `ᚴᛂᚱᚦᛂ`
+- 3x `þessar`: predicted `ᚦᛂᛌᛆᚱ` vs carved `ᚦᛂᛌᛌᛆᚱ`
 
 ### Denmark
 
 - 4x `magister`: predicted `ᛘᛆᚵᛁᛌᛏᛂᚱ` vs carved `ᛘᛆᚵᛁᛋᛏᛅᚱ` (in alts)
-- 4x `reist`: predicted `ᚱᛂᛁᛌᛏ` vs carved `ᚱᛁᛋᛏ`
 - 4x `gerði`: predicted `ᚵᛂᚱᚦᛁ` vs carved `ᚵᛁᛆᚱᚦᛂ`
 - 3x `risti`: predicted `ᚱᛁᛌᛏᛁ` vs carved `ᚱᛁᛋᛏᛁ` (in alts)
+- 3x `reist`: predicted `ᚱᛂᛁᛌᛏ` vs carved `ᚱᛁᛋᛏ`
 - 3x `þat`: predicted `ᚦᛆᛏ` vs carved `ᚦᛅᛏ`
 - 2x `fyrir`: predicted `ᚠᛦᚱᛁᚱ` vs carved `ᚠᚮᚱ`
 - 2x `son`: predicted `ᛌᚮᚿ` vs carved `ᛋᚢᚿ`
@@ -56,41 +56,41 @@ Rundata's `FVN` file normalises every inscription to strict Old West Norse (for 
 - 2x `er`: predicted `ᛂᚱ` vs carved `ᛁᛋ`
 - 2x `sonr`: predicted `ᛌᚮᚿᚱ` vs carved `ᛋᚢᚿ`
 - 2x `stein`: predicted `ᛌᛏᛂᛁᚿ` vs carved `ᛋᛏᛆᛁᚿ`
-- 2x `hjó`: predicted `ᚼᛁᚮ` vs carved `ᛁᚮᚴ`
-- 2x `hans`: predicted `ᚼᛆᚿᛌ` vs carved `ᚼᛆᚿᛋ` (in alts)
+- 2x `er`: predicted `ᛂᚱ` vs carved `ᚦᛅᚱ`
+- 2x `rauðan`: predicted `ᚱᛆᚢᚦᛆᚿ` vs carved `ᚱᚮᚦᛅᚿ`
 
 ### Sweden
 
 - 8x `hér`: predicted `ᚼᛂᚱ` vs carved `ᚼᛅᚱ` (in alts)
-- 6x `stein`: predicted `ᛌᛏᛂᛁᚿ` vs carved `ᛋᛏᛁᚿ`
-- 6x `stein`: predicted `ᛌᛏᛂᛁᚿ` vs carved `ᛋᛏᛂᚿ`
 - 5x `sá`: predicted `ᛌᛆ` vs carved `ᛋᛆ` (in alts)
-- 5x `hans`: predicted `ᚼᛆᚿᛌ` vs carved `ᚼᛆᚿᛋ` (in alts)
-- 5x `sál`: predicted `ᛌᛆᛚ` vs carved `ᛋᛁᛆᛚ`
+- 5x `stein`: predicted `ᛌᛏᛂᛁᚿ` vs carved `ᛋᛏᛂᚿ`
 - 5x `sinn`: predicted `ᛌᛁᚿ` vs carved `ᛋᛁᚿ` (in alts)
-- 4x `liggr`: predicted `ᛚᛁᚵᚱ` vs carved `ᛚᛁᚵᛅᚱ`
+- 4x `sál`: predicted `ᛌᛆᛚ` vs carved `ᛋᛁᛆᛚ`
+- 4x `stein`: predicted `ᛌᛏᛂᛁᚿ` vs carved `ᛋᛏᛁᚿ`
+- 4x `hans`: predicted `ᚼᛆᚿᛌ` vs carved `ᚼᛆᚿᛋ` (in alts)
 - 4x `lét`: predicted `ᛚᛂᛏ` vs carved `ᛚᛅᛏ` (in alts)
-- 3x `gerði`: predicted `ᚵᛂᚱᚦᛁ` vs carved `ᚴᛅᚱᚦᛂ`
-- 3x `gerði`: predicted `ᚵᛂᚱᚦᛁ` vs carved `ᚴᛅᚱᚦᛁ` (in alts)
 - 3x `dyrr`: predicted `ᛑᛦᚱ` vs carved `ᛏᛦᚱ` (in alts)
+- 3x `liggr`: predicted `ᛚᛁᚵᚱ` vs carved `ᛚᛁᚵᛅᚱ`
 - 3x `risti`: predicted `ᚱᛁᛌᛏᛁ` vs carved `ᚱᛁᛋᛏᛁ` (in alts)
 - 3x `skrifaði`: predicted `ᛌᚴᚱᛁᚠᛆᚦᛁ` vs carved `ᛋᚴᚱᛂᚠ`
-- 3x `son`: predicted `ᛌᚮᚿ` vs carved `ᛋᚢᚿ`
+- 2x `gerði`: predicted `ᚵᛂᚱᚦᛁ` vs carved `ᚴᛅᚱᚦᛂ`
+- 2x `mik`: predicted `ᛘᛁᚴ` vs carved `ᛘᚴᚼ`
+- 2x `gerði`: predicted `ᚵᛂᚱᚦᛁ` vs carved `ᚴᛅᚱᚦᛁ` (in alts)
 
 ### North Atlantic
 
-- 12x `sonr`: predicted `ᛌᚮᚿᚱ` vs carved `ᛌᚮᚿ`
-- 11x `hvílir`: predicted `ᚼᚢᛁᛚᛁᚱ` vs carved `ᚼᚢᛁᛚᛂᚱ`
+- 11x `sonr`: predicted `ᛌᚮᚿᚱ` vs carved `ᛌᚮᚿ`
 - 10x `reist`: predicted `ᚱᛂᛁᛌᛏ` vs carved `ᚱᛅᛁᛌᛏ` (in alts)
+- 9x `hvílir`: predicted `ᚼᚢᛁᛚᛁᚱ` vs carved `ᚼᚢᛁᛚᛂᚱ`
 - 4x `er`: predicted `ᛂᚱ` vs carved `ᛁᚱ`
-- 3x `hér`: predicted `ᚼᛂᚱ` vs carved `ᚼᛁᛂᚱ`
 - 3x `fyrir`: predicted `ᚠᛦᚱᛁᚱ` vs carved `ᚠᛁᚱᛁᚱ`
 - 3x `þeir`: predicted `ᚦᛂᛁᚱ` vs carved `ᚦᛅᛁᚱ` (in alts)
 - 3x `váru`: predicted `ᚢᛆᚱᚢ` vs carved `ᚢᚯᚱᚮ`
 - 2x `ok`: predicted `ᚮᚴ` vs carved `ᚤᚴ`
-- 2x `sonr`: predicted `ᛌᚮᚿᚱ` vs carved `ᛌᚢᚿᚱ`
 - 2x `prestr`: predicted `ᛔᚱᛂᛌᛏᚱ` vs carved `ᛒᚱᛁᛌᛏ`
+- 2x `hér`: predicted `ᚼᛂᚱ` vs carved `ᚼᛁᛂᚱ`
 - 2x `hvílir`: predicted `ᚼᚢᛁᛚᛁᚱ` vs carved `ᚼᚢᛁᛏᛂᚱ`
 - 2x `bið`: predicted `ᛒᛁᚦ` vs carved `ᛒᛁᛑ`
-- 2x `þessar`: predicted `ᚦᛂᛌᛆᚱ` vs carved `ᚦᛁᛌᛆᚱ`
-- 2x `þessar`: predicted `ᚦᛂᛌᛆᚱ` vs carved `ᚦᛅᛌᛆᚱ` (in alts)
+- 2x `heldr`: predicted `ᚼᛂᛚᛑᚱ` vs carved `ᚼᛅᛚᛏᚱ` (in alts)
+- 1x `vreit`: predicted `ᚢᚱᛂᛁᛏ` vs carved `ᚢᚱᛆᛁᛏ`
+- 1x `rúnar`: predicted `ᚱᚢᚿᛆᚱ` vs carved `ᚱᚢᚿᚱ`

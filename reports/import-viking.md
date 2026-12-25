@@ -353,13 +353,11 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 
 ## Swedish terms left untranslated (not sourced in `data/vocabulary-sv-en.tsv`)
 
-Total distinct untranslated terms: 417. Each record preserves the verbatim Swedish string in `*_sv` and stores `null` in `*_en`.
+Total distinct untranslated terms: 266. Each record preserves the verbatim Swedish string in `*_sv` and stores `null` in `*_en`.
 
 | Category | Swedish term | Count |
 | --- | --- | --- |
 | `material` | röd gävlesandsten | 16 |
-| `object_type` | fragment av gravhäll, lockhäll | 8 |
-| `material` | röd ringerike-sandsten | 7 |
 | `material` | ljus grovkornig granit | 6 |
 | `material` | granitgnejs | 5 |
 | `material` | rödgrå grovkornig granit | 5 |
@@ -370,7 +368,6 @@ Total distinct untranslated terms: 417. Each record preserves the verbatim Swedi
 | `material` | mörkröd sandsten | 4 |
 | `material` | röd fältspatsrik granit | 4 |
 | `material` | rödbrun sandsten | 4 |
-| `object_type` | 2 sammanhörande fragment av runsten | 4 |
 | `material` | blågrå stenart | 3 |
 | `material` | granit/gnejs | 3 |
 | `material` | gråbrun kalksten | 3 |
@@ -378,19 +375,11 @@ Total distinct untranslated terms: 417. Each record preserves the verbatim Swedi
 | `material` | gulröd sandsten | 3 |
 | `material` | jotnisk sandsten | 3 |
 | `material` | ljus gnejsgranit | 3 |
-| `material` | marmor | 3 |
 | `material` | mörk gnejs | 3 |
 | `material` | rödaktig sandsten | 3 |
 | `material` | rödbrun kalksten | 3 |
 | `material` | rödgrå gnejsgranit | 3 |
 | `material` | violettbrun kalksten | 3 |
-| `object_type` | bleck (amulett) | 3 |
-| `object_type` | fragment av gravhäll, gavelhäll | 3 |
-| `object_type` | gravhäll, lockhäll | 3 |
-| `object_type` | jordfast block | 3 |
-| `object_type` | rembeslag | 3 |
-| `object_type` | skopa | 3 |
-| `object_type` | skål | 3 |
 | `material` | blågrå | 2 |
 | `material` | blågrå finkornig granit | 2 |
 | `material` | blågrå gnejs | 2 |
@@ -398,7 +387,6 @@ Total distinct untranslated terms: 417. Each record preserves the verbatim Swedi
 | `material` | blågrå skiffrig stenart | 2 |
 | `material` | brungrå gnejs | 2 |
 | `material` | brungrå kalksten | 2 |
-| `material` | finkornig rödaktig gnejs | 2 |
 | `material` | glimmerkvartsit | 2 |
 | `material` | glimmerrik gnejs | 2 |
 | `material` | granit med gulaktigt ytskikt | 2 |
@@ -419,7 +407,6 @@ Total distinct untranslated terms: 417. Each record preserves the verbatim Swedi
 | `material` | ljusgrå rödaktig granit | 2 |
 | `material` | ljusgrå sandsten | 2 |
 | `material` | ljusröd grovkornig granit | 2 |
-| `material` | läder | 2 |
 | `material` | mörkgrå kalksten | 2 |
 | `material` | pressad smålandsporfyr | 2 |
 | `material` | revben | 2 |
@@ -430,22 +417,8 @@ Total distinct untranslated terms: 417. Each record preserves the verbatim Swedi
 | `material` | slirgnejs | 2 |
 | `material` | svartaktig granit | 2 |
 | `material` | ögongranit | 2 |
-| `object_type` | 2 sammanhörande fragment av gravhäll | 2 |
-| `object_type` | bildsten med rester av runinskrift | 2 |
-| `object_type` | botten till dosformigt spänne | 2 |
-| `object_type` | fragment av gravhäll? | 2 |
-| `object_type` | fragment av runsten i bildstensform | 2 |
-| `object_type` | gammalt iriskt stenkors | 2 |
-| `object_type` | gavelsten i gravkista | 2 |
-| `object_type` | runkavel | 2 |
-| `object_type` | skaft | 2 |
-| `object_type` | spännbuckla i form av djurhuvud | 2 |
-| `object_type` | stenfragment | 2 |
-| `object_type` | trästycke | 2 |
-| `object_type` | vävlod | 2 |
 | `material` | amfibolit i möte med rosafärgad gnejs | 1 |
 | `material` | amfibolit med vita mineralinslag | 1 |
-| `material` | ben av får eller get | 1 |
 | `material` | ben av får(?) | 1 |
 | `material` | biotitglimmerskiffer | 1 |
 | `material` | biotitgnejs | 1 |
@@ -532,11 +505,9 @@ Total distinct untranslated terms: 417. Each record preserves the verbatim Swedi
 | `material` | gulgrå kalksten | 1 |
 | `material` | gulgrå sandsten | 1 |
 | `material` | gävlesandsten | 1 |
-| `material` | idegran | 1 |
 | `material` | kalksten med runinskrift | 1 |
 | `material` | kloritserat Vetlandasediment | 1 |
 | `material` | ko eller häst | 1 |
-| `material` | koben | 1 |
 | `material` | konglomerat | 1 |
 | `material` | konglomerat (gnejs) | 1 |
 | `material` | kornig och strimmig gnejs | 1 |
@@ -647,130 +618,8 @@ Total distinct untranslated terms: 417. Each record preserves the verbatim Swedi
 | `material` | sykamor (lönn) | 1 |
 | `material` | trä och koppar | 1 |
 | `material` | täljsten? | 1 |
-| `material` | valben | 1 |
 | `material` | vit sandsten | 1 |
 | `material` | vitröd granit | 1 |
 | `material` | ådergnejs | 1 |
 | `material` | ådrig gnejs | 1 |
 | `material` | ölandskalksten | 1 |
-| `object_type` | 2 delar av runsten | 1 |
-| `object_type` | 3 sammanhörande fragment av runsten | 1 |
-| `object_type` | 4 fragment av bildsten med runor | 1 |
-| `object_type` | 4 fragment av en runsten | 1 |
-| `object_type` | 4 ristade fragment av gravhällar varav 1 med runor | 1 |
-| `object_type` | 7 sammanfogade fragment av runsten | 1 |
-| `object_type` | 8 fragment (5 sammanfogade) av runsten | 1 |
-| `object_type` | arabiskt mynt använt som amulett | 1 |
-| `object_type` | bit av kranium | 1 |
-| `object_type` | bleck, hänge | 1 |
-| `object_type` | botten till spännbuckla | 1 |
-| `object_type` | bronsbit (amulett) | 1 |
-| `object_type` | del av ringnål | 1 |
-| `object_type` | eventuellt gravhäll | 1 |
-| `object_type` | fragment av bärnstensring | 1 |
-| `object_type` | fragment av gravhäll (el gravkista) | 1 |
-| `object_type` | fragment av gravhäll troligen gavelhäll | 1 |
-| `object_type` | fragment av gravhäll(?) | 1 |
-| `object_type` | fragment av gravhäll, eskilstunakista | 1 |
-| `object_type` | fragment av gravhäll, gavelhäll till eskilstunakista | 1 |
-| `object_type` | fragment av gravhäll, lockhäll av eskilstunakista | 1 |
-| `object_type` | fragment av gravhäll, lockhäll till eskilstunakista | 1 |
-| `object_type` | fragment av lockhäll till gravkista | 1 |
-| `object_type` | fragment av nål | 1 |
-| `object_type` | fragment av runsten i bildstenform | 1 |
-| `object_type` | fragment av runsten i bildstensform "dvärgsten" | 1 |
-| `object_type` | fragment av runsten med bildstensform | 1 |
-| `object_type` | fragment av skål | 1 |
-| `object_type` | fragment av stammen av ett stenkors | 1 |
-| `object_type` | fragment av stenåldersyxa | 1 |
-| `object_type` | fragment runsten eller gravhäll | 1 |
-| `object_type` | gavel- och sidohällar av en gravkista | 1 |
-| `object_type` | gavelhäll till kista | 1 |
-| `object_type` | gavelsten till kista | 1 |
-| `object_type` | granitskärva | 1 |
-| `object_type` | gravhäll i två delar | 1 |
-| `object_type` | gravhäll, eskilstunakista | 1 |
-| `object_type` | gravhäll, lockhäll till eskilstunakista | 1 |
-| `object_type` | gravsten | 1 |
-| `object_type` | handsknål [4] | 1 |
-| `object_type` | handskrift | 1 |
-| `object_type` | hjorthorn | 1 |
-| `object_type` | hörntand | 1 |
-| `object_type` | kam (3) | 1 |
-| `object_type` | kam [5] | 1 |
-| `object_type` | kamfodral | 1 |
-| `object_type` | kamskena | 1 |
-| `object_type` | kamskena, fragment | 1 |
-| `object_type` | keltisk brosch | 1 |
-| `object_type` | kistlockformad gravhäll | 1 |
-| `object_type` | kittel | 1 |
-| `object_type` | klämma för kamtillverkning | 1 |
-| `object_type` | kniv (bryne) | 1 |
-| `object_type` | kors avsett att ligga | 1 |
-| `object_type` | käpp | 1 |
-| `object_type` | lejonfigur | 1 |
-| `object_type` | litet fragment av stenkors | 1 |
-| `object_type` | lodrät berghäll | 1 |
-| `object_type` | läderslida [5] | 1 |
-| `object_type` | massiv stenkista | 1 |
-| `object_type` | metallbit | 1 |
-| `object_type` | myntliknande föremål | 1 |
-| `object_type` | många fragment av runsten | 1 |
-| `object_type` | nedre delen av en runsten | 1 |
-| `object_type` | paddel | 1 |
-| `object_type` | pilspets | 1 |
-| `object_type` | platta slagen med myntprov | 1 |
-| `object_type` | praktmynt | 1 |
-| `object_type` | prylskaft | 1 |
-| `object_type` | relief | 1 |
-| `object_type` | relikskrin | 1 |
-| `object_type` | revben, fragment, 7 st | 1 |
-| `object_type` | ring | 1 |
-| `object_type` | ringspänne | 1 |
-| `object_type` | runben [19] | 1 |
-| `object_type` | runben [20] | 1 |
-| `object_type` | runben [22] | 1 |
-| `object_type` | runben [23] | 1 |
-| `object_type` | runben [24] | 1 |
-| `object_type` | runben [25] | 1 |
-| `object_type` | runben [27] | 1 |
-| `object_type` | runben [35] | 1 |
-| `object_type` | runben [36] | 1 |
-| `object_type` | runben [40] | 1 |
-| `object_type` | runben, lårben, fragment | 1 |
-| `object_type` | runben, revben (amulett) | 1 |
-| `object_type` | runbleck | 1 |
-| `object_type` | runbricka | 1 |
-| `object_type` | runsten i tre delar | 1 |
-| `object_type` | runsten, flyttblock | 1 |
-| `object_type` | runsten, tillhuggen till byggämne | 1 |
-| `object_type` | runt stenlock till metallkärl | 1 |
-| `object_type` | skafthålsyxa av sten | 1 |
-| `object_type` | skifferbit | 1 |
-| `object_type` | skifferbit i form av kniv | 1 |
-| `object_type` | släde | 1 |
-| `object_type` | sländhjul | 1 |
-| `object_type` | sländtrissa? | 1 |
-| `object_type` | solurssten | 1 |
-| `object_type` | spann | 1 |
-| `object_type` | spatserkäpp | 1 |
-| `object_type` | spelbricka | 1 |
-| `object_type` | sticka | 1 |
-| `object_type` | svärdsskida | 1 |
-| `object_type` | sänke | 1 |
-| `object_type` | sönderbrutet kors | 1 |
-| `object_type` | trissa | 1 |
-| `object_type` | troligen gravhäll | 1 |
-| `object_type` | träföremål | 1 |
-| `object_type` | träföremål med ornament | 1 |
-| `object_type` | trähandtag med doppsko av kopparlegering | 1 |
-| `object_type` | trälapp | 1 |
-| `object_type` | träslå | 1 |
-| `object_type` | trästicka | 1 |
-| `object_type` | trästycke liknande ett knivblad | 1 |
-| `object_type` | trätapp | 1 |
-| `object_type` | vänster revben | 1 |
-| `object_type` | vävbricka | 1 |
-| `object_type` | yxa | 1 |
-| `object_type` | ändskoning till rem | 1 |
-| `object_type` | överliggare av sten till dörr | 1 |

@@ -85,6 +85,22 @@ class ImportVikingTests(unittest.TestCase):
         self.assertEqual(sorted(proto_ids & viking_ids), [])
         self.assertTrue({"g-361", "dr-dksj103", "ol-nor2003-26", "so-32"}.issubset(proto_ids))
 
+    def test_dating_precision_bounds(self) -> None:
+        self.assertEqual(imp_v.parse_viking_dating("M b 1200-t")[1:3], (1200, 1233))
+        self.assertEqual(imp_v.parse_viking_dating("M m 1200-t")[1:3], (1234, 1266))
+        self.assertEqual(imp_v.parse_viking_dating("M s 1200-t")[1:3], (1267, 1299))
+        self.assertEqual(imp_v.parse_viking_dating("M början av 1200-t")[1:3], (1200, 1233))
+        self.assertEqual(imp_v.parse_viking_dating("M mitten av 1100-t")[1:3], (1134, 1166))
+        self.assertEqual(imp_v.parse_viking_dating("M slutet av 1300-t")[1:3], (1367, 1399))
+        self.assertEqual(imp_v.parse_viking_dating("M första hälften av 1200-t")[1:3], (1200, 1249))
+        self.assertEqual(imp_v.parse_viking_dating("M andra hälften av 1200-t")[1:3], (1250, 1299))
+        self.assertEqual(imp_v.parse_viking_dating("M s 1100-t - b 1200-t")[1:3], (1167, 1233))
+        self.assertEqual(imp_v.parse_viking_dating("M ca 1200")[1:3], (1200, 1200))
+        self.assertEqual(imp_v.parse_viking_dating("V omkr. 1000")[1:3], (1000, 1000))
+        self.assertEqual(imp_v.parse_viking_dating("M s 1200-t - omkr. 1300")[1:3], (1267, 1300))
+        self.assertEqual(imp_v.parse_viking_dating("V ej yngre än mitten av 1000-t")[1:3], (None, None))
+        self.assertEqual(imp_v.parse_viking_dating("M mitten av 1200-talet")[1:3], (1234, 1266))
+
 
 if __name__ == "__main__":
     unittest.main()

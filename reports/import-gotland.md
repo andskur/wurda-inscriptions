@@ -42,16 +42,3 @@ The records keep the Swedish term and have `null` in `*_en`.
 
 | Category | Swedish term | Count |
 | --- | --- | --- |
-| `object_type` | bälke | 1 |
-| `object_type` | djurhuvudformat spänne | 1 |
-| `object_type` | fragment av bryne | 1 |
-| `object_type` | förflis | 1 |
-| `object_type` | hörnsten i ladugårdsporten | 1 |
-| `object_type` | kalkmålning, skvallerdjävul | 1 |
-| `object_type` | krön (nyckel?) | 1 |
-| `object_type` | ristning i pannå | 1 |
-| `object_type` | spisstolpe | 1 |
-| `object_type` | sten, "förflis" | 1 |
-| `object_type` | svärdfäste | 1 |
-| `object_type` | söljering | 1 |
-| `object_type` | vällare till medeltida orgel | 1 |

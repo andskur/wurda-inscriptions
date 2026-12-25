@@ -91,3 +91,33 @@ records from Gotland gained normalised words (`fvn`) from Rundata's FVN file, an
 `is_name` for words that Rundata writes with a capital letter (as *Guð* on G 114).
 Eleven records from other places (such as DR 201 and N 235) gained an English name of
 the object or the material, because the vocabulary above grew.
+
+## Medieval rune conventions and Maeshowe (`bskr_rdm.pdf` pp. 3 and 5)
+
+Reading pages 3 and 5 of Rundata's `bskr_rdm.pdf` as images (text extraction drops the
+runic glyphs) shows that Maeshowe (`Or Barnes*`) does not swap `o` and `ø`:
+
+- `o` is drawn `ᚮ` (`U+16AE`), as in other medieval inscriptions.
+- `ô` is drawn `ᚯ` (`U+16AF`).
+- `ø` is a special form of `ᚯ` with three strokes. Because the Unicode Runic block
+  (`U+16A0` to `U+16FF`) has no separate character for that sign, the engine draws `ᚯ`
+  and prints a note under the runes stating that the carved sign has three strokes.
+
+For regional `s`/`y` shapes, `bskr_rdm.pdf` only names "Norwegian" (`N`). Greenland
+(`GR`, 100 medieval records) and Iceland (`IS`, 46 records) use `Y` (`ᚤ`), which
+`bskr_rdm.pdf` p. 5 defines strictly for Norwegian medieval runes, confirming that
+Rundata follows the Norwegian convention for `GR` and `IS`. `Or` (non-Maeshowe) also
+follows Norwegian. For `FR` (7), `Sh` (3), `IM` (2), `IR` (0), `Sc` (8), and `E` (6),
+`c`, `Y`, and `R` do not occur in Rundata's medieval records; both the engine and
+`scripts/eval_medieval_runes.py` use the Norwegian convention consistently, and the
+engine adds a note under the runes explaining that the source does not specify whether
+Norwegian or Danish/Swedish shapes were used for `s` and `y`.
+
+## Dating precision for Rundata abbreviations
+
+`bskr_rdm.pdf` does not define numeric cutoffs for `b` (*början*, beginning),
+`m` (*mitten*, middle), or `s` (*slutet*, end) of a century. `scripts/import_viking_age.py`
+(shared by the medieval and Gotland importers) splits a century into thirds:
+early = `C00..C33`, mid = `C34..C66`, late = `C67..C99`; first and second halves are
+`C00..C49` and `C50..C99`; single approximate years (`ca 1200`, `omkr. 1000`) yield
+`(year, year)`. CLI and web views always display Rundata's wording alongside the years.
