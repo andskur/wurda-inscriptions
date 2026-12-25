@@ -86,7 +86,8 @@ moon", and Rundata translates "seven nights after New [Year]".
 Medieval runes have signs of their own (for e, g, d, p, y and others), so these
 records are drawn in medieval runes and never in the Younger Futhark.
 
-The importer also fills in fields of the Viking Age records from Gotland that were
-empty: normalised words (`fvn`) from Rundata's FVN file, `is_name` for words that
-Rundata writes with a capital letter (as *Guð* on G 114), and English names of objects
-and materials.
+The same change filled in fields of existing Viking Age records that were empty. The
+records from Gotland gained normalised words (`fvn`) from Rundata's FVN file, and
+`is_name` for words that Rundata writes with a capital letter (as *Guð* on G 114).
+Eleven records from other places (such as DR 201 and N 235) gained an English name of
+the object or the material, because the vocabulary above grew.
