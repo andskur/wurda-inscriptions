@@ -120,8 +120,33 @@
       "normalised": "þino",
       "fvn": "þenna",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 543"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 2,
@@ -138,10 +163,10 @@
         {
           "entry": "non/ept-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "ept",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -154,7 +179,7 @@
               "page": "ept",
               "url": "https://en.wiktionary.org/wiki/ept",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "ept"
             }
           ]

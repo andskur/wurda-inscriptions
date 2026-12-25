@@ -110,7 +110,7 @@
       "fvn": "reisti/risti",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "no_entry"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 2,
@@ -137,8 +137,33 @@
       "normalised": "þina",
       "fvn": "þenna",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IR 2"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {

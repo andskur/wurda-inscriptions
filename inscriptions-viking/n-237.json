@@ -284,8 +284,33 @@
       "normalised": "kuþ",
       "fvn": "Guð",
       "is_name": true,
-      "links": [],
-      "unlinked_reason": "name_unmatched"
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 237 †"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 13,
@@ -302,10 +327,10 @@
         {
           "entry": "non/sal-2",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "sál",
-          "why": "2 candidates (1 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -318,32 +343,8 @@
               "page": "sál",
               "url": "https://en.wiktionary.org/wiki/sál",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sál"
-            }
-          ]
-        },
-        {
-          "entry": "non/salr-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sál",
-          "why": "2 candidates (1 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "N 237 †"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "salr",
-              "url": "https://en.wiktionary.org/wiki/salr",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "salr"
             }
           ]
         }
