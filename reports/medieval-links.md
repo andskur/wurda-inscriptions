@@ -1,6 +1,6 @@
 # Medieval Runic Corpus Links
 
-Links for the 2,462 non-Gotland medieval and undated inscriptions in `inscriptions-medieval/` against Old Norse lexicon preview `2026.12.25-2` (`30,738` entries).
+Links for the 2,462 non-Gotland medieval and undated inscriptions in `inscriptions-medieval/` against Old Norse lexicon preview `2026.12.25-3` (`30,737` entries, SHA-256 `6264b71efaadbd40fcf3f4d0c8b49e1ef44bcb8283317213a6ff5b2cecc27106`).
 
 ## Method
 
@@ -10,7 +10,7 @@ Links for the 2,462 non-Gotland medieval and undated inscriptions in `inscriptio
 - Exclusions enforced before lookup:
   - Inscriptions with `language == "latin"` (`164` inscriptions, `0` links)
   - Tokens marked `latin_script` (Latin capitals in `{ }`, `340` tokens, `0` links)
-  - Tokens marked `latin_text` (`1,702` tokens, `0` links)
+  - Tokens marked `latin_text` (`1,703` tokens, `0` links)
   - Tokens marked `futhark_row` (`157` tokens, `0` links)
   - Tokens marked `uncertain_reading` or containing `()`, `[]`, `?`, `<>`, `...`, `--` (`2,472` tokens, `0` links)
 - Proper names preserve capitalisation (`is_name == true`) and match only dedicated name or deity entries.
@@ -21,14 +21,14 @@ Links for the 2,462 non-Gotland medieval and undated inscriptions in `inscriptio
 | --- | ---: |
 | Medieval and undated records | 2,462 |
 | Tokens | 11,873 |
-| Accepted links (`translated_word_list`) | 1,802 |
-| Distinct linked lexicon entries | 247 |
-| Inscriptions with at least one accepted link | 580 |
+| Accepted links (`translated_word_list`) | 1,801 |
+| Distinct linked lexicon entries | 246 |
+| Inscriptions with at least one accepted link | 579 |
 | Proposed tokens (unlisted dictionary hits) | 1,207 (1,043 common, 164 names) |
 | Unlinked tokens | 4,193 (3,475 common, 718 names) |
-| Excluded tokens | 4,671 (157 futhark, 340 `{ }` Latin capitals, 1,702 Latin text, 2,472 uncertain/restored) |
+| Excluded tokens | 4,672 (157 futhark, 340 `{ }` Latin capitals, 1,703 Latin text, 2,472 uncertain/restored) |
 | Rare pool (`< 10` inscriptions per entry) | 493 links (208 entries) |
-| Frequent pool (`>= 10` inscriptions per entry) | 1,309 links (39 entries) |
+| Frequent pool (`>= 10` inscriptions per entry) | 1,308 links (38 entries) |
 | Forbidden links (Latin, `{ }`, futhark, `reviewed`, non-table accepted) | 0 |
 
 ## Key Medieval Disambiguations
