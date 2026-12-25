@@ -26,7 +26,7 @@ Many pictures of the Swedish National Heritage Board are archive sheets with sev
 
 ## Pictures that are not copied
 
-Wikimedia's servers refuse automated downloads from our build machine, so for now the pictures from Wikimedia Commons are not part of the collection. Their lines have `remote`, the address, width and height of a thumbnail in one of Wikimedia's standard sizes, and no `source_sha256`. The apps load these pictures straight from Wikimedia, which [allows this](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/technical) but does not recommend it, because anyone can change, rename or delete a file there.
+Wikimedia's servers refuse automated downloads from our build machine, so for now the pictures from Wikimedia Commons are not part of the collection. Their lines have `remote`, the address, width and height of a thumbnail in one of Wikimedia's standard sizes (on `thumb.wikimedia.org`, as its own file pages link it), and no `source_sha256`. The apps load these pictures straight from Wikimedia, which [allows this](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/technical) but does not recommend it, because anyone can change, rename or delete a file there.
 
 These pictures were chosen by their Commons description, category, file name, author and licence. Nobody has compared them with the inscription by eye yet. Files whose description left a doubt were left out.
 

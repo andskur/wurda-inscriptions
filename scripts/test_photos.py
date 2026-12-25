@@ -61,7 +61,7 @@ def _remote(**changes: object) -> dict[str, object]:
         source_image="https://upload.wikimedia.org/wikipedia/commons/a/ab/Comb.jpg",
         source_sha256=None,
         remote={
-            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Comb.jpg/960px-Comb.jpg",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Comb.jpg/960px-Comb.jpg",
             "width": 960,
             "height": 640,
         },

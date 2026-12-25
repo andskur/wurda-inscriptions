@@ -61,7 +61,7 @@
       "properties": {
         "url": {
           "type": "string",
-          "pattern": "^https://upload\\.wikimedia\\.org/wikipedia/commons/[^?#\\s\"<>]+$"
+          "pattern": "^https://(upload|thumb)\\.wikimedia\\.org/wikipedia/commons/[^?#\\s\"<>]+$"
         },
         "width": { "type": "integer", "minimum": 1 },
         "height": { "type": "integer", "minimum": 1 }
