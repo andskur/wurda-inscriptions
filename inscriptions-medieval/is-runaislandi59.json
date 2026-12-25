@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "id": "is-runaislandi59",
+  "signum": "IS RunaIslandi59",
+  "rundata_signum": "IS RunaIslandi59 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "sigill",
+    "object_type_sv": "sigill",
+    "object_type_en": null,
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "tenn",
+    "material_sv": "tenn",
+    "material_en": "tin",
+    "find_place": {
+      "place": "Tjarnargata 3A, Reykjavík",
+      "parish": "Reykjavík",
+      "district": null,
+      "municipality": null,
+      "country": "IS"
+    },
+    "current_location": "Þjóðminjasafn (nr. 5140)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1300-t",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "{S} : {TOR}leic{O}i · æei · fili",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "{S} : {TOR}leic{O}i · æei · fili"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "{S[igillum]} \"{Þor}leiki \"... filii.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IS RunaIslandi59 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "{S[igillum]} \"{Þor}leiki \"... filii.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IS RunaIslandi59 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "{Sigillum} Þorleikr ...'s son.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IS RunaIslandi59 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "{S}",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "S",
+      "fvn": "{S[igillum]}",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "{TOR}leic{O}i",
+      "span": {
+        "start": 6,
+        "end": 19
+      },
+      "normalised": "TORleicOi",
+      "fvn": "{Þor}leiki",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "æei",
+      "span": {
+        "start": 23,
+        "end": 27
+      },
+      "normalised": "æei",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "fili",
+      "span": {
+        "start": 31,
+        "end": 35
+      },
+      "normalised": "fili",
+      "fvn": "filii",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

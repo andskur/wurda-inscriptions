@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "id": "n-460",
+  "signum": "N 460",
+  "rundata_signum": "N 460 $M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "träinskrift",
+    "object_type_sv": "träinskrift",
+    "object_type_en": "wood inscription",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Selbu kirke",
+      "parish": "Selbu sn",
+      "district": "Sør-Trøndelag fylke",
+      "municipality": "Selbu",
+      "country": "NO"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M efter 1283 (Seim 2010)",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": "Seim 2010"
+  },
+  "inscription": {
+    "transliteration": "þtæ : ska^rfa^þi : ulæf : fa^rby^nsun",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þtæ : ska^rfa^þi : ulæf : fa^rby^nsun"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Þetta skarfaði \"Olafr/\"Oleifr \"Farbjôrnssonr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 460 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Þetta skarfaði \"Olafr/\"Oleifr \"Farbjôrnssonr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 460 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Olafr/Oleifr Farbjôrnsson joined this together.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 460 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "þtæ",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "þtæ",
+      "fvn": "Þetta",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ska^rfa^þi",
+      "span": {
+        "start": 8,
+        "end": 19
+      },
+      "normalised": "skarfaþi",
+      "fvn": "skarfaði",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ulæf",
+      "span": {
+        "start": 22,
+        "end": 27
+      },
+      "normalised": "ulæf",
+      "fvn": "Olafr/\"Oleifr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "fa^rby^nsun",
+      "span": {
+        "start": 30,
+        "end": 41
+      },
+      "normalised": "farbynsun",
+      "fvn": "Farbjôrnssonr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -105,6 +105,35 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
                 )
             )
 
+    med_dir = root / "inscriptions-medieval"
+    if med_dir.is_dir():
+        med_files = sorted(med_dir.glob("*.json"))
+        if med_files:
+            taken = {
+                p.stem
+                for d in ("inscriptions", "inscriptions-viking")
+                for p in (root / d).glob("*.json")
+            }
+            for mf in med_files:
+                if mf.stem in taken:
+                    errors.append(
+                        f"{mf}: id '{mf.stem}' also appears in another corpus (corpora must not share IDs)"
+                    )
+            med_cfg_path = root / "config" / "medieval.json"
+            med_sha = expected_sha
+            if med_cfg_path.is_file():
+                med_sha = json.loads(med_cfg_path.read_text(encoding="utf-8")).get("sha256")
+            errors.extend(
+                _validate_corpus_dir(
+                    med_files,
+                    inscription_schema,
+                    med_sha,
+                    vocab,
+                    known_reviewers,
+                    require_vocab_en=False,
+                )
+            )
+
     return errors
 
 
@@ -174,7 +203,7 @@ def _validate_corpus_dir(
                         errors.append(
                             f"{path}: object.{raw_key} {raw_val!r} missing from data/vocabulary-sv-en.tsv ({category})"
                         )
-                elif en_val != expected_en:
+                elif en_val != expected_en and (require_vocab_en or en_val is not None):
                     errors.append(
                         f"{path}: object.{en_key} ({en_val!r}) != vocabulary translation ({expected_en!r})"
                     )
@@ -227,7 +256,14 @@ def main() -> int:
     count = len(list((ROOT / "inscriptions").glob("*.json")))
     viking_dir = ROOT / "inscriptions-viking"
     v_count = len(list(viking_dir.glob("*.json"))) if viking_dir.is_dir() else 0
-    if v_count:
+    med_dir = ROOT / "inscriptions-medieval"
+    m_count = len(list(med_dir.glob("*.json"))) if med_dir.is_dir() else 0
+    if v_count and m_count:
+        print(
+            f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse, "
+            f"{v_count} Viking Age, and {m_count} medieval inscription file(s)."
+        )
+    elif v_count:
         print(f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse and {v_count} Viking Age inscription file(s).")
     else:
         print(f"Validated reviewers.yaml, config/source.json, and {count} inscription file(s).")

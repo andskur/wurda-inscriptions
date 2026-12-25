@@ -1,0 +1,174 @@
+{
+  "format_version": 1,
+  "id": "sm-158",
+  "signum": "Sm 158",
+  "rundata_signum": "Sm 158 †M",
+  "other_signa": [
+    "L 1908a"
+  ],
+  "language": "non",
+  "object": {
+    "type": "putsinskrift",
+    "object_type_sv": "putsinskrift",
+    "object_type_en": "plaster inscription",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Ryssby gamla kyrka",
+      "parish": "Ryssby sn",
+      "district": "Norra Möre hd",
+      "municipality": "Kalmar",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[-- + suni ÷ risti runiR ¶ ti(u)u {VN}]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[-- + suni ÷ risti runiR"
+          },
+          {
+            "index": 1,
+            "text": "ti(u)u {VN}]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... \"Suni risti runaR ... {...}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Sm 158 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... \"Soni risti rúnar ... {...}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Sm 158 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... Soni carved the runes ... {...}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Sm 158 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "suni",
+      "span": {
+        "start": 6,
+        "end": 10
+      },
+      "normalised": "suni",
+      "fvn": "Soni",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "risti",
+      "span": {
+        "start": 14,
+        "end": 19
+      },
+      "normalised": "risti",
+      "fvn": "risti",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "runiR",
+      "span": {
+        "start": 20,
+        "end": 25
+      },
+      "normalised": "runiR",
+      "fvn": "rúnar",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "ti(u)u",
+      "span": {
+        "start": 29,
+        "end": 35
+      },
+      "normalised": "tiuu",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "{VN}]",
+      "span": {
+        "start": 36,
+        "end": 41
+      },
+      "normalised": "VN",
+      "fvn": "{...}",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "id": "fr-5",
+  "signum": "FR 5",
+  "rundata_signum": "FR 5 $M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "fragment av gravhäll",
+    "object_type_sv": "fragment av gravhäll",
+    "object_type_en": "fragment of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "basalt",
+    "material_sv": "basalt",
+    "material_en": "basalt",
+    "find_place": {
+      "place": "Skúvoy",
+      "parish": "Skúvoy",
+      "district": "Sandoy sýsla",
+      "municipality": "Skúvoyar",
+      "country": "FO"
+    },
+    "current_location": "Føroya Fornminnissavn, Tórshavn (SNR 4676)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "... (i)(s)l(i) ¶ ...(g)isl(a) ¶ ...m(e)r",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... (i)(s)l(i)"
+          },
+          {
+            "index": 1,
+            "text": "...(g)isl(a)"
+          },
+          {
+            "index": 2,
+            "text": "...m(e)r"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... \"Ísli(?) \"...gísl/\"Gísl... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "FR 5 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... \"Ísli(?) \"...gísl/\"Gísl... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "FR 5 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... Íisli(?) ...-gísl/Gísl-... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "FR 5 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "(i)(s)l(i)",
+      "span": {
+        "start": 4,
+        "end": 14
+      },
+      "normalised": "isli",
+      "fvn": "Ísli(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "...(g)isl(a)",
+      "span": {
+        "start": 18,
+        "end": 30
+      },
+      "normalised": "...gisla",
+      "fvn": "gísl/\"Gísl",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "...m(e)r",
+      "span": {
+        "start": 34,
+        "end": 42
+      },
+      "normalised": "...mer",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

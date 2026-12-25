@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "id": "vr-5",
+  "signum": "Vr 5",
+  "rundata_signum": "Vr 5 M",
+  "other_signa": [
+    "L 1981"
+  ],
+  "language": "latin",
+  "object": {
+    "type": "kyrkklocka",
+    "object_type_sv": "kyrkklocka",
+    "object_type_en": "church bell",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "malm",
+    "material_sv": "malm",
+    "material_en": "bell metal",
+    "find_place": {
+      "place": "Kila kyrka",
+      "parish": "Kila sn",
+      "district": "Näs hd",
+      "municipality": "Säffle",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1350",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "{IHS} petrus ÷ kuratus ÷",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": "p-runan har formen K",
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "{IHS} petrus ÷ kuratus ÷"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"{Iesus} \"Petrus curatus",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vr 5 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"{Jesus} \"Petrus curatus",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vr 5 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "{Iesus} Petrus curatus",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vr 5 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "{IHS}",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "IHS",
+      "fvn": "{Jesus}",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "petrus",
+      "span": {
+        "start": 6,
+        "end": 12
+      },
+      "normalised": "petrus",
+      "fvn": "Petrus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "kuratus",
+      "span": {
+        "start": 16,
+        "end": 23
+      },
+      "normalised": "kuratus",
+      "fvn": "curatus",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

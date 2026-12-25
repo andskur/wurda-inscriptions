@@ -1,0 +1,179 @@
+{
+  "format_version": 1,
+  "id": "n-a321",
+  "signum": "N A321",
+  "rundata_signum": "N A321 M",
+  "other_signa": [],
+  "language": "latin",
+  "object": {
+    "type": "fyrkantigt trästycke",
+    "object_type_sv": "fyrkantigt trästycke",
+    "object_type_en": null,
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "furu",
+    "material_sv": "furu",
+    "material_en": "pine",
+    "find_place": {
+      "place": "Oslogt. 6, Gamlebyen, Oslo",
+      "parish": "Oslo",
+      "district": null,
+      "municipality": "Oslo",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (C37175, G75025)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M s 1100-t - b 1200-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1299,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A kales : fales : akla §B h akla",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kales : fales : akla"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "h akla"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A <kales fales> agla §B ... agla",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N A321 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A <kales fales> agla §B ... agla",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N A321 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A <kales fales> agla ('agla' = Thou art strong in eternity, Lord) §B ... agla",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N A321 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "kales",
+      "span": {
+        "start": 4,
+        "end": 9
+      },
+      "normalised": "kales",
+      "fvn": "<kales",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "fales",
+      "span": {
+        "start": 12,
+        "end": 17
+      },
+      "normalised": "fales",
+      "fvn": "fales>",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "akla",
+      "span": {
+        "start": 20,
+        "end": 24
+      },
+      "normalised": "akla",
+      "fvn": "agla",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "h",
+      "span": {
+        "start": 29,
+        "end": 30
+      },
+      "normalised": "h",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "akla",
+      "span": {
+        "start": 31,
+        "end": 35
+      },
+      "normalised": "akla",
+      "fvn": "agla",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

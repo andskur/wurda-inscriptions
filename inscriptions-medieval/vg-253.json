@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "id": "vg-253",
+  "signum": "Vg 253",
+  "rundata_signum": "Vg 253 M",
+  "other_signa": [],
+  "language": "latin",
+  "object": {
+    "type": "kyrkklocka",
+    "object_type_sv": "kyrkklocka",
+    "object_type_en": "church bell",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "malm",
+    "material_sv": "malm",
+    "material_en": "bell metal",
+    "find_place": {
+      "place": "Älvsereds kyrka",
+      "parish": "Älvsereds sn",
+      "district": "Kinds hd",
+      "municipality": "Falkenberg",
+      "country": "SE"
+    },
+    "current_location": "Nu i nya kyrkan",
+    "lost": false
+  },
+  "dating": {
+    "text": "M m 1300-t",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ a^u^æ maria ÷ iæssus + {HAQUINUS} +",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ a^u^æ maria ÷ iæssus + {HAQUINUS} +"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Ave \"Maria \"Iesus \"{Haquinus}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 253 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Ave \"Maria \"Jesus \"{Haquinus}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 253 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ave Maria Jesus {Haquinus}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 253 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "a^u^æ",
+      "span": {
+        "start": 2,
+        "end": 8
+      },
+      "normalised": "auæ",
+      "fvn": "Ave",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "maria",
+      "span": {
+        "start": 9,
+        "end": 14
+      },
+      "normalised": "maria",
+      "fvn": "Maria",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "iæssus",
+      "span": {
+        "start": 18,
+        "end": 25
+      },
+      "normalised": "iæssus",
+      "fvn": "Jesus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "{HAQUINUS}",
+      "span": {
+        "start": 28,
+        "end": 38
+      },
+      "normalised": "HAQUINUS",
+      "fvn": "{Haquinus}",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

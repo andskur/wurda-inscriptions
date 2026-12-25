@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "id": "gr-34",
+  "signum": "GR 34",
+  "rundata_signum": "GR 34 $M",
+  "other_signa": [],
+  "language": "latin",
+  "object": {
+    "type": "radband",
+    "object_type_sv": "radband",
+    "object_type_en": null,
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Kilaarsarfik/Sandnes (V 51)",
+      "parish": null,
+      "district": "Vesterbygd (Grönland)",
+      "municipality": "Sermersooq",
+      "country": "GL"
+    },
+    "current_location": "Nationalmuseet, København (D11740)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "aue mari(a) : grasia blna",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": "e-runa med ring, b-runa med enbart nedre båge, lågt ansatt bistav på u-runan",
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "aue mari(a) : grasia blna"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Ave \"Maria gratia plena.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "GR 34 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Ave \"Maria gratia plena.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "GR 34 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Hail Mary, full of grace.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "GR 34 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "aue",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "aue",
+      "fvn": "Ave",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "mari(a)",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "maria",
+      "fvn": "Maria",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "grasia",
+      "span": {
+        "start": 14,
+        "end": 20
+      },
+      "normalised": "grasia",
+      "fvn": "gratia",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "blna",
+      "span": {
+        "start": 21,
+        "end": 25
+      },
+      "normalised": "blna",
+      "fvn": "plena",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "id": "og-245",
+  "signum": "Ög 245",
+  "rundata_signum": "Ög 245 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "målad på puts",
+    "object_type_sv": "målad på puts",
+    "object_type_en": null,
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Östra Eneby kyrka",
+      "parish": "Östra Eneby sn (nu Norrköping)",
+      "district": "Bråbo hd",
+      "municipality": "Norrköping",
+      "country": "SE"
+    },
+    "current_location": "På vapenhusvinden.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "-(u)þ (b)a- -i(k)o ufæ^r",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "-(u)þ (b)a- -i(k)o ufæ^r"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"[G]uð(?) ba[r]/ba[ð] ... yfir.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Ög 245 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"[G]uð(?) ba[r]/ba[ð] ... yfir.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Ög 245 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "God(?) prayed(?) ... over.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Ög 245 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "-(u)þ",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "-uþ",
+      "fvn": "[G]uð(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "(b)a-",
+      "span": {
+        "start": 7,
+        "end": 12
+      },
+      "normalised": "ba-",
+      "fvn": "ba[r]/ba[ð]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "-i(k)o",
+      "span": {
+        "start": 13,
+        "end": 19
+      },
+      "normalised": "-iko",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "ufæ^r",
+      "span": {
+        "start": 20,
+        "end": 26
+      },
+      "normalised": "ufær",
+      "fvn": "yfir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}
