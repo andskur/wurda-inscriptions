@@ -98,8 +98,33 @@
       "normalised": "þæn",
       "fvn": "Þann",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/sa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þann",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 257 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sá",
+              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 1,
@@ -112,8 +137,33 @@
       "normalised": "fyrstæ",
       "fvn": "fyrsti",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/fyrstr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "fyrsti",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 257 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fyrstr",
+              "url": "https://en.wiktionary.org/wiki/fyrstr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "fyrstr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {

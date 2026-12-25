@@ -219,7 +219,7 @@
       "fvn": "Raphael",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 8,
@@ -233,7 +233,7 @@
       "fvn": "Gabriel",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 9,
@@ -274,8 +274,33 @@
       "normalised": "krst",
       "fvn": "Kristr",
       "is_name": true,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/kristr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Kristr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 636 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Kristr",
+              "url": "https://en.wiktionary.org/wiki/Kristr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "Kristr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 12,
@@ -289,7 +314,7 @@
       "fvn": "María",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 13,
@@ -302,8 +327,33 @@
       "normalised": "gæt",
       "fvn": "gæt",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/gaeta-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "gæt",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 636 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gæta",
+              "url": "https://en.wiktionary.org/wiki/g%C3%A6ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "gæta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 14,
@@ -316,8 +366,33 @@
       "normalised": "min",
       "fvn": "mín",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/minn-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mín",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 636 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "minn",
+              "url": "https://en.wiktionary.org/wiki/minn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "minn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 15,

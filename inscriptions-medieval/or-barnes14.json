@@ -99,7 +99,7 @@
       "fvn": "Jórsalamenn",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 1,
@@ -112,8 +112,57 @@
       "normalised": "burtu",
       "fvn": "brutu",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/briuta-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "brutu",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "briúta",
+              "url": "https://en.wiktionary.org/wiki/bri%C3%BAta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "briúta"
+            }
+          ]
+        },
+        {
+          "entry": "non/brjota-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "brutu",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "brjóta",
+              "url": "https://en.wiktionary.org/wiki/brj%C3%B3ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "brjóta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 2,
@@ -126,8 +175,33 @@
       "normalised": "hauk",
       "fvn": "haug",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/haugr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "haug",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes14 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "haugr",
+              "url": "https://en.wiktionary.org/wiki/haugr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "haugr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 3,

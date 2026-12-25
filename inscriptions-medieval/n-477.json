@@ -129,7 +129,7 @@
       "fvn": "reist(?)",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 3,
@@ -142,8 +142,33 @@
       "normalised": "mek",
       "fvn": "mik",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/mik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 477 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mik",
+              "url": "https://en.wiktionary.org/wiki/mik",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "mik"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 4,
@@ -157,7 +182,7 @@
       "fvn": "María",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     }
   ],
   "source": {

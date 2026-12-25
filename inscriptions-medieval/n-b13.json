@@ -144,7 +144,7 @@
       "fvn": "Pétr",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 2,
@@ -158,7 +158,7 @@
       "fvn": "Jóhannes",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 3,
@@ -172,7 +172,7 @@
       "fvn": "Andrés",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 4,
@@ -186,7 +186,7 @@
       "fvn": "Lafranz",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 5,
@@ -200,7 +200,7 @@
       "fvn": "Thomás",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 6,
@@ -214,7 +214,7 @@
       "fvn": "Ólafr",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 7,
@@ -228,7 +228,7 @@
       "fvn": "Klemet",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 8,
@@ -242,7 +242,7 @@
       "fvn": "Nikulás",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 9,
@@ -255,8 +255,33 @@
       "normalised": "aller",
       "fvn": "Allir",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/allr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "allir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "allr",
+              "url": "https://en.wiktionary.org/wiki/allr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "allr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 10,
@@ -269,8 +294,57 @@
       "normalised": "hælger",
       "fvn": "helgir",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/heilagr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "helgir",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "heilagr",
+              "url": "https://en.wiktionary.org/wiki/heilagr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "heilagr"
+            }
+          ]
+        },
+        {
+          "entry": "non/helga-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "helgir",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "helga",
+              "url": "https://en.wiktionary.org/wiki/helga",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "helga"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 11,
@@ -283,8 +357,33 @@
       "normalised": "men",
       "fvn": "menn",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/madr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "menn",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "maðr",
+              "url": "https://en.wiktionary.org/wiki/ma%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "maðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 12,
@@ -297,8 +396,33 @@
       "normalised": "giæte",
       "fvn": "gæti",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/gaeta-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gæti",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gæta",
+              "url": "https://en.wiktionary.org/wiki/g%C3%A6ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "gæta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 13,
@@ -311,8 +435,33 @@
       "normalised": "min",
       "fvn": "mín",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/minn-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mín",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "minn",
+              "url": "https://en.wiktionary.org/wiki/minn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "minn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 14,
@@ -325,8 +474,33 @@
       "normalised": "not",
       "fvn": "nótt",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/nott-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "nótt",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "nótt",
+              "url": "https://en.wiktionary.org/wiki/n%C3%B3tt",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "nótt"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 15,
@@ -339,8 +513,33 @@
       "normalised": "ouk",
       "fvn": "ok",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 16,
@@ -353,8 +552,33 @@
       "normalised": "dah",
       "fvn": "dag",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/dagr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "dag",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "dagr",
+              "url": "https://en.wiktionary.org/wiki/dagr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "dagr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 17,
@@ -367,8 +591,33 @@
       "normalised": "lfs",
       "fvn": "lífs",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/lif-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lífs",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líf",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADf",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "líf"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 18,
@@ -382,7 +631,7 @@
       "fvn": "míns",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 19,
@@ -395,8 +644,33 @@
       "normalised": "ouk",
       "fvn": "ok",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 20,
@@ -409,8 +683,33 @@
       "normalised": "salo",
       "fvn": "sálu",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/sala-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sálu",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sála",
+              "url": "https://en.wiktionary.org/wiki/s%C3%A1la",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sála"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 21,
@@ -423,8 +722,33 @@
       "normalised": "kuþ",
       "fvn": "Guð",
       "is_name": true,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 22,
@@ -437,8 +761,105 @@
       "normalised": "se",
       "fvn": "sé",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/se-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sé",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sé",
+              "url": "https://en.wiktionary.org/wiki/sé",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sé"
+            }
+          ]
+        },
+        {
+          "entry": "non/sja-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sé",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sjá",
+              "url": "https://en.wiktionary.org/wiki/sj%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sjá"
+            }
+          ]
+        },
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sé",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vera",
+              "url": "https://en.wiktionary.org/wiki/vera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "vera"
+            }
+          ]
+        },
+        {
+          "entry": "non/vesa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sé",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vesa",
+              "url": "https://en.wiktionary.org/wiki/vesa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "vesa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 23,
@@ -451,8 +872,33 @@
       "normalised": "mik",
       "fvn": "mik",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/mik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mik",
+              "url": "https://en.wiktionary.org/wiki/mik",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "mik"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 24,
@@ -465,8 +911,33 @@
       "normalised": "ok",
       "fvn": "ok",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 25,
@@ -480,7 +951,7 @@
       "fvn": "signi",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 26,
@@ -605,8 +1076,33 @@
       "normalised": "mer",
       "fvn": "mér",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mér",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 35,
@@ -633,8 +1129,33 @@
       "normalised": "hialbe",
       "fvn": "hjalpi",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/hjalpa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hjalpi",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hjalpa",
+              "url": "https://en.wiktionary.org/wiki/hjalpa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hjalpa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 37,
@@ -648,7 +1169,7 @@
       "fvn": "mér",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 38,
@@ -661,8 +1182,33 @@
       "normalised": "alle",
       "fvn": "allir",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/allr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "allir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "allr",
+              "url": "https://en.wiktionary.org/wiki/allr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "allr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 39,
@@ -675,8 +1221,33 @@
       "normalised": "gc",
       "fvn": "Guðs",
       "is_name": true,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guðs",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B13 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 40,
@@ -690,7 +1261,7 @@
       "fvn": "helgir",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 41,
@@ -704,7 +1275,7 @@
       "fvn": "[menn]",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     }
   ],
   "source": {

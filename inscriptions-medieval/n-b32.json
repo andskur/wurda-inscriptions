@@ -111,7 +111,7 @@
       "fvn": "eigi",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 2,
@@ -139,7 +139,7 @@
       "fvn": "af",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 4,
@@ -153,7 +153,7 @@
       "fvn": "þeirri",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 5,
@@ -166,8 +166,33 @@
       "normalised": "hirþ",
       "fvn": "hirð",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/hird-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "hirð",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B32 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hirð",
+              "url": "https://en.wiktionary.org/wiki/hirð",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hirð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 6,
@@ -195,7 +220,7 @@
       "fvn": "þoat",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 8,
@@ -208,8 +233,33 @@
       "normalised": "ek",
       "fvn": "ek",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ek",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B32 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 9,
@@ -222,8 +272,33 @@
       "normalised": "som",
       "fvn": "sem",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/sem-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sem",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B32 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sem",
+              "url": "https://en.wiktionary.org/wiki/sem",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sem"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {
