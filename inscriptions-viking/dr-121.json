@@ -105,7 +105,7 @@
           "basis": "fvn_name_unmatched",
           "status": "proposed",
           "matched_form": "Þorgeirr",
-          "why": "proper name rule demoted below 98% gate (1 PROPN candidate(s))",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
           "sources": [
             {
               "kind": "rundata",
@@ -118,7 +118,7 @@
               "page": "Þorgeirr",
               "url": "https://en.wiktionary.org/wiki/%C3%9Eorgeirr",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "Þorgeirr"
             }
           ]
@@ -155,10 +155,10 @@
         {
           "entry": "non/sonr-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "sonr",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -171,7 +171,7 @@
               "page": "sonr",
               "url": "https://en.wiktionary.org/wiki/sonr",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sonr"
             }
           ]
@@ -194,10 +194,10 @@
         {
           "entry": "non/reisa-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "reisti",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -210,7 +210,7 @@
               "page": "reisa",
               "url": "https://en.wiktionary.org/wiki/reisa",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "reisa"
             }
           ]
@@ -233,10 +233,10 @@
         {
           "entry": "non/steinn-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "stein",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -249,7 +249,7 @@
               "page": "steinn",
               "url": "https://en.wiktionary.org/wiki/steinn",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "steinn"
             }
           ]
@@ -268,8 +268,33 @@
       "normalised": "þonnsi",
       "fvn": "þenna",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 121 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 6,
@@ -284,36 +309,12 @@
       "is_name": false,
       "links": [
         {
-          "entry": "non/eptir-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "eptir",
-          "why": "2 candidates (2 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "DR 121 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "eptir",
-              "url": "https://en.wiktionary.org/wiki/eptir",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "eptir"
-            }
-          ]
-        },
-        {
           "entry": "non/eptir-2",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "eptir",
-          "why": "2 candidates (2 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -326,7 +327,7 @@
               "page": "eptir",
               "url": "https://en.wiktionary.org/wiki/eptir",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "eptir"
             }
           ]
@@ -363,10 +364,10 @@
         {
           "entry": "non/brodir-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "bróður",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -379,7 +380,7 @@
               "page": "bróðir",
               "url": "https://en.wiktionary.org/wiki/br%C3%B3%C3%B0ir",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "bróðir"
             }
           ]
@@ -400,60 +401,12 @@
       "is_name": false,
       "links": [
         {
-          "entry": "non/sinn-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sinn",
-          "why": "3 candidates (3 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "DR 121 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sinn",
-              "url": "https://en.wiktionary.org/wiki/sinn",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sinn"
-            }
-          ]
-        },
-        {
-          "entry": "non/sinn-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sinn",
-          "why": "3 candidates (3 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "DR 121 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sinn",
-              "url": "https://en.wiktionary.org/wiki/sinn",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sinn"
-            }
-          ]
-        },
-        {
           "entry": "non/sinn-4",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "sinn",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -466,7 +419,7 @@
               "page": "sinn",
               "url": "https://en.wiktionary.org/wiki/sinn",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sinn"
             }
           ]
@@ -487,12 +440,12 @@
       "is_name": false,
       "links": [
         {
-          "entry": "non/hardr-1",
+          "entry": "non/hardla-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "harða",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -502,11 +455,11 @@
             },
             {
               "kind": "wiktionary",
-              "page": "harðr",
-              "url": "https://en.wiktionary.org/wiki/har%C3%B0r",
+              "page": "harðla",
+              "url": "https://en.wiktionary.org/wiki/har%C3%B0la",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "harðr"
+              "lexicon_pack": "2026.12.25-2",
+              "term": "harðla"
             }
           ]
         }
@@ -528,10 +481,10 @@
         {
           "entry": "non/godr-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "góðan",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -544,7 +497,7 @@
               "page": "góðr",
               "url": "https://en.wiktionary.org/wiki/g%C3%B3%C3%B0r",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "góðr"
             }
           ]
@@ -567,10 +520,10 @@
         {
           "entry": "non/thegn-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "þegn",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -583,7 +536,7 @@
               "page": "þegn",
               "url": "https://en.wiktionary.org/wiki/%C3%BEegn",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "þegn"
             }
           ]

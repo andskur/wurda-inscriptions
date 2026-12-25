@@ -102,7 +102,7 @@
           "basis": "fvn_name_unmatched",
           "status": "proposed",
           "matched_form": "Gunnhildr",
-          "why": "proper name rule demoted below 98% gate (1 PROPN candidate(s))",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
           "sources": [
             {
               "kind": "rundata",
@@ -115,7 +115,7 @@
               "page": "Gunnhildr",
               "url": "https://en.wiktionary.org/wiki/Gunnhildr",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "Gunnhildr"
             }
           ]
@@ -138,10 +138,10 @@
         {
           "entry": "non/gera-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "gerði",
-          "why": "4 candidates (4 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -154,80 +154,8 @@
               "page": "gera",
               "url": "https://en.wiktionary.org/wiki/gera",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "gera"
-            }
-          ]
-        },
-        {
-          "entry": "non/gerda-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "gerði",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "N 188"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "gerða",
-              "url": "https://en.wiktionary.org/wiki/ger%C3%B0a",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "gerða"
-            }
-          ]
-        },
-        {
-          "entry": "non/gerdi-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "gerði",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "N 188"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "gerði",
-              "url": "https://en.wiktionary.org/wiki/ger%C3%B0i",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "gerði"
-            }
-          ]
-        },
-        {
-          "entry": "non/gerdr-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "gerði",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "N 188"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "Gerðr",
-              "url": "https://en.wiktionary.org/wiki/Ger%C3%B0r",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "Gerðr"
             }
           ]
         }

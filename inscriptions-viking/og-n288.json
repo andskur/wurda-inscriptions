@@ -116,7 +116,7 @@
           "basis": "fvn_name_unmatched",
           "status": "proposed",
           "matched_form": "Gunnarr",
-          "why": "proper name rule demoted below 98% gate (1 PROPN candidate(s))",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
           "sources": [
             {
               "kind": "rundata",
@@ -129,7 +129,7 @@
               "page": "Gunnarr",
               "url": "https://en.wiktionary.org/wiki/Gunnarr",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "Gunnarr"
             }
           ]
@@ -152,10 +152,10 @@
         {
           "entry": "non/fa-2",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "fáði",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -168,7 +168,7 @@
               "page": "fá",
               "url": "https://en.wiktionary.org/wiki/f%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fá"
             }
           ]
@@ -191,10 +191,10 @@
         {
           "entry": "non/run-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "rúnar",
-          "why": "3 candidates (2 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -207,56 +207,8 @@
               "page": "rún",
               "url": "https://en.wiktionary.org/wiki/r%C3%BAn",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "rún"
-            }
-          ]
-        },
-        {
-          "entry": "non/runar-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "rúnar",
-          "why": "3 candidates (2 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "rúnar",
-              "url": "https://en.wiktionary.org/wiki/rúnar",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "rúnar"
-            }
-          ]
-        },
-        {
-          "entry": "non/runi-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "rúnar",
-          "why": "3 candidates (2 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "runi",
-              "url": "https://en.wiktionary.org/wiki/runi",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "runi"
             }
           ]
         }
@@ -274,8 +226,33 @@
       "normalised": "þisaR",
       "fvn": "þessar",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þessar",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög N288 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 4,
@@ -295,7 +272,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "en",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -308,7 +285,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -319,7 +296,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "en",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -332,7 +309,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -343,7 +320,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "en",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -356,7 +333,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -379,10 +356,10 @@
         {
           "entry": "non/sa-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -395,80 +372,8 @@
               "page": "sá",
               "url": "https://en.wiktionary.org/wiki/s%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sa-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sá",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sar-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sár",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1r",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sár"
-            }
-          ]
-        },
-        {
-          "entry": "non/sja-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sjá",
-              "url": "https://en.wiktionary.org/wiki/sj%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sjá"
             }
           ]
         }
@@ -493,7 +398,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -506,7 +411,7 @@
               "page": "flá",
               "url": "https://en.wiktionary.org/wiki/fl%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "flá"
             }
           ]
@@ -517,7 +422,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -530,7 +435,7 @@
               "page": "fljúga",
               "url": "https://en.wiktionary.org/wiki/flj%C3%BAga",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fljúga"
             }
           ]
@@ -541,7 +446,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -554,7 +459,7 @@
               "page": "fló",
               "url": "https://en.wiktionary.org/wiki/fl%C3%B3",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fló"
             }
           ]
@@ -565,7 +470,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -578,7 +483,7 @@
               "page": "fló",
               "url": "https://en.wiktionary.org/wiki/fl%C3%B3",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fló"
             }
           ]
@@ -589,7 +494,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -602,7 +507,7 @@
               "page": "flýja",
               "url": "https://en.wiktionary.org/wiki/fl%C3%BDja",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "flýja"
             }
           ]
@@ -625,10 +530,10 @@
         {
           "entry": "non/sekr-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "sekr",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -641,7 +546,7 @@
               "page": "sekr",
               "url": "https://en.wiktionary.org/wiki/sekr",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sekr"
             }
           ]
@@ -664,10 +569,10 @@
         {
           "entry": "non/soekja-2",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "Sótti",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -680,7 +585,7 @@
               "page": "sǿkja",
               "url": "https://en.wiktionary.org/wiki/s%C7%BFkja",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sǿkja"
             }
           ]
@@ -706,7 +611,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "vé",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -719,7 +624,7 @@
               "page": "vé",
               "url": "https://en.wiktionary.org/wiki/v%C3%A9",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "vé"
             }
           ]
@@ -730,7 +635,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "vé",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -743,7 +648,7 @@
               "page": "vé",
               "url": "https://en.wiktionary.org/wiki/v%C3%A9",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "vé"
             }
           ]
@@ -754,7 +659,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "vé",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -767,7 +672,7 @@
               "page": "Véi",
               "url": "https://en.wiktionary.org/wiki/V%C3%A9i",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "Véi"
             }
           ]
@@ -786,8 +691,33 @@
       "normalised": "þita",
       "fvn": "þetta",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þetta",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög N288 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 11,
@@ -807,7 +737,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -820,7 +750,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -831,7 +761,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -844,7 +774,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -855,7 +785,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -868,7 +798,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -891,10 +821,10 @@
         {
           "entry": "non/sa-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -907,80 +837,8 @@
               "page": "sá",
               "url": "https://en.wiktionary.org/wiki/s%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sa-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sá",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sar-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sár",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1r",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sár"
-            }
-          ]
-        },
-        {
-          "entry": "non/sja-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sjá",
-              "url": "https://en.wiktionary.org/wiki/sj%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sjá"
             }
           ]
         }
@@ -1033,7 +891,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "ryð",
-          "why": "3 candidates (2 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 2 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1046,7 +904,7 @@
               "page": "rjóða",
               "url": "https://en.wiktionary.org/wiki/rj%C3%B3%C3%B0a",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "rjóða"
             }
           ]
@@ -1057,7 +915,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "ryð",
-          "why": "3 candidates (2 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 2 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1070,7 +928,7 @@
               "page": "ryð",
               "url": "https://en.wiktionary.org/wiki/ryð",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "ryð"
             }
           ]
@@ -1081,7 +939,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "ryð",
-          "why": "3 candidates (2 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 2 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1094,7 +952,7 @@
               "page": "ryðja",
               "url": "https://en.wiktionary.org/wiki/ry%C3%B0ja",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "ryðja"
             }
           ]
@@ -1113,8 +971,33 @@
       "normalised": "þan",
       "fvn": "þann",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/sa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þann",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög N288 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sá",
+              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 17,
@@ -1134,7 +1017,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1147,7 +1030,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -1158,7 +1041,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1171,7 +1054,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -1182,7 +1065,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1195,7 +1078,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -1218,10 +1101,10 @@
         {
           "entry": "non/sa-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -1234,80 +1117,8 @@
               "page": "sá",
               "url": "https://en.wiktionary.org/wiki/s%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sa-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sá",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sar-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sár",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1r",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sár"
-            }
-          ]
-        },
-        {
-          "entry": "non/sja-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sjá",
-              "url": "https://en.wiktionary.org/wiki/sj%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sjá"
             }
           ]
         }
@@ -1329,10 +1140,10 @@
         {
           "entry": "non/binda-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "batt",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -1345,7 +1156,7 @@
               "page": "binda",
               "url": "https://en.wiktionary.org/wiki/binda",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "binda"
             }
           ]
@@ -1378,8 +1189,33 @@
       "normalised": "þitta",
       "fvn": "þetta",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þetta",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög N288 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 22,
@@ -1396,10 +1232,10 @@
         {
           "entry": "non/fa-2",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "fáði",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -1412,7 +1248,7 @@
               "page": "fá",
               "url": "https://en.wiktionary.org/wiki/f%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fá"
             }
           ]
@@ -1438,7 +1274,7 @@
           "basis": "fvn_name_unmatched",
           "status": "proposed",
           "matched_form": "Gunnarr",
-          "why": "proper name rule demoted below 98% gate (1 PROPN candidate(s))",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
           "sources": [
             {
               "kind": "rundata",
@@ -1451,7 +1287,7 @@
               "page": "Gunnarr",
               "url": "https://en.wiktionary.org/wiki/Gunnarr",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "Gunnarr"
             }
           ]
@@ -1474,10 +1310,10 @@
         {
           "entry": "non/fa-2",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "fáði",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -1490,7 +1326,7 @@
               "page": "fá",
               "url": "https://en.wiktionary.org/wiki/f%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fá"
             }
           ]
@@ -1513,10 +1349,10 @@
         {
           "entry": "non/run-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "rúnar",
-          "why": "3 candidates (2 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -1529,56 +1365,8 @@
               "page": "rún",
               "url": "https://en.wiktionary.org/wiki/r%C3%BAn",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "rún"
-            }
-          ]
-        },
-        {
-          "entry": "non/runar-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "rúnar",
-          "why": "3 candidates (2 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "rúnar",
-              "url": "https://en.wiktionary.org/wiki/rúnar",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "rúnar"
-            }
-          ]
-        },
-        {
-          "entry": "non/runi-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "rúnar",
-          "why": "3 candidates (2 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "runi",
-              "url": "https://en.wiktionary.org/wiki/runi",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "runi"
             }
           ]
         }
@@ -1596,8 +1384,33 @@
       "normalised": "þisaR",
       "fvn": "þessar",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þessar",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög N288 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 27,
@@ -1617,7 +1430,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "en",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1630,7 +1443,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -1641,7 +1454,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "en",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1654,7 +1467,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -1665,7 +1478,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "en",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1678,7 +1491,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -1701,10 +1514,10 @@
         {
           "entry": "non/sa-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -1717,80 +1530,8 @@
               "page": "sá",
               "url": "https://en.wiktionary.org/wiki/s%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sa-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sá",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sar-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sár",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1r",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sár"
-            }
-          ]
-        },
-        {
-          "entry": "non/sja-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sjá",
-              "url": "https://en.wiktionary.org/wiki/sj%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sjá"
             }
           ]
         }
@@ -1815,7 +1556,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1828,7 +1569,7 @@
               "page": "flá",
               "url": "https://en.wiktionary.org/wiki/fl%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "flá"
             }
           ]
@@ -1839,7 +1580,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1852,7 +1593,7 @@
               "page": "fljúga",
               "url": "https://en.wiktionary.org/wiki/flj%C3%BAga",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fljúga"
             }
           ]
@@ -1863,7 +1604,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1876,7 +1617,7 @@
               "page": "fló",
               "url": "https://en.wiktionary.org/wiki/fl%C3%B3",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fló"
             }
           ]
@@ -1887,7 +1628,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1900,7 +1641,7 @@
               "page": "fló",
               "url": "https://en.wiktionary.org/wiki/fl%C3%B3",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "fló"
             }
           ]
@@ -1911,7 +1652,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "fló",
-          "why": "5 candidates (5 diacritic-exact)",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -1924,7 +1665,7 @@
               "page": "flýja",
               "url": "https://en.wiktionary.org/wiki/fl%C3%BDja",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "flýja"
             }
           ]
@@ -1947,10 +1688,10 @@
         {
           "entry": "non/sekr-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "sekr",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -1963,7 +1704,7 @@
               "page": "sekr",
               "url": "https://en.wiktionary.org/wiki/sekr",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sekr"
             }
           ]
@@ -1986,10 +1727,10 @@
         {
           "entry": "non/soekja-2",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "Sótti",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -2002,7 +1743,7 @@
               "page": "sǿkja",
               "url": "https://en.wiktionary.org/wiki/s%C7%BFkja",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sǿkja"
             }
           ]
@@ -2028,7 +1769,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "vé",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2041,7 +1782,7 @@
               "page": "vé",
               "url": "https://en.wiktionary.org/wiki/v%C3%A9",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "vé"
             }
           ]
@@ -2052,7 +1793,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "vé",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2065,7 +1806,7 @@
               "page": "vé",
               "url": "https://en.wiktionary.org/wiki/v%C3%A9",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "vé"
             }
           ]
@@ -2076,7 +1817,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "vé",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2089,7 +1830,7 @@
               "page": "Véi",
               "url": "https://en.wiktionary.org/wiki/V%C3%A9i",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "Véi"
             }
           ]
@@ -2108,8 +1849,33 @@
       "normalised": "þita",
       "fvn": "þetta",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þetta",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög N288 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 34,
@@ -2129,7 +1895,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2142,7 +1908,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -2153,7 +1919,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2166,7 +1932,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -2177,7 +1943,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2190,7 +1956,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -2213,10 +1979,10 @@
         {
           "entry": "non/sa-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -2229,80 +1995,8 @@
               "page": "sá",
               "url": "https://en.wiktionary.org/wiki/s%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sa-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sá",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sar-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sár",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1r",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sár"
-            }
-          ]
-        },
-        {
-          "entry": "non/sja-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sjá",
-              "url": "https://en.wiktionary.org/wiki/sj%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sjá"
             }
           ]
         }
@@ -2355,7 +2049,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "ryð",
-          "why": "3 candidates (2 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 2 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2368,7 +2062,7 @@
               "page": "rjóða",
               "url": "https://en.wiktionary.org/wiki/rj%C3%B3%C3%B0a",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "rjóða"
             }
           ]
@@ -2379,7 +2073,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "ryð",
-          "why": "3 candidates (2 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 2 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2392,7 +2086,7 @@
               "page": "ryð",
               "url": "https://en.wiktionary.org/wiki/ryð",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "ryð"
             }
           ]
@@ -2403,7 +2097,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "ryð",
-          "why": "3 candidates (2 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 2 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2416,7 +2110,7 @@
               "page": "ryðja",
               "url": "https://en.wiktionary.org/wiki/ry%C3%B0ja",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "ryðja"
             }
           ]
@@ -2435,8 +2129,33 @@
       "normalised": "þan",
       "fvn": "þann",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/sa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þann",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög N288 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sá",
+              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "sá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 40,
@@ -2456,7 +2175,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2469,7 +2188,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -2480,7 +2199,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2493,7 +2212,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -2504,7 +2223,7 @@
           "basis": "fvn_analyse_ambiguous",
           "status": "proposed",
           "matched_form": "En",
-          "why": "3 candidates (3 diacritic-exact)",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
           "sources": [
             {
               "kind": "rundata",
@@ -2517,7 +2236,7 @@
               "page": "en",
               "url": "https://en.wiktionary.org/wiki/en",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "en"
             }
           ]
@@ -2540,10 +2259,10 @@
         {
           "entry": "non/sa-1",
           "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
+          "basis": "translated_word_list",
+          "status": "accepted",
           "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -2556,80 +2275,8 @@
               "page": "sá",
               "url": "https://en.wiktionary.org/wiki/s%C3%A1",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sa-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sá",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sá"
-            }
-          ]
-        },
-        {
-          "entry": "non/sar-1",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sár",
-              "url": "https://en.wiktionary.org/wiki/s%C3%A1r",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sár"
-            }
-          ]
-        },
-        {
-          "entry": "non/sja-2",
-          "kind": "direct",
-          "basis": "fvn_analyse_ambiguous",
-          "status": "proposed",
-          "matched_form": "sá",
-          "why": "4 candidates (4 diacritic-exact)",
-          "sources": [
-            {
-              "kind": "rundata",
-              "database": "Rundata 3.1",
-              "file": "FVN",
-              "signum": "Ög N288 $"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sjá",
-              "url": "https://en.wiktionary.org/wiki/sj%C3%A1",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
-              "term": "sjá"
             }
           ]
         }
@@ -2651,10 +2298,10 @@
         {
           "entry": "non/binda-1",
           "kind": "direct",
-          "basis": "fvn_analyse_unique",
+          "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "batt",
-          "why": "unique non-guess entry match (diacritic-exact)",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
           "sources": [
             {
               "kind": "rundata",
@@ -2667,7 +2314,7 @@
               "page": "binda",
               "url": "https://en.wiktionary.org/wiki/binda",
               "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.24-1",
+              "lexicon_pack": "2026.12.25-2",
               "term": "binda"
             }
           ]
