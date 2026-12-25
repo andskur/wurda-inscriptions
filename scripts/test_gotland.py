@@ -60,6 +60,15 @@ class LinkTests(unittest.TestCase):
         self.assertEqual(linked(load("inscriptions-gotland", "g-11"))["stain"], "non/steinn-1")
         self.assertEqual(linked(load("inscriptions-viking", "g-110"))["stainin"], "non/steinn-1")
 
+    def test_links_of_the_other_rule_stay_where_the_word_list_has_none(self) -> None:
+        path = ROOT / "inscriptions-viking" / "g-40.json"
+        rec = json.loads(path.read_text(encoding="utf-8"))
+        link_g.link_record(rec, self.words)
+        horse = next(t for t in rec["tokens"] if t["raw"] == "iu")
+        self.assertEqual([ln["entry"] for ln in horse["links"]], ["non/jor-1"])
+        self.assertEqual(horse["links"][0]["basis"], "fvn_analyse_unique")
+        self.assertIsNone(horse["unlinked_reason"])
+
     def test_unread_runes_are_not_linked(self) -> None:
         for path in (ROOT / "inscriptions-gotland").glob("*.json"):
             for tok in json.loads(path.read_text(encoding="utf-8"))["tokens"]:

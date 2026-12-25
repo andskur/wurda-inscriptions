@@ -107,7 +107,7 @@
       "fvn": "Djarfr",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 1,
@@ -120,8 +120,33 @@
       "normalised": "fik",
       "fvn": "fekk",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/fa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "fekk",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fá",
+              "url": "https://en.wiktionary.org/wiki/f%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "fá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 2,
@@ -134,8 +159,33 @@
       "normalised": "af",
       "fvn": "af",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/af-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "af",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "af",
+              "url": "https://en.wiktionary.org/wiki/af",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "af"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 3,
@@ -149,7 +199,7 @@
       "fvn": "semskum",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 4,
@@ -162,8 +212,33 @@
       "normalised": "moni",
       "fvn": "manni",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/madr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "manni",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "maðr",
+              "url": "https://en.wiktionary.org/wiki/ma%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "maðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 5,
@@ -177,7 +252,7 @@
       "fvn": "skálar",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 6,
@@ -191,7 +266,7 @@
       "fvn": "þess[ar]",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "lacuna"
     },
     {
       "index": 7,
@@ -205,7 +280,7 @@
       "fvn": "í(?)",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 8,
@@ -219,7 +294,7 @@
       "fvn": "[l]andi",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "uncertain_reading"
+      "unlinked_reason": "lacuna"
     },
     {
       "index": 9,
@@ -232,8 +307,81 @@
       "normalised": "in",
       "fvn": "En",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/en-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "En",
+          "why": "3 candidates (3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "en",
+              "url": "https://en.wiktionary.org/wiki/en",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "en"
+            }
+          ]
+        },
+        {
+          "entry": "non/en-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "En",
+          "why": "3 candidates (3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "en",
+              "url": "https://en.wiktionary.org/wiki/en",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "en"
+            }
+          ]
+        },
+        {
+          "entry": "non/en-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "En",
+          "why": "3 candidates (3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "en",
+              "url": "https://en.wiktionary.org/wiki/en",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "en"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 10,
@@ -247,7 +395,7 @@
       "fvn": "Vermundr",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 11,
@@ -274,8 +422,81 @@
       "normalised": "runor",
       "fvn": "rúnar",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/run-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "rúnar",
+          "why": "3 candidates (2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rún",
+              "url": "https://en.wiktionary.org/wiki/r%C3%BAn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "rún"
+            }
+          ]
+        },
+        {
+          "entry": "non/runar-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "rúnar",
+          "why": "3 candidates (2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rúnar",
+              "url": "https://en.wiktionary.org/wiki/rúnar",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "rúnar"
+            }
+          ]
+        },
+        {
+          "entry": "non/runi-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "rúnar",
+          "why": "3 candidates (2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "runi",
+              "url": "https://en.wiktionary.org/wiki/runi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "runi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 13,
@@ -289,7 +510,7 @@
       "fvn": "þessar",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 14,
@@ -302,8 +523,33 @@
       "normalised": "fuhl",
       "fvn": "Fugl",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/fugl-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "Fugl",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fugl",
+              "url": "https://en.wiktionary.org/wiki/fugl",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "fugl"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 15,
@@ -317,7 +563,7 @@
       "fvn": "velva",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 16,
@@ -330,8 +576,33 @@
       "normalised": "slait",
       "fvn": "sleit",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/slita-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "sleit",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "slíta",
+              "url": "https://en.wiktionary.org/wiki/sl%C3%ADta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "slíta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 17,
@@ -358,8 +629,33 @@
       "normalised": "fon",
       "fvn": "fann",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/finna-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "fann",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "finna",
+              "url": "https://en.wiktionary.org/wiki/finna",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "finna"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 19,
@@ -372,8 +668,33 @@
       "normalised": "kauk",
       "fvn": "gauk",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/gaukr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "gauk",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gaukr",
+              "url": "https://en.wiktionary.org/wiki/gaukr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "gaukr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 20,
@@ -386,8 +707,201 @@
       "normalised": "o",
       "fvn": "á",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/a-10",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "8 candidates (8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-11",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "8 candidates (8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-7",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "8 candidates (8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-8",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "8 candidates (8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-9",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "8 candidates (8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/aer-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "8 candidates (8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ær",
+              "url": "https://en.wiktionary.org/wiki/%C3%A6r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "ær"
+            }
+          ]
+        },
+        {
+          "entry": "non/ai-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "8 candidates (8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ái",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1i",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "ái"
+            }
+          ]
+        },
+        {
+          "entry": "non/o-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "8 candidates (8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U Fv1912;8"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ǫ́",
+              "url": "https://en.wiktionary.org/wiki/%C7%AB%CC%81",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "ǫ́"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 21,
@@ -401,7 +915,7 @@
       "fvn": "nás",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 22,
@@ -415,7 +929,7 @@
       "fvn": "au[k]a",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     }
   ],
   "source": {

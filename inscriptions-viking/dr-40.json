@@ -98,7 +98,7 @@
       "fvn": "Tófi",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 1,
@@ -112,7 +112,7 @@
       "fvn": "Bryti",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 2,
@@ -125,8 +125,33 @@
       "normalised": "risþi",
       "fvn": "reisti",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "reisti",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 3,
@@ -139,8 +164,33 @@
       "normalised": "stin",
       "fvn": "stein",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 4,
@@ -154,7 +204,7 @@
       "fvn": "þenna",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 5,
@@ -167,8 +217,33 @@
       "normalised": "aft",
       "fvn": "ept",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/ept-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "ept",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ept",
+              "url": "https://en.wiktionary.org/wiki/ept",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "ept"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 6,
@@ -181,8 +256,81 @@
       "normalised": "lika",
       "fvn": "líka",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/lik-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líka",
+          "why": "3 candidates (3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lík",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADk",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "lík"
+            }
+          ]
+        },
+        {
+          "entry": "non/lika-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líka",
+          "why": "3 candidates (3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líka",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADka",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "líka"
+            }
+          ]
+        },
+        {
+          "entry": "non/lika-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líka",
+          "why": "3 candidates (3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líka",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADka",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "líka"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 7,
@@ -195,8 +343,33 @@
       "normalised": "brutia",
       "fvn": "brytja",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/brytja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "brytja",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "brytja",
+              "url": "https://en.wiktionary.org/wiki/brytja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "brytja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 8,
@@ -209,8 +382,33 @@
       "normalised": "þiR",
       "fvn": "Þeir",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/their-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "Þeir",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þeir",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEeir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "þeir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 9,
@@ -223,8 +421,57 @@
       "normalised": "stafaR",
       "fvn": "stafar",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/stafa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stafar",
+          "why": "2 candidates (1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stafa",
+              "url": "https://en.wiktionary.org/wiki/stafa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "stafa"
+            }
+          ]
+        },
+        {
+          "entry": "non/stafr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stafar",
+          "why": "2 candidates (1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stafr",
+              "url": "https://en.wiktionary.org/wiki/stafr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "stafr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 10,
@@ -237,8 +484,57 @@
       "normalised": "munu",
       "fvn": "munu",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/muna-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "munu",
+          "why": "2 candidates (2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "muna",
+              "url": "https://en.wiktionary.org/wiki/muna",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "muna"
+            }
+          ]
+        },
+        {
+          "entry": "non/munu-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "munu",
+          "why": "2 candidates (2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "munu",
+              "url": "https://en.wiktionary.org/wiki/munu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "munu"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 11,
@@ -252,7 +548,7 @@
       "fvn": "Þorgunni",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 12,
@@ -265,8 +561,33 @@
       "normalised": "miuk",
       "fvn": "mjôk",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/mjok-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "mjôk",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mjǫk",
+              "url": "https://en.wiktionary.org/wiki/mj%C7%ABk",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "mjǫk"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 13,
@@ -279,8 +600,33 @@
       "normalised": "liki",
       "fvn": "lengi",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/lengi-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "lengi",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lengi",
+              "url": "https://en.wiktionary.org/wiki/lengi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "lengi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 14,
@@ -293,8 +639,57 @@
       "normalised": "lifa",
       "fvn": "lifa",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/lif-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lifa",
+          "why": "2 candidates (1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líf",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADf",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "líf"
+            }
+          ]
+        },
+        {
+          "entry": "non/lifa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lifa",
+          "why": "2 candidates (1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lifa",
+              "url": "https://en.wiktionary.org/wiki/lifa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "lifa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {

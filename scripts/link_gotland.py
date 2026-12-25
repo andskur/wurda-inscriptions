@@ -11,6 +11,8 @@ A carved word is linked when
   supplied part,
 - every rune of the carved word was read, now or in the older source that Rundata cites, and
 - the word list has exactly one entry for that word on that inscription.
+
+A word without such a link keeps what `scripts/link_viking_age.py` found for it, so run that script first.
 """
 
 from __future__ import annotations
@@ -66,7 +68,7 @@ def link_record(rec: dict[str, Any], words: WordList) -> collections.Counter[str
     aligned = imp_g.align(translit, fvn_text)
     for tok in rec["tokens"]:
         counts["words"] += 1
-        tok["links"] = []
+        tok["links"] = [ln for ln in tok["links"] if ln["basis"] != BASIS]
         start = len(raw_bytes[: tok["span"]["start"]].decode("utf-8"))
         word, is_name = imp_v.strip_fvn_word(aligned[start]) if start in aligned else (None, False)
         if word is not None:
@@ -81,7 +83,8 @@ def link_record(rec: dict[str, Any], words: WordList) -> collections.Counter[str
             continue
         entry = find_entry(words, word, is_name, rec["signum"])
         if entry is None:
-            tok["unlinked_reason"] = "no_entry"
+            if not tok["links"]:
+                tok["unlinked_reason"] = "no_entry"
             counts["names_without_entry" if is_name else "not_in_word_list"] += 1
             continue
         tok["links"] = [
@@ -117,9 +120,9 @@ def link(root: pathlib.Path) -> dict[str, Any]:
             rec = json.loads(path.read_text(encoding="utf-8"))
             total.update(link_record(rec, words))
             total["inscriptions"] += 1
-            total["with_links"] += any(t["links"] for t in rec["tokens"])
+            total["with_links"] += any(ln["basis"] == BASIS for t in rec["tokens"] for ln in t["links"])
             for tok in rec["tokens"]:
-                entries.update(ln["entry"] for ln in tok["links"])
+                entries.update(ln["entry"] for ln in tok["links"] if ln["basis"] == BASIS)
                 if tok["unlinked_reason"] == "no_entry" and not tok["is_name"]:
                     missing[tok["fvn"]] += 1
             path.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
