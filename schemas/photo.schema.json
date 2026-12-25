@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wurda.org/schemas/inscriptions/photo.schema.json",
+  "title": "Wurda Inscription Photo",
+  "description": "One line of photos/photos.jsonl: an openly licensed picture of one inscription, with its credit.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "inscription",
+    "signum",
+    "order",
+    "kind",
+    "caption",
+    "creator",
+    "institution",
+    "licence",
+    "source",
+    "source_page",
+    "source_image",
+    "source_sha256",
+    "crop",
+    "also_shows",
+    "matched_by"
+  ],
+  "properties": {
+    "inscription": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "signum": { "type": "string", "minLength": 1 },
+    "order": { "type": "integer", "minimum": 1, "maximum": 9 },
+    "kind": { "enum": ["photo", "drawing", "copy"] },
+    "caption": { "type": ["string", "null"], "minLength": 1 },
+    "creator": { "type": ["string", "null"], "minLength": 1 },
+    "institution": { "type": ["string", "null"], "minLength": 1 },
+    "licence": {
+      "enum": [
+        "PDM-1.0",
+        "PD",
+        "CC0-1.0",
+        "CC-BY-2.0",
+        "CC-BY-2.5",
+        "CC-BY-3.0",
+        "CC-BY-4.0",
+        "CC-BY-SA-2.0",
+        "CC-BY-SA-2.5",
+        "CC-BY-SA-3.0",
+        "CC-BY-SA-4.0"
+      ]
+    },
+    "source": { "enum": ["raa", "shm", "natmus", "commons"] },
+    "source_page": { "type": "string", "pattern": "^https://" },
+    "source_image": { "type": "string", "pattern": "^https://" },
+    "source_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "crop": {
+      "description": "Left, top, width and height in pixels of the source image, or null for the whole image.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 0 },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      ]
+    },
+    "also_shows": {
+      "description": "Other signa that the source says are in the same picture.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "matched_by": {
+      "enum": [
+        "source_record_link",
+        "museum_number",
+        "title_and_place",
+        "commons_category",
+        "file_name"
+      ]
+    }
+  }
+}

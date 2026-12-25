@@ -13,6 +13,7 @@ import yaml
 from jsonschema import Draft202012Validator
 
 import import_rundata as imp
+from photos import validate_photos
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -169,13 +170,13 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
 
 
 def main() -> int:
-    errors = validate_repo(ROOT)
+    errors = validate_repo(ROOT) + validate_photos(ROOT)
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
         return 1
     count = len(list((ROOT / "inscriptions").glob("*.json")))
-    print(f"Validated reviewers.yaml, config/source.json, and {count} inscription file(s).")
+    print(f"Validated reviewers.yaml, config/source.json, photos/, and {count} inscription file(s).")
     return 0
 
 

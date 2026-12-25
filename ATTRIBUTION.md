@@ -57,6 +57,19 @@ repository stores only the links from inscription tokens to lexicon entry IDs
 and cites both the Rundata record and the Wiktionary page (with dump date) on
 every accepted link.
 
+## Inscription photos
+
+`photos/` lists openly licensed photos from these sources:
+
+- Swedish National Heritage Board (Riksantikvarieämbetet), <https://pub.raa.se/>
+- Swedish History Museum (Historiska museet), <https://samlingar.shm.se/>
+- National Museum of Denmark (Nationalmuseet), <https://samlinger.natmus.dk/>
+- Wikimedia Commons, <https://commons.wikimedia.org/>
+
+Each photo has its own licence and creator, recorded in `photos/photos.jsonl`.
+The photo collection carries them in `CREDITS.md` and `photos.json`. The photos
+are a separate collection and are not part of the ODbL inscriptions pack.
+
 ## Code licence
 
 Scripts under `scripts/` are licensed under the Mozilla Public License 2.0

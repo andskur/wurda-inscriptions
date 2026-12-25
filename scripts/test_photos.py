@@ -1,0 +1,152 @@
+# SPDX-License-Identifier: MPL-2.0
+"""Unit tests for scripts/photos.py and scripts/build_photos.py."""
+
+from __future__ import annotations
+
+import hashlib
+import io
+import json
+import pathlib
+import shutil
+import tempfile
+import unittest
+from unittest import mock
+
+from PIL import Image
+
+import build_photos
+import photos
+
+REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def _picture(width: int = 60, height: int = 40, orientation: int | None = None) -> bytes:
+    image = Image.new("RGB", (width, height), (200, 30, 30))
+    image.paste((30, 30, 200), (width // 2, 0, width, height))
+    out = io.BytesIO()
+    exif = Image.Exif()
+    if orientation is not None:
+        exif[0x0112] = orientation
+    image.save(out, "PNG", exif=exif)
+    return out.getvalue()
+
+
+def _photo(data: bytes, **changes: object) -> dict[str, object]:
+    row: dict[str, object] = {
+        "inscription": "dr-207",
+        "signum": "DR 207",
+        "order": 1,
+        "kind": "photo",
+        "caption": "Comb",
+        "creator": "A. Photographer",
+        "institution": "Nationalmuseet",
+        "licence": "CC-BY-SA-4.0",
+        "source": "natmus",
+        "source_page": "https://samlinger.natmus.dk/do/asset/1",
+        "source_image": "https://samlinger.natmus.dk/do/asset/1.jpg",
+        "source_sha256": hashlib.sha256(data).hexdigest(),
+        "crop": None,
+        "also_shows": [],
+        "matched_by": "museum_number",
+    }
+    row.update(changes)
+    return row
+
+
+class PhotoCase(unittest.TestCase):
+    def setUp(self) -> None:
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = pathlib.Path(tmp.name) / "repo"
+        shutil.copytree(REPO_ROOT / "schemas", self.root / "schemas")
+        (self.root / "inscriptions").mkdir()
+        shutil.copy(REPO_ROOT / "inscriptions" / "dr-207.json", self.root / "inscriptions")
+        (self.root / "photos").mkdir()
+        self.data = _picture()
+
+    def write(self, rows: list[dict[str, object]], links: list[dict[str, object]] | None = None) -> None:
+        for name, items in (("photos.jsonl", rows), ("links.jsonl", links or [])):
+            text = "".join(json.dumps(item) + "\n" for item in items)
+            (self.root / "photos" / name).write_text(text, encoding="utf-8")
+
+    def errors(self, *rows: dict[str, object], links: list[dict[str, object]] | None = None) -> str:
+        self.write(list(rows), links)
+        return "\n".join(photos.validate_photos(self.root))
+
+
+class ValidateTests(PhotoCase):
+    def test_repo_list_is_valid(self) -> None:
+        self.assertEqual(photos.validate_photos(REPO_ROOT), [])
+
+    def test_good_row_passes(self) -> None:
+        self.assertEqual(self.errors(_photo(self.data)), "")
+
+    def test_closed_licence_is_refused(self) -> None:
+        self.assertIn("licence", self.errors(_photo(self.data, licence="CC-BY-NC-4.0")))
+
+    def test_cc_by_needs_a_credit(self) -> None:
+        self.assertIn("needs a creator", self.errors(_photo(self.data, creator=None, institution=None)))
+
+    def test_wrong_signum_is_refused(self) -> None:
+        self.assertIn("in the corpus", self.errors(_photo(self.data, signum="DR 208")))
+
+    def test_source_address_must_match_source(self) -> None:
+        self.assertIn("not a raa address", self.errors(_photo(self.data, source="raa")))
+
+    def test_order_has_no_gaps(self) -> None:
+        self.assertIn("without gaps", self.errors(_photo(self.data, order=2)))
+
+    def test_link_and_photo_exclude_each_other(self) -> None:
+        link = {"inscription": "dr-207", "signum": "DR 207", "label": "RuneS", "url": "https://example.org/"}
+        self.assertIn("already has an open photo", self.errors(_photo(self.data), links=[link]))
+
+
+class BuildTests(PhotoCase):
+    def build(self, *rows: dict[str, object], links: list[dict[str, object]] | None = None) -> tuple[pathlib.Path, dict]:
+        self.write(list(rows), links)
+        cache = self.root / "cache"
+        cache.mkdir()
+        for row in rows:
+            (cache / build_photos.cache_name(str(row["source_image"]))).write_bytes(self.data)
+        out = self.root / "out"
+        with mock.patch("urllib.request.urlopen", side_effect=AssertionError("no network in tests")):
+            index = build_photos.build(self.root, out, cache, "2026.12.25-1", 1)
+        return out, index
+
+    def test_index_carries_credit_and_link(self) -> None:
+        link = {"inscription": "sg-1", "signum": "SG-1", "label": "RuneS", "url": "https://example.org/"}
+        out, index = self.build(_photo(self.data), links=[link])
+        photo = index["inscriptions"]["dr-207"]["photos"][0]
+        self.assertEqual(photo["licence"], "CC BY-SA 4.0")
+        self.assertEqual(photo["changes"], "resized")
+        self.assertEqual((photo["width"], photo["height"]), (60, 40))
+        self.assertEqual(index["inscriptions"]["sg-1"]["link"]["url"], "https://example.org/")
+        self.assertEqual(json.loads((out / "photos.json").read_text(encoding="utf-8")), index)
+        self.assertIn("A. Photographer, Nationalmuseet", (out / "CREDITS.md").read_text(encoding="utf-8"))
+        self.assertIn("dr-207-1.webp", (out / "SHA256SUMS").read_text(encoding="utf-8"))
+
+    def test_crop_is_applied(self) -> None:
+        out, index = self.build(_photo(self.data, crop=[30, 0, 30, 40]))
+        photo = index["inscriptions"]["dr-207"]["photos"][0]
+        self.assertEqual((photo["width"], photo["height"], photo["changes"]), (30, 40, "cropped and resized"))
+        with Image.open(out / photo["file"]) as image:
+            red, _, blue = image.convert("RGB").getpixel((15, 20))
+        self.assertGreater(blue, red)
+
+    def test_crop_outside_the_image_fails(self) -> None:
+        with self.assertRaisesRegex(ValueError, "outside"):
+            self.build(_photo(self.data, crop=[30, 0, 31, 40]))
+
+    def test_rotation_from_the_camera_is_applied(self) -> None:
+        self.data = _picture(orientation=6)
+        _, index = self.build(_photo(self.data))
+        photo = index["inscriptions"]["dr-207"]["photos"][0]
+        self.assertEqual((photo["width"], photo["height"]), (40, 60))
+
+    def test_changed_source_image_fails(self) -> None:
+        with self.assertRaisesRegex(ValueError, "SHA-256"):
+            self.build(_photo(self.data, source_sha256="0" * 64))
+
+
+if __name__ == "__main__":
+    unittest.main()

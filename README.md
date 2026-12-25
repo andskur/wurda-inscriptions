@@ -49,6 +49,8 @@ Runic-text Database itself.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for
   `basis: "reviewed"` links.
 - `inscriptions/`: One JSON file per inscription (`<id>.json`).
+- [photos/](photos/README.md): List of openly licensed photos of inscriptions,
+  for all Wurda corpora.
 - `scripts/`: Deterministic validation, import, normalisation, and linking
   scripts (MPL-2.0).
 - `reports/`: Import and linking reports (created by the importer and linker).

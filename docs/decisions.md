@@ -52,3 +52,19 @@ Keying by `(category, sv)` disambiguates homonyms such as `ask` (`box` as an
 `material_sv`, and `material_en` fields. Both `scripts/import_rundata.py` and
 `scripts/validate.py` enforce complete coverage so an untranslated term fails
 validation immediately.
+
+## Openly licensed photos as a separate collection
+
+The photo list lives here as text (`photos/photos.jsonl`), and the pictures are
+built into a separate collection, not committed and not put into the
+inscriptions pack. Photos have their own creators and licences, which must not
+mix with the ODbL data, and pictures would make the pack many times larger.
+
+One list covers all corpora, because inscription IDs are unique across them and
+the apps then load one index. Only public domain, CC0, CC BY and CC BY-SA
+pictures are accepted, as stated by the source for that picture. An inscription
+without one gets a link to a site that shows it, when we know of one.
+
+Early inscriptions (Proto-Norse, continental and Old English) get up to three
+photos, Viking Age inscriptions one. Medieval inscriptions are left out until a
+pack contains them.
