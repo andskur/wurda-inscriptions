@@ -97,7 +97,7 @@
       "fvn": "Árni",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 1,
@@ -110,8 +110,33 @@
       "normalised": "prestr",
       "fvn": "prestr",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/prestr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "prestr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 337 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "prestr",
+              "url": "https://en.wiktionary.org/wiki/prestr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "prestr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 2,
@@ -125,7 +150,7 @@
       "fvn": "vill",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 3,
@@ -138,8 +163,57 @@
       "normalised": "hafa",
       "fvn": "hafa",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/haf-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "hafa",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 337 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "haf",
+              "url": "https://en.wiktionary.org/wiki/haf",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "haf"
+            }
+          ]
+        },
+        {
+          "entry": "non/hafa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "hafa",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 337 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hafa",
+              "url": "https://en.wiktionary.org/wiki/hafa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-2",
+              "term": "hafa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 4,
