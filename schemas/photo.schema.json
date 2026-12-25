@@ -48,7 +48,25 @@
     "source": { "enum": ["raa", "shm", "natmus", "commons"] },
     "source_page": { "type": "string", "pattern": "^https://" },
     "source_image": { "type": "string", "pattern": "^https://" },
-    "source_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "source_sha256": {
+      "description": "Null only for a picture that is not copied, see `remote`.",
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "remote": {
+      "description": "Set when the collection does not copy the picture. The apps load it from this address on Wikimedia's servers.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "width", "height"],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://upload\\.wikimedia\\.org/wikipedia/commons/[^?#\\s\"<>]+$"
+        },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
     "crop": {
       "description": "Left, top, width and height in pixels of the source image, or null for the whole image.",
       "oneOf": [

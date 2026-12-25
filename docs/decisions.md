@@ -53,6 +53,14 @@ Keying by `(category, sv)` disambiguates homonyms such as `ask` (`box` as an
 `scripts/validate.py` enforce complete coverage so an untranslated term fails
 validation immediately.
 
+## Wikimedia Commons photos are loaded from Wikimedia for now
+
+Wikimedia refuses our automated downloads, so these photos are listed with their
+address instead of being copied. This is meant to be temporary: the pictures can
+change or disappear, they need a connection, and Wikimedia sees the address of
+every visitor who opens such a page. When downloads are allowed, the lines get a
+`source_sha256` and lose `remote`.
+
 ## Openly licensed photos as a separate collection
 
 The photo list lives here as text (`photos/photos.jsonl`), and the pictures are

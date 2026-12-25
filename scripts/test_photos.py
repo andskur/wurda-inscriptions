@@ -53,6 +53,23 @@ def _photo(data: bytes, **changes: object) -> dict[str, object]:
     return row
 
 
+def _remote(**changes: object) -> dict[str, object]:
+    row = _photo(
+        b"",
+        source="commons",
+        source_page="https://commons.wikimedia.org/wiki/File:Comb.jpg",
+        source_image="https://upload.wikimedia.org/wikipedia/commons/a/ab/Comb.jpg",
+        source_sha256=None,
+        remote={
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Comb.jpg/960px-Comb.jpg",
+            "width": 960,
+            "height": 640,
+        },
+    )
+    row.update(changes)
+    return row
+
+
 class PhotoCase(unittest.TestCase):
     def setUp(self) -> None:
         tmp = tempfile.TemporaryDirectory()
@@ -93,6 +110,13 @@ class ValidateTests(PhotoCase):
     def test_source_address_must_match_source(self) -> None:
         self.assertIn("not a raa address", self.errors(_photo(self.data, source="raa")))
 
+    def test_uncopied_picture_must_come_from_wikimedia(self) -> None:
+        self.assertEqual(self.errors(_remote()), "")
+        self.assertIn("uncopied Wikimedia", self.errors(_remote(crop=[0, 0, 5, 5])))
+        self.assertIn("needs source_sha256", self.errors(_photo(self.data, source_sha256=None)))
+        elsewhere = {"url": "https://example.org/x.jpg", "width": 9, "height": 9}
+        self.assertIn("does not match", self.errors(_remote(remote=elsewhere)))
+
     def test_order_has_no_gaps(self) -> None:
         self.assertIn("without gaps", self.errors(_photo(self.data, order=2)))
 
@@ -124,6 +148,18 @@ class BuildTests(PhotoCase):
         self.assertEqual(json.loads((out / "photos.json").read_text(encoding="utf-8")), index)
         self.assertIn("A. Photographer, Nationalmuseet", (out / "CREDITS.md").read_text(encoding="utf-8"))
         self.assertIn("dr-207-1.webp", (out / "SHA256SUMS").read_text(encoding="utf-8"))
+
+    def test_uncopied_picture_is_only_listed(self) -> None:
+        self.write([_remote()])
+        out = self.root / "out"
+        with mock.patch("urllib.request.urlopen", side_effect=AssertionError("no network in tests")):
+            index = build_photos.build(self.root, out, self.root / "cache", "2026.12.25-1", 1)
+        photo = index["inscriptions"]["dr-207"]["photos"][0]
+        self.assertIsNone(photo["file"])
+        self.assertTrue(photo["remote_url"].endswith("/960px-Comb.jpg"))
+        self.assertEqual(photo["changes"], "resized")
+        self.assertEqual(list(out.glob("*.webp")), [])
+        self.assertIn("loaded from Wikimedia", (out / "CREDITS.md").read_text(encoding="utf-8"))
 
     def test_crop_is_applied(self) -> None:
         out, index = self.build(_photo(self.data, crop=[30, 0, 30, 40]))

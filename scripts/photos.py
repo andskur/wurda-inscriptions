@@ -107,6 +107,11 @@ def validate_photos(root: pathlib.Path = ROOT) -> list[str]:
             errors.append(f"{where}: {row['licence']} needs a creator or an institution to credit")
         if row["crop"] is not None and 0 in row["crop"][2:]:
             errors.append(f"{where}: crop is empty")
+        if "remote" in row:
+            if row["source"] != "commons" or row["source_sha256"] is not None or row["crop"] is not None:
+                errors.append(f"{where}: remote is only for whole, uncopied Wikimedia Commons pictures")
+        elif row["source_sha256"] is None:
+            errors.append(f"{where}: a copied picture needs source_sha256")
         if row["signum"] in row["also_shows"]:
             errors.append(f"{where}: also_shows repeats the photo's own signum")
     for inscription, found in orders.items():

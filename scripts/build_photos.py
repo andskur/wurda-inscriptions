@@ -96,10 +96,23 @@ def render(data: bytes, crop: list[int] | None) -> tuple[bytes, int, int]:
 
 def changes(row: dict[str, Any]) -> str:
     """Say what was changed; the CC BY licences ask for this."""
+    if "remote" in row:
+        return "unchanged" if row["remote"]["url"] == row["source_image"] else "resized"
     return "cropped and resized" if row["crop"] is not None else "resized"
 
 
-def build_one(row: dict[str, Any], cache: pathlib.Path, out: pathlib.Path) -> dict[str, Any]:
+def make_picture(row: dict[str, Any], cache: pathlib.Path, out: pathlib.Path) -> dict[str, Any]:
+    """Write the picture file and describe it, or point to Wikimedia's own copy."""
+    if "remote" in row:
+        remote = row["remote"]
+        return {
+            "file": None,
+            "remote_url": remote["url"],
+            "width": remote["width"],
+            "height": remote["height"],
+            "bytes": 0,
+            "sha256": None,
+        }
     data = fetch(row["source_image"], cache)
     digest = hashlib.sha256(data).hexdigest()
     if digest != row["source_sha256"]:
@@ -107,13 +120,20 @@ def build_one(row: dict[str, Any], cache: pathlib.Path, out: pathlib.Path) -> di
     picture, width, height = render(data, row["crop"])
     name = f"{row['inscription']}-{row['order']}.webp"
     (out / name).write_bytes(picture)
-    licence_name, licence_url = plist.LICENCES[row["licence"]]
     return {
         "file": name,
+        "remote_url": None,
         "width": width,
         "height": height,
         "bytes": len(picture),
         "sha256": hashlib.sha256(picture).hexdigest(),
+    }
+
+
+def build_one(row: dict[str, Any], cache: pathlib.Path, out: pathlib.Path) -> dict[str, Any]:
+    licence_name, licence_url = plist.LICENCES[row["licence"]]
+    return {
+        **make_picture(row, cache, out),
         "kind": row["kind"],
         "caption": row["caption"],
         "creator": row["creator"],
@@ -138,8 +158,9 @@ def credits_text(index: dict[str, Any]) -> str:
     for entry in index["inscriptions"].values():
         for photo in entry["photos"]:
             who = ", ".join(x for x in (photo["creator"], photo["institution"]) if x) or "Unknown"
+            name = f"`{photo['file']}`" if photo["file"] else "loaded from Wikimedia"
             lines.append(
-                f"- {entry['signum']}, `{photo['file']}`: {who}. "
+                f"- {entry['signum']}, {name}: {who}. "
                 f"[{photo['licence']}]({photo['licence_url']}), {photo['changes']}. {photo['source_url']}"
             )
     return "\n".join(lines) + "\n"
@@ -206,7 +227,9 @@ def main() -> int:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
     total = sum(p["bytes"] for e in index["inscriptions"].values() for p in e["photos"])
-    print(f"Wrote {index['counts']['photos']} photo(s), {total / 1e6:.1f} MB, to {args.out}")
+    remote = sum(p["file"] is None for e in index["inscriptions"].values() for p in e["photos"])
+    copied = index["counts"]["photos"] - remote
+    print(f"Wrote {copied} photo(s), {total / 1e6:.1f} MB, to {args.out}; {remote} more load from Wikimedia")
     return 0
 
 
