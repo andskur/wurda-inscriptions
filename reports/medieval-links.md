@@ -1,6 +1,6 @@
 # Medieval Runic Corpus Links
 
-Links for the 2,462 non-Gotland medieval and undated inscriptions in `inscriptions-medieval/` against Old Norse lexicon preview `2026.12.25-3` (`30,737` entries, SHA-256 `6264b71efaadbd40fcf3f4d0c8b49e1ef44bcb8283317213a6ff5b2cecc27106`).
+Links for the 2,462 non-Gotland medieval and undated inscriptions in `inscriptions-medieval/` against Old Norse lexicon release pack `2026.12.25-4` (`30,737` entries, SHA-256 `0d7d8b9046f40b0cece7599d86fd523925d25d41cf927aea564eb183ca245a64`).
 
 ## Method
 

@@ -1,6 +1,6 @@
 # Viking Age Links Report
 
-- Lexicon preview pack: `2026.12.25-3` (SHA-256 `6264b71efaadbd40fcf3f4d0c8b49e1ef44bcb8283317213a6ff5b2cecc27106`)
+- Lexicon release pack: `2026.12.25-4` (SHA-256 `0d7d8b9046f40b0cece7599d86fd523925d25d41cf927aea564eb183ca245a64`)
 - Viking Age records (`inscriptions-viking/`): **3,400**
 - Records with at least one accepted link: **1,696** (after `link_gotland.py`; `1,693` from `link_viking_age.py`)
 - Total tokens: **34,187**
