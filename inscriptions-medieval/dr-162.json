@@ -1,0 +1,146 @@
+{
+  "format_version": 1,
+  "id": "dr-162",
+  "signum": "DR 162",
+  "rundata_signum": "DR 162 M",
+  "other_signa": [
+    "DK NJy 9"
+  ],
+  "language": "non",
+  "object": {
+    "type": "dopfunt",
+    "object_type_sv": "dopfunt",
+    "object_type_en": "baptismal font",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Ørum",
+      "parish": "Ørum sn",
+      "district": "Dronninglund hd, Nørrejylland",
+      "municipality": "Brønderslev",
+      "country": "DK"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1200-1250",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1250,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "me fesiþ ¶ nikotaus",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "me fesiþ"
+          },
+          {
+            "index": 1,
+            "text": "nikotaus"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Me fecit \"Nicolaus.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 162 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Me fecit \"Nikulás.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 162 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Nikulás made me.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 162 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "me",
+      "span": {
+        "start": 0,
+        "end": 2
+      },
+      "normalised": "me",
+      "fvn": "Me",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "fesiþ",
+      "span": {
+        "start": 3,
+        "end": 9
+      },
+      "normalised": "fesiþ",
+      "fvn": "fecit",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "nikotaus",
+      "span": {
+        "start": 13,
+        "end": 21
+      },
+      "normalised": "nikotaus",
+      "fvn": "Nikulás",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

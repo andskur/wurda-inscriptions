@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "id": "dr-215",
+  "signum": "DR 215",
+  "rundata_signum": "DR 215 M",
+  "other_signa": [
+    "DK Syd 10"
+  ],
+  "language": "non",
+  "object": {
+    "type": "relikskrin",
+    "object_type_sv": "relikskrin",
+    "object_type_en": null,
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "bly",
+    "material_sv": "bly",
+    "material_en": "lead",
+    "find_place": {
+      "place": "Stokkemarke",
+      "parish": "Stokkemarke sn",
+      "district": "Lollands Sønder hd, Lolland-Falster",
+      "municipality": "Lolland",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet (3600)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M s 1200-t",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1299,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "æpisko^pus ' gisiko",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "æpisko^pus ' gisiko"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Episcopus \"Gisico.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 215 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Episcopus \"Gisico.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 215 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Bishop Gisico.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 215 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "æpisko^pus",
+      "span": {
+        "start": 0,
+        "end": 11
+      },
+      "normalised": "æpiskopus",
+      "fvn": "Episcopus",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "gisiko",
+      "span": {
+        "start": 14,
+        "end": 20
+      },
+      "normalised": "gisiko",
+      "fvn": "Gisico",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

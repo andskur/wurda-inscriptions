@@ -1,0 +1,167 @@
+{
+  "format_version": 1,
+  "id": "n-a189",
+  "signum": "N A189",
+  "rundata_signum": "N A189 M",
+  "other_signa": [
+    "N 817"
+  ],
+  "language": "non",
+  "object": {
+    "type": "svärd",
+    "object_type_sv": "svärd",
+    "object_type_en": null,
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Folkebibliotekstomta, Trondheim",
+      "parish": "Trondheim",
+      "district": "Sør-Trøndelag fylke",
+      "municipality": "Trondheim",
+      "country": "NO"
+    },
+    "current_location": "Vitenskapsmuseet, NTNU (N-56920)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1225-1275",
+    "period": "medieval",
+    "year_from": 1225,
+    "year_to": 1275,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A fuþor §B iuar a suirþ",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþor"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "iuar a suirþ"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A <fuþor[k]> §B \"Ívarr/\"Jóarr á sverð.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N A189 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A <fuþor[k]> §B \"Ívarr/\"Jóarr á sverð.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N A189 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A <fuþork> §B Ívarr/Jóarr owns the sword.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N A189 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "fuþor",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "fuþor",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "futhark_row"
+    },
+    {
+      "index": 1,
+      "section": "§B",
+      "raw": "iuar",
+      "span": {
+        "start": 15,
+        "end": 19
+      },
+      "normalised": "iuar",
+      "fvn": "Ívarr/\"Jóarr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "a",
+      "span": {
+        "start": 20,
+        "end": 21
+      },
+      "normalised": "a",
+      "fvn": "á",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "suirþ",
+      "span": {
+        "start": 22,
+        "end": 28
+      },
+      "normalised": "suirþ",
+      "fvn": "sverð",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

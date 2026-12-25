@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "id": "dr-dksj61",
+  "signum": "DR DKSj61",
+  "rundata_signum": "DR DKSj61 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "kvadersten",
+    "object_type_sv": "kvadersten",
+    "object_type_en": "ashlar",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "krita/kalksten",
+    "material_sv": "krita/kalksten",
+    "material_en": null,
+    "find_place": {
+      "place": "Fjenneslev",
+      "parish": "Fjenneslev sn",
+      "district": "Alsted hd, Sjælland",
+      "municipality": "Sorø",
+      "country": "DK"
+    },
+    "current_location": "Sorø museum.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1100-1350",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1350,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ sasur : ris-... ...",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ sasur : ris-... ..."
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Sazur res[t]/res[þi] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR DKSj61 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Sassurr reis[t]/reis[ti] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR DKSj61 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Sassurr carved/raised ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR DKSj61 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "sasur",
+      "span": {
+        "start": 2,
+        "end": 7
+      },
+      "normalised": "sasur",
+      "fvn": "Sassurr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ris-...",
+      "span": {
+        "start": 10,
+        "end": 17
+      },
+      "normalised": "ris-...",
+      "fvn": "reis[t]/reis[ti]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

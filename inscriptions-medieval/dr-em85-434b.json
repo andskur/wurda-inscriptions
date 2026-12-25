@@ -1,0 +1,195 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-434b",
+  "signum": "DR EM85;434B",
+  "rundata_signum": "DR EM85;434B $M",
+  "other_signa": [
+    "DK Sk 112"
+  ],
+  "language": "latin",
+  "object": {
+    "type": "putsinskrift",
+    "object_type_sv": "putsinskrift",
+    "object_type_en": "plaster inscription",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Stoby kyrka",
+      "parish": "Stoby sn",
+      "district": "Västra Göinge hd, Skåne",
+      "municipality": "Hässleholm",
+      "country": "SE"
+    },
+    "current_location": "På absidens nordvägg.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P ni mess(i)- -- uim missam §Q nimess(u)- (o)(u)(i)mmiss(a)m",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ni mess(i)- -- uim missam"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "nimess(u)- (o)(u)(i)mmiss(a)m"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P Ni messi[t] [in/et] uim missam. §Q ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;434B $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P Ni messi[t] [in/et] uim missam. §Q ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;434B $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P unless he reaped the dispatched power(?) §Q ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;434B $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "ni",
+      "span": {
+        "start": 4,
+        "end": 6
+      },
+      "normalised": "ni",
+      "fvn": "Ni",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 1,
+      "section": "§P",
+      "raw": "mess(i)-",
+      "span": {
+        "start": 7,
+        "end": 15
+      },
+      "normalised": "messi-",
+      "fvn": "messi[t]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 2,
+      "section": "§P",
+      "raw": "uim",
+      "span": {
+        "start": 19,
+        "end": 22
+      },
+      "normalised": "uim",
+      "fvn": "uim",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 3,
+      "section": "§P",
+      "raw": "missam",
+      "span": {
+        "start": 23,
+        "end": 29
+      },
+      "normalised": "missam",
+      "fvn": "missam",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 4,
+      "section": "§Q",
+      "raw": "nimess(u)-",
+      "span": {
+        "start": 34,
+        "end": 44
+      },
+      "normalised": "nimessu-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 5,
+      "section": "§Q",
+      "raw": "(o)(u)(i)mmiss(a)m",
+      "span": {
+        "start": 45,
+        "end": 63
+      },
+      "normalised": "ouimmissam",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

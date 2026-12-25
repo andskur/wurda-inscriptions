@@ -1,0 +1,162 @@
+{
+  "format_version": 1,
+  "id": "gr-39",
+  "signum": "GR 39",
+  "rundata_signum": "GR 39 $M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "tunnstav",
+    "object_type_sv": "tunnstav",
+    "object_type_en": "barrel stave",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Kilaarsarfik/Sandnes (V 51)",
+      "parish": null,
+      "district": "Vesterbygd (Grönland)",
+      "municipality": "Sermersooq",
+      "country": "GL"
+    },
+    "current_location": "Nationalmuseet, København (D11822)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P (t)brþrfk §Q -(a)^(n)rþrk(i)k §R t(y)(r)þrik",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(t)brþrfk"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "-(a)^(n)rþrk(i)k"
+          }
+        ]
+      },
+      {
+        "label": "§R",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "t(y)(r)þrik"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P ... §Q ... §R \"Þjóðríkr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "GR 39 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P ... §Q ... §R \"Þjóðríkr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "GR 39 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P ... §Q ... §R Þjóðríkr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "GR 39 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "(t)brþrfk",
+      "span": {
+        "start": 4,
+        "end": 14
+      },
+      "normalised": "tbrþrfk",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§Q",
+      "raw": "-(a)^(n)rþrk(i)k",
+      "span": {
+        "start": 19,
+        "end": 36
+      },
+      "normalised": "-anrþrkik",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§R",
+      "raw": "t(y)(r)þrik",
+      "span": {
+        "start": 41,
+        "end": 53
+      },
+      "normalised": "tyrþrik",
+      "fvn": "Þjóðríkr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}
