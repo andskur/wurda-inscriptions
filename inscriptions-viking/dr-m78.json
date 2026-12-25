@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "id": "dr-m78",
+  "signum": "DR M78",
+  "rundata_signum": "DR M78",
+  "other_signa": [],
+  "object": {
+    "type": "mynt",
+    "object_type_sv": "mynt",
+    "object_type_en": "coin",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "silver",
+    "material_sv": "silver",
+    "material_en": "silver",
+    "find_place": {
+      "place": null,
+      "parish": null,
+      "district": null,
+      "municipality": null,
+      "country": null
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V 1065-1075",
+    "period": "viking",
+    "year_from": 1065,
+    "year_to": 1075,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "sturkr i lunti",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sturkr i lunti"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"<sturkr> i \"Lundi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR M78"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"<sturkr> í \"Lundi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR M78"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "<sturkr> in Lund.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR M78"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "sturkr",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "sturkr",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "i",
+      "span": {
+        "start": 7,
+        "end": 8
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "lunti",
+      "span": {
+        "start": 9,
+        "end": 14
+      },
+      "normalised": "lunti",
+      "fvn": "Lundi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

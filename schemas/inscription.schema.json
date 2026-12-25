@@ -105,7 +105,14 @@
         "text": { "type": "string", "minLength": 1 },
         "period": {
           "type": "string",
-          "enum": ["proto_norse", "proto_norse_and_viking", "proto_norse_uncertain"]
+          "enum": [
+            "proto_norse",
+            "proto_norse_and_viking",
+            "proto_norse_uncertain",
+            "viking",
+            "viking_and_medieval",
+            "viking_uncertain"
+          ]
         },
         "year_from": { "type": ["integer", "null"] },
         "year_to": { "type": ["integer", "null"] },
@@ -169,7 +176,7 @@
         "variant_group": { "type": ["string", "null"] },
         "period": {
           "type": "string",
-          "enum": ["proto_norse", "viking", "other"]
+          "enum": ["proto_norse", "viking", "medieval", "other"]
         },
         "lines": {
           "type": "array",
@@ -189,6 +196,19 @@
           "type": "array",
           "minItems": 1,
           "items": { "$ref": "#/$defs/Section" }
+        },
+        "rune_variant": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "enum": ["long-branch", "short-twig", "staveless"]
+          }
+        },
+        "rune_types_raw": {
+          "type": ["string", "null"]
+        },
+        "style": {
+          "type": ["string", "null"]
         }
       }
     },
@@ -285,7 +305,17 @@
         },
         "basis": {
           "type": "string",
-          "enum": ["sources_agree", "reviewed", "analyser", "reader", "compound_guess"]
+          "enum": [
+            "sources_agree",
+            "reviewed",
+            "analyser",
+            "reader",
+            "compound_guess",
+            "fvn_analyse_unique",
+            "fvn_analyse_ambiguous",
+            "fvn_name_propn",
+            "fvn_name_unmatched"
+          ]
         },
         "status": {
           "type": "string",
@@ -318,7 +348,7 @@
           "if": { "properties": { "status": { "const": "accepted" } } },
           "then": {
             "properties": {
-              "basis": { "enum": ["sources_agree", "reviewed"] }
+              "basis": { "enum": ["sources_agree", "reviewed", "fvn_analyse_unique", "fvn_name_propn"] }
             }
           }
         },
@@ -357,6 +387,8 @@
         "raw": { "type": "string", "minLength": 1 },
         "span": { "$ref": "#/$defs/Span" },
         "normalised": { "type": ["string", "null"] },
+        "fvn": { "type": ["string", "null"] },
+        "is_name": { "type": "boolean" },
         "links": {
           "type": "array",
           "items": { "$ref": "#/$defs/TokenLink" }
@@ -371,7 +403,10 @@
             "uncertain_reading",
             "latin_script",
             "futhark_row",
-            "non_lexical"
+            "non_lexical",
+            "name_unmatched",
+            "ambiguous_candidates",
+            "non_viking_section"
           ]
         }
       },

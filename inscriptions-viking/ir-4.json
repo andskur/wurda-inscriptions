@@ -1,0 +1,136 @@
+{
+  "format_version": 1,
+  "id": "ir-4",
+  "signum": "IR 4",
+  "rundata_signum": "IR 4",
+  "other_signa": [],
+  "object": {
+    "type": "paddel",
+    "object_type_sv": "paddel",
+    "object_type_en": null,
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Christ Church Place",
+      "parish": "Dublin",
+      "district": null,
+      "municipality": null,
+      "country": "IE"
+    },
+    "current_location": "National Museum of Ireland (E122:361)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P kirlak- §Q kirlak -",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kirlak-"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kirlak -"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P \"Geirlak[r] §Q \"Geirlakr [á].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IR 4"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P \"Geirlak[r] §Q \"Geirlakr [á].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IR 4"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P Geirlak §Q Geirlak owns.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IR 4"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "kirlak-",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "kirlak-",
+      "fvn": "Geirlak[r]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§Q",
+      "raw": "kirlak",
+      "span": {
+        "start": 16,
+        "end": 22
+      },
+      "normalised": "kirlak",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

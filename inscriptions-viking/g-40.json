@@ -1,0 +1,155 @@
+{
+  "format_version": 1,
+  "id": "g-40",
+  "signum": "G 40",
+  "rundata_signum": "G 40 $",
+  "other_signa": [
+    "KJ 102"
+  ],
+  "object": {
+    "type": "platta",
+    "object_type_sv": "platta",
+    "object_type_en": "plate",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "sandsten",
+    "material_sv": "sandsten",
+    "material_en": "sandstone",
+    "find_place": {
+      "place": "Roes",
+      "parish": "Grötlingbo sn",
+      "district": "Grötlinge ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "SHM (10970)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V första hälften av 800-t",
+    "period": "viking",
+    "year_from": 800,
+    "year_to": 899,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "iu þin ÷ u^D^R rAk :",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "iu þin ÷ u^D^R rAk :"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": "d- och a-runan hör till urnordiska",
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Io þann \"UddR vrak.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 40 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Jó þann \"Oddr rak.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 40 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "This horse Oddr drove.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 40 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "iu",
+      "span": {
+        "start": 0,
+        "end": 2
+      },
+      "normalised": "iu",
+      "fvn": "Jó",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "þin",
+      "span": {
+        "start": 3,
+        "end": 7
+      },
+      "normalised": "þin",
+      "fvn": "þann",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "u^D^R",
+      "span": {
+        "start": 11,
+        "end": 16
+      },
+      "normalised": "uDR",
+      "fvn": "Oddr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "rAk",
+      "span": {
+        "start": 17,
+        "end": 20
+      },
+      "normalised": "rAk",
+      "fvn": "rak",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}
