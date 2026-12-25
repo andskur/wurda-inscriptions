@@ -100,6 +100,12 @@ class ImportVikingTests(unittest.TestCase):
         self.assertEqual(imp_v.parse_viking_dating("M s 1200-t - omkr. 1300")[1:3], (1267, 1300))
         self.assertEqual(imp_v.parse_viking_dating("V ej yngre än mitten av 1000-t")[1:3], (None, None))
         self.assertEqual(imp_v.parse_viking_dating("M mitten av 1200-talet")[1:3], (1234, 1266))
+        self.assertEqual(imp_v.parse_viking_dating("M 1300-t")[1:3], (1300, 1399))
+        self.assertEqual(imp_v.parse_viking_dating("M 1400-t")[1:3], (1400, 1499))
+        self.assertEqual(imp_v.parse_viking_dating("M m 1300-t")[1:3], (1334, 1366))
+        self.assertEqual(imp_v.parse_viking_dating("M 1280-t")[1:3], (1280, 1289))
+        self.assertEqual(imp_v.parse_viking_dating("V 1030-t")[1:3], (1030, 1039))
+        self.assertEqual(imp_v.parse_viking_dating("V b 1070-t")[1:3], (1070, 1073))
 
 
 if __name__ == "__main__":

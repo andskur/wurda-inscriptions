@@ -92,18 +92,43 @@ def _century_bounds(century: int, qual: str | None) -> tuple[int, int]:
         return century, century + 33
     if q in ("m", "mitten av"):
         return century + 34, century + 66
+def _century_bounds(year: int, qual: str | None) -> tuple[int, int]:
+    """Convert a century or decade base year + qualifier into (year_from, year_to).
+
+    Rundata abbreviations (bskr_rdm.pdf / dating conventions):
+    - b = början (beginning third), m = mitten (middle third), s = slutet (end third)
+    - första/andra/senare hälften = first/second half
+    - Non-multiples of 100 (e.g. 1030-t, 1280-t) are decades (1030-1039), not centuries.
+    """
+    q = (qual or "").strip().lower()
+    if year % 100 != 0:
+        if q in ("b", "början av", "första delen av"):
+            return year, year + 3
+        if q in ("m", "mitten av"):
+            return year + 4, year + 6
+        if q in ("s", "slutet av", "senare delen av"):
+            return year + 7, year + 9
+        if q == "första hälften av":
+            return year, year + 4
+        if q in ("andra hälften av", "senare hälften av"):
+            return year + 5, year + 9
+        return year, year + 9
+    if q in ("b", "början av", "första delen av"):
+        return year, year + 33
+    if q in ("m", "mitten av"):
+        return year + 34, year + 66
     if q in ("s", "slutet av", "senare delen av"):
-        return century + 67, century + 99
+        return year + 67, year + 99
     if q == "första hälften av":
-        return century, century + 49
+        return year, year + 49
     if q in ("andra hälften av", "senare hälften av"):
-        return century + 50, century + 99
-    return century, century + 99
+        return year + 50, year + 99
+    return year, year + 99
 
 
 _CENT_QUAL = (
-    r"(?:första hälften av|andra hälften av|senare hälften av|"
-    r"första delen av|senare delen av|början av|mitten av|slutet av|[bsm])"
+    r"(?:(?i:första hälften av|andra hälften av|senare hälften av|"
+    r"första delen av|senare delen av|början av|mitten av|slutet av)|[bsm])"
 )
 
 
@@ -130,36 +155,32 @@ def parse_viking_dating(text: str) -> tuple[str, int | None, int | None, str | N
     year_to: int | None = None
 
     # 1. Century-to-century range with optional qualifiers (e.g. "s 1100-t - b 1200-t").
+    # Keep [bsm] matching case-sensitive so period marker "M" never matches "m" (mitten).
     m_cent_range = re.search(
         rf"(?:({_CENT_QUAL})\s+)?(\d{{3,4}})-t\??\s*[-–]\s*(?:({_CENT_QUAL})\s+)?(\d{{3,4}})-t\??",
         cleaned_norm,
-        re.IGNORECASE,
     )
     # 2. Century-to-year range (e.g. "s 1200-t - omkr. 1300", "senare delen av 900-t - omkr. 1000").
     m_cent_to_yr = re.search(
-        rf"(?:({_CENT_QUAL})\s+)?(\d{{3,4}})-t\??\s*[-–]\s*(?:(?:ca|omkr\.?)\s+)?(\d{{3,4}})\b",
+        rf"(?:({_CENT_QUAL})\s+)?(\d{{3,4}})-t\??\s*[-–]\s*(?:(?i:ca|omkr\.?)\s+)?(\d{{3,4}})\b",
         cleaned_norm,
-        re.IGNORECASE,
     )
     # 3. Year-to-century range (e.g. "ca 1150 - b 1200-t").
     m_yr_to_cent = re.search(
-        rf"(?:(?:ca|omkr\.?)\s+)?(\d{{3,4}})\s*[-–]\s*(?:({_CENT_QUAL})\s+)?(\d{{3,4}})-t\??",
+        rf"(?:(?i:ca|omkr\.?)\s+)?(\d{{3,4}})\s*[-–]\s*(?:({_CENT_QUAL})\s+)?(\d{{3,4}})-t\??",
         cleaned_norm,
-        re.IGNORECASE,
     )
     # 4. Short century range (e.g. "900-1000-t").
     m_cent_short = re.search(r"\b(\d)00\s*[-–]\s*(\d)00-t\b", cleaned_norm)
     # 5. Explicit year ranges (e.g. "675-775/800", "ca 1250-1300").
     m_yr_range = re.search(
-        r"(\d{3,4})(?:/\d{3,4})?\s*[-–]\s*(?:(?:ca|omkr\.?)\s*)?(?:\d{3,4}/)?(\d{3,4})",
+        r"(\d{3,4})(?:/\d{3,4})?\s*[-–]\s*(?:(?i:ca|omkr\.?)\s*)?(?:\d{3,4}/)?(\d{3,4})",
         cleaned_norm,
-        re.IGNORECASE,
     )
-    # 6. Single century with optional qualifier (e.g. "andra hälften av 1200-t", "s 1200-t").
+    # 6. Single century or decade with optional qualifier (e.g. "andra hälften av 1200-t", "s 1200-t", "M 1300-t", "V 1030-t").
     m_cent = re.search(
         rf"(?:({_CENT_QUAL})\s+)?\b(\d{{3,4}})-t\b",
         cleaned_norm,
-        re.IGNORECASE,
     )
     # 7. Approximate single year ("ca 1200", "omkr. 1000").
     m_ca_yr = re.search(r"\b(?:ca|omkr\.?)\s*(\d{3,4})\b", cleaned_norm, re.IGNORECASE)
