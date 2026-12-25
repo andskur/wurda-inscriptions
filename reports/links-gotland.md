@@ -13,7 +13,7 @@ The links come from `data/gotland-words.tsv`. The rule is described in `scripts/
 | with links | 157 | 49 |
 | words | 3222 | 794 |
 
-Dictionary words with at least one link: 190
+Dictionary words with at least one link: 189
 
 ## Most frequent
 
@@ -30,8 +30,8 @@ Dictionary words with at least one link: 190
 | `non/hann-1` | 36 |
 | `non/gud-1` | 34 |
 | `non/yfir-1` | 32 |
+| `non/ek-1` | 30 |
 | `non/sem-1` | 30 |
-| `non/mik-1` | 28 |
 | `non/bidja-1` | 26 |
 | `non/eptir-2` | 26 |
 | `non/thessi-1` | 26 |

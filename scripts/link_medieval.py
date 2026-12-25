@@ -181,6 +181,10 @@ def decide_token(
     if not CLEAN_WORD_RE.fullmatch(key):
         return ("unlinked", existing_reason or "unmatched_pending", [])
 
+    # N A248 "Þórir á. Miserere mín." pairs Latin "Miserere" with "mín": leave unlinked.
+    if signum == "N A248" and norm_fvn(fvn, is_name=is_name) == "mín":
+        return ("excluded", "latin_text", [])
+
     # Only pairs verified in medieval-words.tsv are accepted.
     wl_entry = find_word_list_entry(word_list, fvn, is_name, signum)
     if wl_entry is not None and wl_entry in entries:
