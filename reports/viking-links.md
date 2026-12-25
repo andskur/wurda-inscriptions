@@ -1,14 +1,14 @@
 # Viking Age Links Report
 
-- Lexicon preview pack: `2026.12.25-2` (SHA-256 `bf6f91f8150021193a51c620539e1e497a36a5742c837b0fbc94eb507b10f763`)
+- Lexicon preview pack: `2026.12.25-3` (SHA-256 `6264b71efaadbd40fcf3f4d0c8b49e1ef44bcb8283317213a6ff5b2cecc27106`)
 - Viking Age records (`inscriptions-viking/`): **3,400**
-- Records with at least one accepted link: **1,660** (before: 1,523)
+- Records with at least one accepted link: **1,696** (after `link_gotland.py`; `1,693` from `link_viking_age.py`)
 - Total tokens: **34,187**
-- Tokens with no aligned FVN reading: **14,114** (before: 14,114)
-- Tokens skipped as uncertain or supplied: **3,816** (before: 3,578; now also flags slash-alternative readings such as `Bo KJ80`)
-- Accepted links (`translated_word_list`): **11,406** across **237** distinct dictionary entries and **342** distinct word types (before: 5,169 across 209 entries and 275 word types)
-- Proposed tokens: **1,704** (1,079 common words, 625 proper names; before: 6,642)
-- Unlinked tokens: **3,147** (239 common words, 2,908 proper names; before: 4,684)
+- Tokens with no aligned FVN reading: **13,710**
+- Tokens skipped as uncertain or supplied: **3,929**
+- Accepted links (`translated_word_list`): **11,660** across **267** distinct dictionary entries and **451** distinct word types (after `link_gotland.py`; `11,582` from `link_viking_age.py`)
+- Proposed tokens: **1,767** (1,141 common words, 626 proper names)
+- Unlinked tokens: **3,199** (260 common words, 2,939 proper names)
 
 ## Root cause of prior wrong links
 

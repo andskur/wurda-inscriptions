@@ -96,7 +96,7 @@
       "fvn": "[Gei]rhva[t]r(?)",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "lacuna"
     },
     {
       "index": 1,
@@ -320,8 +320,33 @@
       "normalised": "nutan",
       "fvn": "nýtan",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "no_entry"
+      "links": [
+        {
+          "entry": "non/nytr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "nýtan",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 373"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "nýtr",
+              "url": "https://en.wiktionary.org/wiki/n%C3%BDtr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-3",
+              "term": "nýtr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {
