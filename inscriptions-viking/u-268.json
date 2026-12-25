@@ -100,7 +100,7 @@
       "fvn": "Fótr",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 1,
@@ -113,8 +113,33 @@
       "normalised": "risti",
       "fvn": "risti",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/rista-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "risti",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 268"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rísta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADsta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "rísta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {
