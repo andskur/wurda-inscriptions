@@ -1,0 +1,496 @@
+{
+  "format_version": 1,
+  "id": "g-161",
+  "signum": "G 161",
+  "rundata_signum": "G 161 $M",
+  "other_signa": [
+    "L 1756",
+    "L 1757"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Fröjels kyrka",
+      "parish": "Fröjels sn",
+      "district": "Hejde ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I långhusets mittgång.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M m 1300-t - 1400",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ [o]l-(f) : [... litu : kiara : stain : þana : ufir : sin : sun : b]u(t)a(i)[- u]-------s-afiþi... -(o)þur ruþu(i)- ... bat-rn(o)(s)...ur : firir þaira (s)ial ---...u--...---...----- -l-n...--a--- :",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ [o]l-(f) : [... litu : kiara : stain : þana : ufir : sin : sun : b]u(t)a(i)[- u]-------s-afiþi... -(o)þur ruþu(i)- ... bat-rn(o)(s)...ur : firir þaira (s)ial ---...u--...---...----- -l-n...--a--- :"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"Ol[a]fR ... letu gæra stæin þenna yfiR sinn sun \"Botgæi[R](?) ... [m]oður \"Hroðvi[u] ... pat[e]rnos[te]r fyriR þæiRa sial ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 161 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Ól[a]fr ... létu gera stein þenna yfir sinn son \"Bótgei[r](?) ... [m]óður \"Hróðvé[u] ... pat[e]rnos[te]r fyrir þeira sál ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 161 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ólafr ... had this stone made over their son Bótgeirr(?) ... mother Hróðvé ... Our Father for their souls ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 161 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[o]l-(f)",
+      "span": {
+        "start": 2,
+        "end": 10
+      },
+      "normalised": "ol-f",
+      "fvn": "Ól[a]fr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "litu",
+      "span": {
+        "start": 18,
+        "end": 22
+      },
+      "normalised": "litu",
+      "fvn": "létu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "létu",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "kiara",
+      "span": {
+        "start": 25,
+        "end": 30
+      },
+      "normalised": "kiara",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "stain",
+      "span": {
+        "start": 33,
+        "end": 38
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "þana",
+      "span": {
+        "start": 41,
+        "end": 46
+      },
+      "normalised": "þana",
+      "fvn": "þenna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "ufir",
+      "span": {
+        "start": 49,
+        "end": 53
+      },
+      "normalised": "ufir",
+      "fvn": "yfir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/yfir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "yfir",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 56,
+        "end": 59
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "sun",
+      "span": {
+        "start": 62,
+        "end": 65
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "b]u(t)a(i)[-",
+      "span": {
+        "start": 68,
+        "end": 80
+      },
+      "normalised": "butai-",
+      "fvn": "Bótgei[r](?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "u]-------s-afiþi...",
+      "span": {
+        "start": 81,
+        "end": 101
+      },
+      "normalised": "u-------s-afiþi...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "-(o)þur",
+      "span": {
+        "start": 102,
+        "end": 110
+      },
+      "normalised": "-oþur",
+      "fvn": "[m]óður",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "ruþu(i)-",
+      "span": {
+        "start": 111,
+        "end": 120
+      },
+      "normalised": "ruþui-",
+      "fvn": "Hróðvé[u]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "bat-rn(o)(s)...ur",
+      "span": {
+        "start": 125,
+        "end": 142
+      },
+      "normalised": "bat-rnos...ur",
+      "fvn": "pat[e]rnos[te]r",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "firir",
+      "span": {
+        "start": 145,
+        "end": 150
+      },
+      "normalised": "firir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "þaira",
+      "span": {
+        "start": 151,
+        "end": 157
+      },
+      "normalised": "þaira",
+      "fvn": "þeira",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "(s)ial",
+      "span": {
+        "start": 158,
+        "end": 164
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 161 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "---...u--...---...-----",
+      "span": {
+        "start": 165,
+        "end": 188
+      },
+      "normalised": "---...u--...---...-----",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 17,
+      "section": "A",
+      "raw": "-l-n...--a---",
+      "span": {
+        "start": 189,
+        "end": 202
+      },
+      "normalised": "-l-n...--a---",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

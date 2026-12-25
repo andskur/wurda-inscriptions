@@ -1,0 +1,245 @@
+{
+  "format_version": 1,
+  "id": "g-104d",
+  "signum": "G 104D",
+  "rundata_signum": "G 104D M",
+  "other_signa": [],
+  "object": {
+    "type": "putsinskrift",
+    "object_type_sv": "putsinskrift",
+    "object_type_en": "plaster inscription",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Lye kyrka",
+      "parish": "Lye sn",
+      "district": "Garda ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I tornbågen.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1400-t möjl. äldre",
+    "period": "medieval",
+    "year_from": 1400,
+    "year_to": 1499,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ia(k)up ¶ þimes-e ¶ guz : na^þ : ha^n - : sto^r",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ia(k)up ¶ þimes-e ¶ guz : na^þ : ha^n - : sto^r"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"Iakob <þimes-e> \"Guðs nað hon [eR] stor.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 104D M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Jakob <þimes-e> \"Guðs náð hon [er] stór.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 104D M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Jakobr <þimes-e> God's grace is great.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 104D M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ia(k)up",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "iakup",
+      "fvn": "Jakob",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "þimes-e",
+      "span": {
+        "start": 11,
+        "end": 19
+      },
+      "normalised": "þimes-e",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "guz",
+      "span": {
+        "start": 23,
+        "end": 26
+      },
+      "normalised": "guz",
+      "fvn": "Guðs",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guðs",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 104D M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "na^þ",
+      "span": {
+        "start": 29,
+        "end": 34
+      },
+      "normalised": "naþ",
+      "fvn": "náð",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nad-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "náð",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 104D M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "ha^n",
+      "span": {
+        "start": 37,
+        "end": 41
+      },
+      "normalised": "han",
+      "fvn": "hon",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hon-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hon",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 104D M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "sto^r",
+      "span": {
+        "start": 46,
+        "end": 51
+      },
+      "normalised": "stor",
+      "fvn": "stór",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/storr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stór",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 104D M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "format_version": 1,
+  "id": "g-260",
+  "signum": "G 260",
+  "rundata_signum": "G 260 M",
+  "other_signa": [],
+  "object": {
+    "type": "fragment av gravhäll",
+    "object_type_sv": "fragment av gravhäll",
+    "object_type_en": "fragment of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Prästgården",
+      "parish": "Väskinde sn",
+      "district": "Bro ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Gotlands museum (2562)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M trol. 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "... -fiiR × a(u)þ(b)-(r)n × sun × sen",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... -fiiR × a(u)þ(b)-(r)n × sun × sen"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "... [y]fiR/[æ]ftiR \"Auðb[io]rn, sun sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 260 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... [y]fir/[e]ptir \"Auðb[jô]rn, son sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 260 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... over/in memory of Auðbjôrn, his/her son.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 260 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "-fiiR",
+      "span": {
+        "start": 4,
+        "end": 9
+      },
+      "normalised": "-fiiR",
+      "fvn": "[y]fir/[e]ptir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "a(u)þ(b)-(r)n",
+      "span": {
+        "start": 13,
+        "end": 27
+      },
+      "normalised": "auþb-rn",
+      "fvn": "Auðb[jô]rn",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "sun",
+      "span": {
+        "start": 31,
+        "end": 34
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 260 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "sen",
+      "span": {
+        "start": 38,
+        "end": 41
+      },
+      "normalised": "sen",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 260 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

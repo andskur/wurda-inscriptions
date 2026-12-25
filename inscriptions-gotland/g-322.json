@@ -1,0 +1,409 @@
+{
+  "format_version": 1,
+  "id": "g-322",
+  "signum": "G 322",
+  "rundata_signum": "G 322 M",
+  "other_signa": [
+    "L 1697"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Rute kyrka",
+      "parish": "Rute sn",
+      "district": "Rute ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Gotlands museum (C 35)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1230-1260",
+    "period": "medieval",
+    "year_from": 1230,
+    "year_to": 1260,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "sihleiker : (l)i(t) : kiera : stei- ...-iR : sihielm : faður : sin : (b)iðin : koos : (f)iriR : has sial",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sihleiker : (l)i(t) : kiera : stei- ...-iR : sihielm : faður : sin : (b)iðin : koos : (f)iriR : has sial"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"SiglæikR let gæra stæi[n] [æft]iR \"Sighialm, faður sinn. Biðin goðs fyriR hans sial.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 322 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Sigleikr lét gera stei[n] [ept]ir \"Sighjalm, fôður sinn. Biðið góðs fyrir hans sál.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 322 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Sigleikr had the stone made in memory of Sighjalmr, his father. Pray to God for his soul.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 322 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "sihleiker",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "sihleiker",
+      "fvn": "Sigleikr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "(l)i(t)",
+      "span": {
+        "start": 12,
+        "end": 19
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 322 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "kiera",
+      "span": {
+        "start": 22,
+        "end": 27
+      },
+      "normalised": "kiera",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 322 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "stei-",
+      "span": {
+        "start": 30,
+        "end": 35
+      },
+      "normalised": "stei-",
+      "fvn": "stei[n]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "...-iR",
+      "span": {
+        "start": 36,
+        "end": 42
+      },
+      "normalised": "...-iR",
+      "fvn": "[ept]ir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "sihielm",
+      "span": {
+        "start": 45,
+        "end": 52
+      },
+      "normalised": "sihielm",
+      "fvn": "Sighjalm",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "faður",
+      "span": {
+        "start": 55,
+        "end": 61
+      },
+      "normalised": "faður",
+      "fvn": "fôður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fadir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fôður",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 322 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 64,
+        "end": 67
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 322 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "(b)iðin",
+      "span": {
+        "start": 70,
+        "end": 78
+      },
+      "normalised": "biðin",
+      "fvn": "Biðið",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bidja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Biðið",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 322 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "koos",
+      "span": {
+        "start": 81,
+        "end": 85
+      },
+      "normalised": "koos",
+      "fvn": "góðs",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "(f)iriR",
+      "span": {
+        "start": 88,
+        "end": 95
+      },
+      "normalised": "firiR",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 322 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "has",
+      "span": {
+        "start": 98,
+        "end": 101
+      },
+      "normalised": "has",
+      "fvn": "hans",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hans",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 322 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "sial",
+      "span": {
+        "start": 102,
+        "end": 106
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 322 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

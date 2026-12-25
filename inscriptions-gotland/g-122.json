@@ -1,0 +1,305 @@
+{
+  "format_version": 1,
+  "id": "g-122",
+  "signum": "G 122",
+  "rundata_signum": "G 122 M",
+  "other_signa": [
+    "L 1739"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "ljusgrå kalksten",
+    "material_sv": "ljusgrå kalksten",
+    "material_en": "light grey limestone",
+    "find_place": {
+      "place": "Buttle kyrka",
+      "parish": "Buttle sn",
+      "district": "Halla ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I korgolvet.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ej senare än ca 1400",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "÷: hier : huilis : hera : ioan : raþa^rs : sun : af : at^ligabo · bi",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "÷: hier : huilis : hera : ioan : raþa^rs : sun : af : at^ligabo · bi"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "Hiar hvilis hærra \"Iohan \"Raðars sunn, af \"Atlingabo/\"Atlingbo ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 122 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Hér hvílisk herra \"Jóhan \"Raðars sonr, af \"Atlingabó/\"Atlingbo ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 122 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Here lies Sire Jóhan, Raðarr of Atlingabó/Atlingbo's son ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 122 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "hier",
+      "span": {
+        "start": 4,
+        "end": 8
+      },
+      "normalised": "hier",
+      "fvn": "Hér",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/her-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Hér",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 122 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "huilis",
+      "span": {
+        "start": 11,
+        "end": 17
+      },
+      "normalised": "huilis",
+      "fvn": "hvílisk",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hvila-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hvílisk",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 122 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "hera",
+      "span": {
+        "start": 20,
+        "end": 24
+      },
+      "normalised": "hera",
+      "fvn": "herra",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/herra-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "herra",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 122 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "ioan",
+      "span": {
+        "start": 27,
+        "end": 31
+      },
+      "normalised": "ioan",
+      "fvn": "Jóhan",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "raþa^rs",
+      "span": {
+        "start": 34,
+        "end": 42
+      },
+      "normalised": "raþars",
+      "fvn": "Raðars",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "sun",
+      "span": {
+        "start": 45,
+        "end": 48
+      },
+      "normalised": "sun",
+      "fvn": "sonr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonr",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 122 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "af",
+      "span": {
+        "start": 51,
+        "end": 53
+      },
+      "normalised": "af",
+      "fvn": "af",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/af-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "af",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 122 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "at^ligabo",
+      "span": {
+        "start": 56,
+        "end": 65
+      },
+      "normalised": "atligabo",
+      "fvn": "Atlingabó/\"Atlingbo",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "bi",
+      "span": {
+        "start": 69,
+        "end": 71
+      },
+      "normalised": "bi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

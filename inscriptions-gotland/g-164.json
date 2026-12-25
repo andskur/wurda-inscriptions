@@ -1,0 +1,619 @@
+{
+  "format_version": 1,
+  "id": "g-164",
+  "signum": "G 164",
+  "rundata_signum": "G 164 M",
+  "other_signa": [
+    "L 1751"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Klinte kyrka",
+      "parish": "Klinte sn",
+      "district": "Hejde ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I mittgången i långhuset.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1300-t",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": ":+: miþ naþum guz : roþualdr : af · hundingium : hafr : fiavit : ...[da : dail : fyri : sin : sial : ok : sinz : faþur : sial : ok : aluaz : sial :]",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": ":+: miþ naþum guz : roþualdr : af · hundingium : hafr : fiavit : ...[da : dail : fyri : sin : sial : ok : sinz : faþur : sial : ok : aluaz : sial :]"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "Með naðum \"Guðs. \"Hroðvaldr af \"Hundingium/\"Hunninge hafiR gefit [tiun]da del fyriR sinni sial ok sins faður sial ok \"Hallhvats sial.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 164 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Með náðum \"Guðs. \"Hróðvaldr af \"Hundingjum/\"Hunninge hefr gefit [tíun]da deil fyrir sinni sál ok síns fôður sál ok \"Hallhvats sál.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 164 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "With the grace of God. Hróðvaldr of Hundingjum/Hunninge has given a tenth part for his soul and his father's soul and Hallhvatr's soul.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 164 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "miþ",
+      "span": {
+        "start": 4,
+        "end": 8
+      },
+      "normalised": "miþ",
+      "fvn": "Með",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/med-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Með",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "naþum",
+      "span": {
+        "start": 9,
+        "end": 15
+      },
+      "normalised": "naþum",
+      "fvn": "náðum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nad-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "náðum",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "guz",
+      "span": {
+        "start": 16,
+        "end": 19
+      },
+      "normalised": "guz",
+      "fvn": "Guðs",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guðs",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "roþualdr",
+      "span": {
+        "start": 22,
+        "end": 31
+      },
+      "normalised": "roþualdr",
+      "fvn": "Hróðvaldr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "af",
+      "span": {
+        "start": 34,
+        "end": 36
+      },
+      "normalised": "af",
+      "fvn": "af",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/af-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "af",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "hundingium",
+      "span": {
+        "start": 40,
+        "end": 50
+      },
+      "normalised": "hundingium",
+      "fvn": "Hundingjum/\"Hunninge",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "hafr",
+      "span": {
+        "start": 53,
+        "end": 57
+      },
+      "normalised": "hafr",
+      "fvn": "hefr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hafa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hefr",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "fiavit",
+      "span": {
+        "start": 60,
+        "end": 66
+      },
+      "normalised": "fiavit",
+      "fvn": "gefit",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gefa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gefit",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "...[da",
+      "span": {
+        "start": 69,
+        "end": 75
+      },
+      "normalised": "...da",
+      "fvn": "[tíun]da",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "dail",
+      "span": {
+        "start": 78,
+        "end": 82
+      },
+      "normalised": "dail",
+      "fvn": "deil",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "fyri",
+      "span": {
+        "start": 85,
+        "end": 89
+      },
+      "normalised": "fyri",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 92,
+        "end": 95
+      },
+      "normalised": "sin",
+      "fvn": "sinni",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinni",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "sial",
+      "span": {
+        "start": 98,
+        "end": 102
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "ok",
+      "span": {
+        "start": 105,
+        "end": 107
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "sinz",
+      "span": {
+        "start": 110,
+        "end": 114
+      },
+      "normalised": "sinz",
+      "fvn": "síns",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "síns",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "faþur",
+      "span": {
+        "start": 117,
+        "end": 123
+      },
+      "normalised": "faþur",
+      "fvn": "fôður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fadir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fôður",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "sial",
+      "span": {
+        "start": 126,
+        "end": 130
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 17,
+      "section": "A",
+      "raw": "ok",
+      "span": {
+        "start": 133,
+        "end": 135
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 18,
+      "section": "A",
+      "raw": "aluaz",
+      "span": {
+        "start": 138,
+        "end": 143
+      },
+      "normalised": "aluaz",
+      "fvn": "Hallhvats",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 19,
+      "section": "A",
+      "raw": "sial",
+      "span": {
+        "start": 146,
+        "end": 150
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 164 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

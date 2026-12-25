@@ -1,0 +1,571 @@
+{
+  "format_version": 1,
+  "id": "g-170",
+  "signum": "G 170",
+  "rundata_signum": "G 170 M",
+  "other_signa": [
+    "L 1750"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Hejde kyrka",
+      "parish": "Hejde sn",
+      "district": "Hejde ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I koret.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1506 4 april",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ betin · fyrre · petars sia^l ka^upa^rfa : ha^n : to : sia^u nat^um efder ny ta^ ^ua^r : o : o^k : k : prim : i : fiurta^ndo rato",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ betin · fyrre · petars sia^l ka^upa^rfa : ha^n : to : sia^u nat^um efder ny ta^ ^ua^r : o : o^k : k : prim : i : fiurta^ndo rato"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "Biðin fyriR \"Petars sial \"Kauparfa/\"Kauparve. Hann do siu nattum æftiR ny. Þa vaR o ok k prim i fiurtandu raðu.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 170 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Biðið fyrir \"Pétars sál \"Kauparfa/\"Kauparve. Hann dó sjau náttum eptir ný. Þá var o ok k prím í fjórtándu raðu.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 170 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Pray for Pétar of Kauparfr/Kauparve's soul. He died seven nights after New [Year]. Then O and K were prime[-staves] in the fourteenth row.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 170 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "betin",
+      "span": {
+        "start": 2,
+        "end": 7
+      },
+      "normalised": "betin",
+      "fvn": "Biðið",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bidja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Biðið",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "fyrre",
+      "span": {
+        "start": 11,
+        "end": 16
+      },
+      "normalised": "fyrre",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "petars",
+      "span": {
+        "start": 20,
+        "end": 26
+      },
+      "normalised": "petars",
+      "fvn": "Pétars",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "sia^l",
+      "span": {
+        "start": 27,
+        "end": 32
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "ka^upa^rfa",
+      "span": {
+        "start": 33,
+        "end": 43
+      },
+      "normalised": "kauparfa",
+      "fvn": "Kauparfa/\"Kauparve",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "ha^n",
+      "span": {
+        "start": 46,
+        "end": 50
+      },
+      "normalised": "han",
+      "fvn": "Hann",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Hann",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "to",
+      "span": {
+        "start": 53,
+        "end": 55
+      },
+      "normalised": "to",
+      "fvn": "dó",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/deyja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "dó",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "sia^u",
+      "span": {
+        "start": 58,
+        "end": 63
+      },
+      "normalised": "siau",
+      "fvn": "sjau",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sjau-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sjau",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "nat^um",
+      "span": {
+        "start": 64,
+        "end": 70
+      },
+      "normalised": "natum",
+      "fvn": "náttum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/natt-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "náttum",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "efder",
+      "span": {
+        "start": 71,
+        "end": 76
+      },
+      "normalised": "efder",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "ny",
+      "span": {
+        "start": 77,
+        "end": 79
+      },
+      "normalised": "ny",
+      "fvn": "ný",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ny-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ný",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "ta^",
+      "span": {
+        "start": 80,
+        "end": 83
+      },
+      "normalised": "ta",
+      "fvn": "Þá",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "^ua^r",
+      "span": {
+        "start": 84,
+        "end": 89
+      },
+      "normalised": "uar",
+      "fvn": "var",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "var",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "o",
+      "span": {
+        "start": 92,
+        "end": 93
+      },
+      "normalised": "o",
+      "fvn": "o",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "o^k",
+      "span": {
+        "start": 96,
+        "end": 99
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "k",
+      "span": {
+        "start": 102,
+        "end": 103
+      },
+      "normalised": "k",
+      "fvn": "k",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "prim",
+      "span": {
+        "start": 106,
+        "end": 110
+      },
+      "normalised": "prim",
+      "fvn": "prím",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 17,
+      "section": "A",
+      "raw": "i",
+      "span": {
+        "start": 113,
+        "end": 114
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 170 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 18,
+      "section": "A",
+      "raw": "fiurta^ndo",
+      "span": {
+        "start": 117,
+        "end": 127
+      },
+      "normalised": "fiurtando",
+      "fvn": "fjórtándu",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 19,
+      "section": "A",
+      "raw": "rato",
+      "span": {
+        "start": 128,
+        "end": 132
+      },
+      "normalised": "rato",
+      "fvn": "raðu",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

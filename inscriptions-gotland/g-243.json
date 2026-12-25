@@ -1,0 +1,543 @@
+{
+  "format_version": 1,
+  "id": "g-243",
+  "signum": "G 243",
+  "rundata_signum": "G 243 †M",
+  "other_signa": [
+    "L 1727"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Hejnums kyrka",
+      "parish": "Hejnums sn",
+      "district": "Bäls ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M 1300-t",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[÷ hehualdr : huilis : hiar : af : suþrby : sum : þaira : faþir : uar : sum| |mik : litu gera ma--irs · ok · iakaubs · ok · botuiþar]",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[÷ hehualdr : huilis : hiar : af : suþrby : sum : þaira : faþir : uar : sum| |mik : litu gera ma--irs · ok · iakaubs · ok · botuiþar]"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"Hægvaldr hvilis hiar af \"Suðrby/\"Söderbys, sum þæiRa faðiR vaR sum mik letu gæra \"Ma[lg]æiRs(?) ok \"Iakobs ok \"BotviðaR.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 243 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Hegvaldr hvílisk hér af \"Suðrbý/\"Söderbys, sem þeira faðir var sum mik létu gera \"Ma[lg]eirs(?) ok \"Jakobs ok \"Bótviðar.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 243 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Hegvaldr of Suðrbýr/Söderbys rests here, who was their father, who had me made Malgeir's(?) and Jakobr's and Bótviðr's.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 243 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "hehualdr",
+      "span": {
+        "start": 4,
+        "end": 12
+      },
+      "normalised": "hehualdr",
+      "fvn": "Hegvaldr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "huilis",
+      "span": {
+        "start": 15,
+        "end": 21
+      },
+      "normalised": "huilis",
+      "fvn": "hvílisk",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hvila-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hvílisk",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "hiar",
+      "span": {
+        "start": 24,
+        "end": 28
+      },
+      "normalised": "hiar",
+      "fvn": "hér",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/her-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hér",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "af",
+      "span": {
+        "start": 31,
+        "end": 33
+      },
+      "normalised": "af",
+      "fvn": "af",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/af-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "af",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "suþrby",
+      "span": {
+        "start": 36,
+        "end": 43
+      },
+      "normalised": "suþrby",
+      "fvn": "Suðrbý/\"Söderbys",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "sum",
+      "span": {
+        "start": 46,
+        "end": 49
+      },
+      "normalised": "sum",
+      "fvn": "sem",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sem-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sem",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "þaira",
+      "span": {
+        "start": 52,
+        "end": 58
+      },
+      "normalised": "þaira",
+      "fvn": "þeira",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "faþir",
+      "span": {
+        "start": 61,
+        "end": 67
+      },
+      "normalised": "faþir",
+      "fvn": "faðir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fadir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "faðir",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "uar",
+      "span": {
+        "start": 70,
+        "end": 73
+      },
+      "normalised": "uar",
+      "fvn": "var",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "var",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "sum",
+      "span": {
+        "start": 76,
+        "end": 79
+      },
+      "normalised": "sum",
+      "fvn": "sum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sem-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sum",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "mik",
+      "span": {
+        "start": 82,
+        "end": 85
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/mik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "litu",
+      "span": {
+        "start": 88,
+        "end": 92
+      },
+      "normalised": "litu",
+      "fvn": "létu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "létu",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "gera",
+      "span": {
+        "start": 93,
+        "end": 97
+      },
+      "normalised": "gera",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "ma--irs",
+      "span": {
+        "start": 98,
+        "end": 105
+      },
+      "normalised": "ma--irs",
+      "fvn": "Ma[lg]eirs(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "ok",
+      "span": {
+        "start": 109,
+        "end": 111
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "iakaubs",
+      "span": {
+        "start": 115,
+        "end": 122
+      },
+      "normalised": "iakaubs",
+      "fvn": "Jakobs",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "ok",
+      "span": {
+        "start": 126,
+        "end": 128
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 243 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 17,
+      "section": "A",
+      "raw": "botuiþar]",
+      "span": {
+        "start": 132,
+        "end": 142
+      },
+      "normalised": "botuiþar",
+      "fvn": "Bótviðar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

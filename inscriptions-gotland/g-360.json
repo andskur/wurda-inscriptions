@@ -1,0 +1,180 @@
+{
+  "format_version": 1,
+  "id": "g-360",
+  "signum": "G 360",
+  "rundata_signum": "G 360 M",
+  "other_signa": [],
+  "object": {
+    "type": "putsinskrifter",
+    "object_type_sv": "putsinskrifter",
+    "object_type_en": null,
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Sundre kyrka",
+      "parish": "Sundre sn",
+      "district": "Hoburgs ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "På korets nordvägg (A) och i tornets bottenplatta vid nordmurens portal (B).",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1200-1500 (A), efter m 1200-t (B)",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1500,
+    "basis": "A; B"
+  },
+  "inscription": {
+    "transliteration": "§A dominus · te·ku(m) -... §B olfr",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "dominus · te·ku(m) -..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "olfr"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A Dominus tecum ... §B \"OlafR",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 360 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Dominus tecum ... §B \"Ólafr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 360 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A The Lord is with Thee ... §B Ólafr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 360 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "dominus",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "dominus",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "te",
+      "span": {
+        "start": 15,
+        "end": 17
+      },
+      "normalised": "te",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ku(m)",
+      "span": {
+        "start": 19,
+        "end": 24
+      },
+      "normalised": "kum",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "olfr",
+      "span": {
+        "start": 34,
+        "end": 38
+      },
+      "normalised": "olfr",
+      "fvn": "Ólafr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/olafr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Ólafr",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 360 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

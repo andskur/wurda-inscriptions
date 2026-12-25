@@ -1,0 +1,289 @@
+{
+  "format_version": 1,
+  "id": "g-43",
+  "signum": "G 43",
+  "rundata_signum": "G 43 M",
+  "other_signa": [
+    "L 1783"
+  ],
+  "object": {
+    "type": "2 fragment av gravhäll",
+    "object_type_sv": "2 fragment av gravhäll",
+    "object_type_en": "2 fragments of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Havdhems kyrka",
+      "parish": "Havdhems sn",
+      "district": "Grötlinge ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I tornkammaren.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "...(u)[þ ·] n[aþe] : hena^r : [sial] : (b)[iþ]... ...---ri...-[t]ur... [f]yri : (h)(i)... ...(t)(a)-...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...(u)[þ ·] n[aþe] : hena^r : [sial] : (b)[iþ]... ...---ri...-[t]ur... [f]yri : (h)(i)... ...(t)(a)-..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"[G]uð naði hænnaR sial. Bið[in] ... fyriR ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 43 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"[G]uð náði hennar sál. Bið[ið] ... fyrir ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 43 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "May God be gracious to her soul. Pray ... for ... May God be gracious to her soul. Pray ... for ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 43 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "...(u)[þ",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "...uþ",
+      "fvn": "[G]uð",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "n[aþe]",
+      "span": {
+        "start": 14,
+        "end": 21
+      },
+      "normalised": "naþe",
+      "fvn": "náði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nada-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "náði",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 43 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "hena^r",
+      "span": {
+        "start": 24,
+        "end": 30
+      },
+      "normalised": "henar",
+      "fvn": "hennar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hon-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hennar",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 43 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "[sial]",
+      "span": {
+        "start": 33,
+        "end": 39
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 43 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "(b)[iþ]...",
+      "span": {
+        "start": 42,
+        "end": 53
+      },
+      "normalised": "biþ...",
+      "fvn": "Bið[ið]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "...---ri...-[t]ur...",
+      "span": {
+        "start": 54,
+        "end": 74
+      },
+      "normalised": "...---ri...-tur...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "[f]yri",
+      "span": {
+        "start": 75,
+        "end": 81
+      },
+      "normalised": "fyri",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 43 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "(h)(i)...",
+      "span": {
+        "start": 84,
+        "end": 93
+      },
+      "normalised": "hi...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "...(t)(a)-...",
+      "span": {
+        "start": 94,
+        "end": 107
+      },
+      "normalised": "...ta-...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

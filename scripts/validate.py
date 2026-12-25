@@ -105,6 +105,26 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
                 )
             )
 
+    gotland_files = sorted((root / "inscriptions-gotland").glob("*.json"))
+    if gotland_files:
+        taken = {p.stem for d in ("inscriptions", "inscriptions-viking") for p in (root / d).glob("*.json")}
+        errors.extend(
+            f"{path}: id '{path.stem}' also appears in another corpus"
+            for path in gotland_files
+            if path.stem in taken
+        )
+        gotland_cfg = json.loads((root / "config" / "gotland-medieval.json").read_text(encoding="utf-8"))
+        errors.extend(
+            _validate_corpus_dir(
+                gotland_files,
+                inscription_schema,
+                gotland_cfg.get("sha256"),
+                vocab,
+                known_reviewers,
+                require_vocab_en=False,
+            )
+        )
+
     return errors
 
 
@@ -228,7 +248,11 @@ def main() -> int:
     viking_dir = ROOT / "inscriptions-viking"
     v_count = len(list(viking_dir.glob("*.json"))) if viking_dir.is_dir() else 0
     if v_count:
-        print(f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse and {v_count} Viking Age inscription file(s).")
+        g_count = len(list((ROOT / "inscriptions-gotland").glob("*.json")))
+        print(
+            f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse, {v_count} Viking Age"
+            f" and {g_count} medieval inscription file(s)."
+        )
     else:
         print(f"Validated reviewers.yaml, config/source.json, and {count} inscription file(s).")
     return 0

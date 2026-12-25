@@ -1,0 +1,356 @@
+{
+  "format_version": 1,
+  "id": "g-104b",
+  "signum": "G 104B",
+  "rundata_signum": "G 104B $M",
+  "other_signa": [],
+  "object": {
+    "type": "putsinskrifter",
+    "object_type_sv": "putsinskrifter",
+    "object_type_en": null,
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Lye kyrka",
+      "parish": "Lye sn",
+      "district": "Garda ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I norra portalen.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A m---- : ia^lppi os ¶ ...lisai : ¶ m^a^rla ¶ ma...a... : gyri os §B o^la^f o^k ia^ko^b ¶ uakada",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "m---- : ia^lppi os"
+          },
+          {
+            "index": 1,
+            "text": "...lisai :"
+          },
+          {
+            "index": 2,
+            "text": "m^a^rla"
+          },
+          {
+            "index": 3,
+            "text": "ma...a... : gyri os"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "o^la^f o^k ia^ko^b"
+          },
+          {
+            "index": 1,
+            "text": "uakada"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A \"M[aria] hialpi oss ... \"Maria ... <gyri> <os> §B \"Olafr ok \"Iakobr <uakada>.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 104B $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"M[aría] hjalpi oss ... \"María ... <gyri> <os> §B \"Ólafr ok \"Jakobr <uakada>.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 104B $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A May Mary help us. ... Mary ... <gyri> <os> §B M Ólafr and Jakobr <uakada>.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 104B $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "m----",
+      "span": {
+        "start": 4,
+        "end": 9
+      },
+      "normalised": "m----",
+      "fvn": "M[aría]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ia^lppi",
+      "span": {
+        "start": 12,
+        "end": 19
+      },
+      "normalised": "ialppi",
+      "fvn": "hjalpi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hjalpa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hjalpi",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 104B $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "os",
+      "span": {
+        "start": 20,
+        "end": 22
+      },
+      "normalised": "os",
+      "fvn": "oss",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ver-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "oss",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 104B $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "...lisai",
+      "span": {
+        "start": 26,
+        "end": 34
+      },
+      "normalised": "...lisai",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "m^a^rla",
+      "span": {
+        "start": 40,
+        "end": 47
+      },
+      "normalised": "marla",
+      "fvn": "María",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "ma...a...",
+      "span": {
+        "start": 51,
+        "end": 60
+      },
+      "normalised": "ma...a...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "gyri",
+      "span": {
+        "start": 63,
+        "end": 67
+      },
+      "normalised": "gyri",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "os",
+      "span": {
+        "start": 68,
+        "end": 70
+      },
+      "normalised": "os",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§B",
+      "raw": "o^la^f",
+      "span": {
+        "start": 75,
+        "end": 81
+      },
+      "normalised": "olaf",
+      "fvn": "Ólafr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/olafr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Ólafr",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 104B $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "o^k",
+      "span": {
+        "start": 82,
+        "end": 85
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 104B $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§B",
+      "raw": "ia^ko^b",
+      "span": {
+        "start": 86,
+        "end": 93
+      },
+      "normalised": "iakob",
+      "fvn": "Jakobr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 11,
+      "section": "§B",
+      "raw": "uakada",
+      "span": {
+        "start": 97,
+        "end": 103
+      },
+      "normalised": "uakada",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

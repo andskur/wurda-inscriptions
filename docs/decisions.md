@@ -52,3 +52,27 @@ Keying by `(category, sv)` disambiguates homonyms such as `ask` (`box` as an
 `material_sv`, and `material_en` fields. Both `scripts/import_rundata.py` and
 `scripts/validate.py` enforce complete coverage so an untranslated term fails
 validation immediately.
+
+## Medieval inscriptions from Gotland
+
+Gotland has 420 records in Rundata, and 306 of them are medieval. They show how
+Old Gutnish was carved, so they are a corpus of their own
+(`inscriptions-gotland/`). `reports/import-gotland.md` lists what was left out.
+
+The Viking Age importer aligns a section only if it has no damaged words that
+are missing on one side. Rundata's files are aligned word by word, damaged
+places (`...`) included, so `scripts/import_gotland.py` counts those too and
+aligns more sections.
+
+Links do not come from a lookup of the form alone. Rundata's `sál` (soul) is also
+a form of `salr` (hall), `hér` (here) of `herr` (army), and `biðið` (pray) of
+`bíða` (wait). `data/gotland-words.tsv` names the entry for each word instead.
+Its lines were compared with Rundata's English translation, and a word that
+stays open is not in it. The basis of these links is `translated_word_list`.
+The list was made by an agent and not reviewed by a person.
+
+A random sample of 200 of the 1,352 links was read against the translation, and
+no wrong link was found (`reports/links-gotland-sample.md`).
+
+Medieval runes have signs of their own (for e, g, d, p, y and others), so these
+records have no Younger Futhark rendering.

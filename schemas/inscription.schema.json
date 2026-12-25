@@ -111,7 +111,9 @@
             "proto_norse_uncertain",
             "viking",
             "viking_and_medieval",
-            "viking_uncertain"
+            "viking_uncertain",
+            "medieval",
+            "medieval_uncertain"
           ]
         },
         "year_from": { "type": ["integer", "null"] },
@@ -312,6 +314,7 @@
             "reader",
             "compound_guess",
             "fvn_analyse_unique",
+            "translated_word_list",
             "fvn_analyse_ambiguous",
             "fvn_name_propn",
             "fvn_name_unmatched"
@@ -348,7 +351,7 @@
           "if": { "properties": { "status": { "const": "accepted" } } },
           "then": {
             "properties": {
-              "basis": { "enum": ["sources_agree", "reviewed", "fvn_analyse_unique", "fvn_name_propn"] }
+              "basis": { "enum": ["sources_agree", "reviewed", "fvn_analyse_unique", "translated_word_list", "fvn_name_propn"] }
             }
           }
         },
