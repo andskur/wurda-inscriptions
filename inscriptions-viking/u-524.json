@@ -99,7 +99,7 @@
       "fvn": "Gulli",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 1,
@@ -127,7 +127,7 @@
       "fvn": "Stóðkell",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 3,
@@ -140,8 +140,33 @@
       "normalised": "ristu",
       "fvn": "reistu",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "reistu",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 4,
@@ -154,8 +179,33 @@
       "normalised": "stain",
       "fvn": "stein",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 5,
@@ -168,8 +218,57 @@
       "normalised": "oftiR",
       "fvn": "eptir",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/eptir-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "eptir",
+          "why": "2 candidates (2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "eptir"
+            }
+          ]
+        },
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "eptir",
+          "why": "2 candidates (2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 6,
@@ -182,8 +281,33 @@
       "normalised": "uiþbiarn",
       "fvn": "Viðbjôrn",
       "is_name": true,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/vidbjorn-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Viðbjôrn",
+          "why": "proper name rule demoted below 98% gate (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Viðbjǫrn",
+              "url": "https://en.wiktionary.org/wiki/Vi%C3%B0bj%C7%ABrn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "Viðbjǫrn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 7,
@@ -196,8 +320,129 @@
       "normalised": "arfa",
       "fvn": "arfa",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/arfa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "arfa",
+          "why": "5 candidates (5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "arfa",
+              "url": "https://en.wiktionary.org/wiki/arfa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "arfa"
+            }
+          ]
+        },
+        {
+          "entry": "non/arfi-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "arfa",
+          "why": "5 candidates (5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "arfi",
+              "url": "https://en.wiktionary.org/wiki/arfi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "arfi"
+            }
+          ]
+        },
+        {
+          "entry": "non/arfi-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "arfa",
+          "why": "5 candidates (5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "arfi",
+              "url": "https://en.wiktionary.org/wiki/arfi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "arfi"
+            }
+          ]
+        },
+        {
+          "entry": "non/arfr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "arfa",
+          "why": "5 candidates (5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "arfr",
+              "url": "https://en.wiktionary.org/wiki/arfr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "arfr"
+            }
+          ]
+        },
+        {
+          "entry": "non/arfr-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "arfa",
+          "why": "5 candidates (5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "arfr",
+              "url": "https://en.wiktionary.org/wiki/arfr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "arfr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 8,
@@ -211,7 +456,7 @@
       "fvn": "Krums",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 9,
@@ -224,8 +469,33 @@
       "normalised": "kuþan",
       "fvn": "góðan",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/godr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "góðan",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "góðr",
+              "url": "https://en.wiktionary.org/wiki/g%C3%B3%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "góðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 10,
@@ -238,8 +508,33 @@
       "normalised": "uiþbiarn",
       "fvn": "Viðbjôrn",
       "is_name": true,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/vidbjorn-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Viðbjôrn",
+          "why": "proper name rule demoted below 98% gate (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 524"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Viðbjǫrn",
+              "url": "https://en.wiktionary.org/wiki/Vi%C3%B0bj%C7%ABrn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "Viðbjǫrn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 11,
@@ -253,7 +548,7 @@
       "fvn": "hjó",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     }
   ],
   "source": {

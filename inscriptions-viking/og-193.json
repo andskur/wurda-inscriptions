@@ -107,7 +107,7 @@
       "fvn": "Sigsteinn",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 1,
@@ -121,7 +121,7 @@
       "fvn": "reist[i]",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "uncertain_reading"
+      "unlinked_reason": "lacuna"
     },
     {
       "index": 2,
@@ -135,7 +135,7 @@
       "fvn": "[e]ptir",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "lacuna"
     },
     {
       "index": 3,
@@ -149,7 +149,7 @@
       "fvn": "Geirmund",
       "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "name_unmatched"
     },
     {
       "index": 4,
@@ -162,8 +162,33 @@
       "normalised": "mak",
       "fvn": "mág",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/magr-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "mág",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 193 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mágr",
+              "url": "https://en.wiktionary.org/wiki/m%C3%A1gr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "mágr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 5,
@@ -177,7 +202,7 @@
       "fvn": "si[nn]",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "lacuna"
     }
   ],
   "source": {

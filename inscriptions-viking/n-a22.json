@@ -96,7 +96,7 @@
       "fvn": "[se]tti/[reis]ti",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "lacuna"
     },
     {
       "index": 1,
@@ -109,8 +109,33 @@
       "normalised": "marki",
       "fvn": "merki",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/merki-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_unique",
+          "status": "accepted",
+          "matched_form": "merki",
+          "why": "unique non-guess entry match (diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A22"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "merki",
+              "url": "https://en.wiktionary.org/wiki/merki",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "merki"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {

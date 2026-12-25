@@ -98,7 +98,7 @@
       "fvn": "þessar",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 1,
@@ -112,7 +112,7 @@
       "fvn": "rún[ar]",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "lacuna"
     },
     {
       "index": 2,
@@ -126,7 +126,7 @@
       "fvn": "[len]gi",
       "is_name": false,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "uncertain_reading"
     },
     {
       "index": 3,
@@ -139,8 +139,57 @@
       "normalised": "lifa",
       "fvn": "lifa",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/lif-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lifa",
+          "why": "2 candidates (1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 119"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líf",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADf",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "líf"
+            }
+          ]
+        },
+        {
+          "entry": "non/lifa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lifa",
+          "why": "2 candidates (1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 119"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lifa",
+              "url": "https://en.wiktionary.org/wiki/lifa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.24-1",
+              "term": "lifa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {
