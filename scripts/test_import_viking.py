@@ -27,6 +27,14 @@ class ImportVikingTests(unittest.TestCase):
     def test_parse_viking_dating(self) -> None:
         self.assertEqual(imp_v.parse_viking_dating("V 800-t")[0:3], ("viking", 800, 899))
         self.assertEqual(imp_v.parse_viking_dating("U/V 600-800")[0:3], ("proto_norse_and_viking", 600, 800))
+        self.assertEqual(
+            imp_v.parse_viking_dating("U/V 675-775/800 (Imer 2007)")[0:3],
+            ("proto_norse_and_viking", 675, 800),
+        )
+        self.assertEqual(
+            imp_v.parse_viking_dating("U/V 560/570-775/800 (Imer 2007)")[0:3],
+            ("proto_norse_and_viking", 560, 800),
+        )
         self.assertEqual(imp_v.parse_viking_dating("V/M")[0], "viking_and_medieval")
         self.assertEqual(imp_v.parse_viking_dating("V?")[0], "viking_uncertain")
 
@@ -72,11 +80,10 @@ class ImportVikingTests(unittest.TestCase):
         hs14 = json.loads((vdir / "hs-14.json").read_text(encoding="utf-8"))
         self.assertEqual(hs14["inscription"]["rune_variant"], ["staveless"])
 
-        so32 = json.loads((vdir / "so-32.json").read_text(encoding="utf-8"))
-        sec_map = {s["label"]: s["period"] for s in so32["inscription"]["sections"]}
-        self.assertEqual(sec_map["§A"], "proto_norse")
-        self.assertEqual(sec_map["§B"], "viking")
-        self.assertTrue(all(t["unlinked_reason"] == "non_viking_section" for t in so32["tokens"] if t["section"] == "§A"))
+        proto_ids = {p.stem for p in (ROOT / "inscriptions").glob("*.json")}
+        viking_ids = {p.stem for p in vdir.glob("*.json")}
+        self.assertEqual(sorted(proto_ids & viking_ids), [])
+        self.assertTrue({"g-361", "dr-dksj103", "ol-nor2003-26", "so-32"}.issubset(proto_ids))
 
 
 if __name__ == "__main__":

@@ -99,15 +99,24 @@ def parse_viking_dating(text: str) -> tuple[str, int | None, int | None, str | N
 
     year_from: int | None = None
     year_to: int | None = None
-    m_cent_range = re.search(r"(\d{3,4})-t\s*-\s*(\d{3,4})-t", cleaned)
+    # Use the exact same range rule as import_rundata.parse_dating so slash-qualified
+    # bounds such as "675-775/800" and "560/570-775/800" match across both corpora.
+    m_cent_range = re.search(r"(\d{3,4})-t\s*[-–]\s*(?:[bsm]\s*)?(\d{3,4})-t", cleaned)
+    m_cent_short = re.search(r"\b(\d)00\s*[-–]\s*(\d)00-t\b", cleaned)
     m_cent = re.search(r"\b(\d{3,4})-t\b", cleaned)
-    m_yr_range = re.search(r"\b(\d{3,4})\s*-\s*(\d{3,4})\b", cleaned)
+    m_yr_range = re.search(
+        r"(\d{3,4})(?:/\d{3,4})?\s*[-–]\s*(?:ca\s*)?(?:\d{3,4}/)?(\d{3,4})",
+        cleaned,
+    )
     if m_cent_range:
         year_from = int(m_cent_range.group(1))
         year_to = int(m_cent_range.group(2)) + 99
+    elif m_cent_short:
+        year_from = int(m_cent_short.group(1)) * 100
+        year_to = int(m_cent_short.group(2)) * 100 + 99
     elif m_yr_range:
         y1, y2 = int(m_yr_range.group(1)), int(m_yr_range.group(2))
-        if 500 <= y1 <= 1500 and 500 <= y2 <= 1500:
+        if 300 <= y1 <= 1500 and 300 <= y2 <= 1500:
             year_from, year_to = y1, y2
     elif m_cent:
         c = int(m_cent.group(1))
@@ -373,6 +382,7 @@ def import_viking_archive(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> 
     mixed: list[tuple[str, str, list[tuple[str, str]]]] = []
     untranslated: dict[tuple[str, str], int] = collections.Counter()
     variant_counts: dict[str, int] = collections.Counter()
+    proto_norse_ids = {p.stem for p in (root / "inscriptions").glob("*.json")}
     seen_ids: set[str] = set()
     selected = 0
     written = 0
@@ -400,6 +410,9 @@ def import_viking_archive(zip_path: pathlib.Path, root: pathlib.Path = ROOT) -> 
 
         base_sig, lost = imp.split_signum_and_flags(sig)
         rec_id = imp.slugify_signum(base_sig)
+        if rec_id in proto_norse_ids:
+            omitted.append((sig, per, f"already_in_proto_norse_corpus:{rec_id}"))
+            continue
         if rec_id in seen_ids:
             omitted.append((sig, per, f"duplicate_id:{rec_id}"))
             continue

@@ -84,6 +84,12 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
     if viking_dir.is_dir():
         viking_files = sorted(viking_dir.glob("*.json"))
         if viking_files:
+            proto_ids = {p.stem for p in (root / "inscriptions").glob("*.json")}
+            for vf in viking_files:
+                if vf.stem in proto_ids:
+                    errors.append(
+                        f"{vf}: id '{vf.stem}' also appears in inscriptions/ (corpora must not share IDs)"
+                    )
             viking_cfg_path = root / "config" / "viking-age.json"
             viking_sha = expected_sha
             if viking_cfg_path.is_file():

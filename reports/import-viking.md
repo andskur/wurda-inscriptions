@@ -8,23 +8,19 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 
 - Total rows in `RUNDATA.xls`: 11671
 - Rows matching period `V`: 3667
-- Written to `inscriptions-viking/`: 3404
-- Omitted records: 263
-- Mixed-period records (`U/V`, `V/M`, or per-section period tags): 56
-- Total tokens: 34210
-- Tokens with aligned `FVN` reading: 20090
-- Tokens marked as proper names (`"` in `FVN`): 5578
+- Written to `inscriptions-viking/`: 3400
+- Omitted records: 267
+- Mixed-period records (`U/V`, `V/M`, or per-section period tags): 52
+- Total tokens: 34187
+- Tokens with aligned `FVN` reading: 20073
+- Tokens marked as proper names (`"` in `FVN`): 5574
 
 ## Explicit rune variants (from Rundata `Runtyper` column only)
 
 - `long-branch`: 35
 - `short-twig`: 102
 - `staveless`: 16
-- `unnamed`: 3266
-
-## Validation runtime
-
-- `scripts/validate.py` validates both `inscriptions/` (278 Proto-Norse records) and `inscriptions-viking/` (3,404 Viking Age records) in **7.6 s** wall time (4.58 s CPU).
+- `unnamed`: 3262
 
 ## Mixed-period records
 
@@ -34,10 +30,8 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 | `Öl Fv1973;203 $` | V/M | `A`=viking |
 | `Öl Fv1976;96A $` | V/M | `§A`=viking, `§B`=viking |
 | `Öl Fv1976;96B $` | V/M | `§A`=viking, `§B`=viking |
-| `Öl NOR2003;26 U/V` | U/V 560/570-775/800 (Imer 2007) | `A`=viking |
 | `Ög ATA5591/61` | V/M | `A`=viking |
 | `Ög NOR2001;32` | V/M 1000-t - 1100-t (arkeologisk datering) | `§A`=viking, `§B`=viking |
-| `Sö 32 $U/V` | §A=U 375/400-560/570 (Imer 2007), §B=V | `§A`=proto_norse, `§B`=viking |
 | `Sm 47` | V/M eller sentida? | `A`=viking |
 | `U ANF1937;178A $` | V/M | `§A`=viking, `§B`=viking |
 | `U AST1;171` | V/M | `A`=viking |
@@ -70,14 +64,12 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 | `D Fv1984;250` | V/M 1000-1100 | `§A`=viking, `§B`=viking |
 | `Bo NIYR5;229A` | V/M | `§P`=viking, `§Q`=viking |
 | `G 262` | V/M | `A`=viking |
-| `G 361 U/V` | U/V 675-775/800 (Imer 2007) | `§A`=viking, `§B`=viking |
 | `DR 405` | V/M 1050-1150 eller något senare | `A`=viking |
 | `DR 414` | V/M 1000-1300 | `A`=viking |
 | `DR EM85;461B` | V/M 1000-1200 | `A`=viking |
 | `DR AUD1999;288 $` | V/M 1000-1200? (Imer 2007) | `§A`=viking, `§B`=viking |
 | `DR DKBh66` | V/M 1000-1200 | `§A`=viking, `§B`=viking |
 | `DR DKSj97` | V/M | `A`=viking |
-| `DR DKSj103 U/V` | U/V 600-800 | `A`=viking |
 | `DR Fv1993;227A` | V/M 1000-1100-t | `A`=viking |
 | `DR NOR1998;20 M?` | M? (eventuellt V) | `A`=viking |
 | `DR NOR2004;8 $` | V/M | `§A`=viking, `§B`=viking |
@@ -104,6 +96,7 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 | `Öl Köping43` | V | `ornamental_only` |
 | `Öl Köping72` | V | `ornamental_only` |
 | `Öl Köping73` | V | `ornamental_only` |
+| `Öl NOR2003;26 U/V` | U/V 560/570-775/800 (Imer 2007) | `already_in_proto_norse_corpus:ol-nor2003-26` |
 | `Ög 1 $` | V | `ornamental_only` |
 | `Ög 7` | V | `ornamental_only` |
 | `Ög 12` | V | `ornamental_only` |
@@ -220,6 +213,7 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 | `Ög SHM16810` | V | `ornamental_only` |
 | `Ög SHM20106:2695` | V | `ornamental_only` |
 | `Ög SHM25095:273` | V | `ornamental_only` |
+| `Sö 32 $U/V` | §A=U 375/400-560/570 (Imer 2007), §B=V | `already_in_proto_norse_corpus:so-32` |
 | `Sö 77` | V | `ornamental_only` |
 | `Sö 87 †` | V | `ornamental_only` |
 | `Sö 95` | V | `ornamental_only` |
@@ -347,6 +341,7 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 | `Nä NOR1995;18` | V | `ornamental_only` |
 | `Gs 5` | V | `ornamental_only` |
 | `Hs 4` | V | `ornamental_only` |
+| `G 361 U/V` | U/V 675-775/800 (Imer 2007) | `already_in_proto_norse_corpus:g-361` |
 | `SE SHMFid45487` | V? | `ornamental_only` |
 | `DR 284` | V efter-Jelling | `ornamental_only` |
 | `DR 285 †` | V efter-Jelling | `ornamental_only` |
@@ -354,6 +349,7 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 | `DR 290` | V 1000-t | `ornamental_only` |
 | `DR EM85;274` | V | `ornamental_only` |
 | `DR EM85;539A` | V | `ornamental_only` |
+| `DR DKSj103 U/V` | U/V 600-800 | `already_in_proto_norse_corpus:dr-dksj103` |
 
 ## Swedish terms left untranslated (not sourced in `data/vocabulary-sv-en.tsv`)
 
