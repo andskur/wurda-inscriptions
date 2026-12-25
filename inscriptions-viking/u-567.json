@@ -1,0 +1,197 @@
+{
+  "format_version": 1,
+  "id": "u-567",
+  "signum": "U 567",
+  "rundata_signum": "U 567 $",
+  "other_signa": [
+    "L 610"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "blåsvart basisk stenart",
+    "material_sv": "blåsvart basisk stenart",
+    "material_en": null,
+    "find_place": {
+      "place": "Lohärads kyrka",
+      "parish": "Lohärads sn",
+      "district": "Lyhundra hd",
+      "municipality": "Norrtälje",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(a)nutr · au(k) · sai(n) [· auk × irbiarn × a]uk · hahuRþr",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(a)nutr · au(k) · sai(n) [· auk × irbiarn × a]uk · hahuRþr"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr2"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Anundr ok \"Svæinn(?)/\"Sæinn(?) ok \"Ærnbiorn ok \"Hægviðr(?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 567 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Ônundr ok \"Sveinn(?)/\"Seinn(?) ok \"Ernbjôrn ok \"Hegviðr(?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 567 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ônundr and Sveinn(?)/Seinn(?) and Ernbjôrn and Hegviðr(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 567 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "(a)nutr",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "anutr",
+      "fvn": "Ônundr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "au(k)",
+      "span": {
+        "start": 11,
+        "end": 16
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "sai(n)",
+      "span": {
+        "start": 20,
+        "end": 26
+      },
+      "normalised": "sain",
+      "fvn": "Sveinn(?)/\"Seinn(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 31,
+        "end": 34
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "irbiarn",
+      "span": {
+        "start": 38,
+        "end": 45
+      },
+      "normalised": "irbiarn",
+      "fvn": "Ernbjôrn",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "a]uk",
+      "span": {
+        "start": 49,
+        "end": 53
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "hahuRþr",
+      "span": {
+        "start": 57,
+        "end": 65
+      },
+      "normalised": "hahuRþr",
+      "fvn": "Hegviðr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

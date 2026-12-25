@@ -1,0 +1,827 @@
+{
+  "format_version": 1,
+  "id": "so-137",
+  "signum": "Sö 137",
+  "rundata_signum": "Sö 137 $",
+  "other_signa": [
+    "B 807",
+    "L 868"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "gråsten",
+    "material_sv": "gråsten",
+    "material_en": "grey stone",
+    "find_place": {
+      "place": "Aspa",
+      "parish": "Ludgo sn",
+      "district": "Rönö hd",
+      "municipality": "Nyköping",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A þura : raisþi : stin : þ--si at : ubi : buanti : sin §BP : stain : saR:si : stanr : at : ybi : o þik·staþi : at ¶ : þuru : uar : han : uestarla : uakti : karla ¶ [sa þar] · sunr þaþ · traknasuatau(k)i(f)maR[sua] §BQ : stain : saR:si : stanr : at : ybi : o þik·staþi : at ¶ : þuru : uar : han : uestarla : uakti : karla ¶ · sunr þat raknasuatau-i(f) maR",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þura : raisþi : stin : þ--si at : ubi : buanti : sin"
+          }
+        ]
+      },
+      {
+        "label": "§BP",
+        "variant_group": "P",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": ": stain : saR:si : stanr : at : ybi : o þik·staþi : at"
+          },
+          {
+            "index": 1,
+            "text": ": þuru : uar : han : uestarla : uakti : karla"
+          },
+          {
+            "index": 2,
+            "text": "[sa þar] · sunr þaþ · traknasuatau(k)i(f)maR[sua]"
+          }
+        ]
+      },
+      {
+        "label": "§BQ",
+        "variant_group": "Q",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": ": stain : saR:si : stanr : at : ybi : o þik·staþi : at"
+          },
+          {
+            "index": 1,
+            "text": ": þuru : uar : han : uestarla : uakti : karla"
+          },
+          {
+            "index": 2,
+            "text": "· sunr þat raknasuatau-i(f) maR"
+          }
+        ]
+      }
+    ],
+    "rune_variant": [
+      "long-branch",
+      "staveless"
+    ],
+    "rune_types_raw": "långkvist, stavlösa och samstavsrunor",
+    "style": "RAK"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Þora ræisþi stæin þ[ann]si at \"Øpi, boanda sinn. §BP Stæinn saRsi standr at \"Øpi a þingstaði at \"Þoru ver. Hann vestarla væknti(?) karla, sa þaR sunR það. ... §BQ Stæinn saRsi standr at \"Øpi a þingstaði at \"Þoru ver. Hann vestarla væknti(?) karla. ... ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Sö 137 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Þóra reisti stein þ[enn]a at \"Œpi, bónda sinn. §BP Steinn þessi stendr at \"Œpi á þingstaði at \"Þóru ver. Hann vestarla væknti(?) karla, sá þar sonr þat ... §BQ Steinn þessi stendr at \"Œpi á þingstaði at \"Þóru ver. Hann vestarla væknti(?) karla. ... ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Sö 137 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Þóra raised this stone in memory of Œpir, her husbandman. §BP This stone stands in memory of Œpir, on the Assembly-place in memory of Þóra's husband. He armed(?) (his) men in the west. The son saw this there ... §BQ This stone stands in memory of Œpir, on the Assembly-place in memory of Þóra's husband. He armed(?) (his) men in the west. ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Sö 137 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "þura",
+      "span": {
+        "start": 4,
+        "end": 9
+      },
+      "normalised": "þura",
+      "fvn": "Þóra",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "raisþi",
+      "span": {
+        "start": 12,
+        "end": 19
+      },
+      "normalised": "raisþi",
+      "fvn": "reisti",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "stin",
+      "span": {
+        "start": 22,
+        "end": 26
+      },
+      "normalised": "stin",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "þ--si",
+      "span": {
+        "start": 29,
+        "end": 35
+      },
+      "normalised": "þ--si",
+      "fvn": "þ[enn]a",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "at",
+      "span": {
+        "start": 36,
+        "end": 38
+      },
+      "normalised": "at",
+      "fvn": "at",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "ubi",
+      "span": {
+        "start": 41,
+        "end": 44
+      },
+      "normalised": "ubi",
+      "fvn": "Œpi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "buanti",
+      "span": {
+        "start": 47,
+        "end": 53
+      },
+      "normalised": "buanti",
+      "fvn": "bónda",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "sin",
+      "span": {
+        "start": 56,
+        "end": 59
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§BP",
+      "raw": "stain",
+      "span": {
+        "start": 67,
+        "end": 72
+      },
+      "normalised": "stain",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 9,
+      "section": "§BP",
+      "raw": "saR",
+      "span": {
+        "start": 75,
+        "end": 78
+      },
+      "normalised": "saR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 10,
+      "section": "§BP",
+      "raw": "si",
+      "span": {
+        "start": 79,
+        "end": 81
+      },
+      "normalised": "si",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§BP",
+      "raw": "stanr",
+      "span": {
+        "start": 84,
+        "end": 89
+      },
+      "normalised": "stanr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 12,
+      "section": "§BP",
+      "raw": "at",
+      "span": {
+        "start": 92,
+        "end": 94
+      },
+      "normalised": "at",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 13,
+      "section": "§BP",
+      "raw": "ybi",
+      "span": {
+        "start": 97,
+        "end": 100
+      },
+      "normalised": "ybi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 14,
+      "section": "§BP",
+      "raw": "o",
+      "span": {
+        "start": 103,
+        "end": 104
+      },
+      "normalised": "o",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 15,
+      "section": "§BP",
+      "raw": "þik",
+      "span": {
+        "start": 105,
+        "end": 109
+      },
+      "normalised": "þik",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 16,
+      "section": "§BP",
+      "raw": "staþi",
+      "span": {
+        "start": 111,
+        "end": 117
+      },
+      "normalised": "staþi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 17,
+      "section": "§BP",
+      "raw": "at",
+      "span": {
+        "start": 120,
+        "end": 122
+      },
+      "normalised": "at",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 18,
+      "section": "§BP",
+      "raw": "þuru",
+      "span": {
+        "start": 128,
+        "end": 133
+      },
+      "normalised": "þuru",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 19,
+      "section": "§BP",
+      "raw": "uar",
+      "span": {
+        "start": 136,
+        "end": 139
+      },
+      "normalised": "uar",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 20,
+      "section": "§BP",
+      "raw": "han",
+      "span": {
+        "start": 142,
+        "end": 145
+      },
+      "normalised": "han",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 21,
+      "section": "§BP",
+      "raw": "uestarla",
+      "span": {
+        "start": 148,
+        "end": 156
+      },
+      "normalised": "uestarla",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 22,
+      "section": "§BP",
+      "raw": "uakti",
+      "span": {
+        "start": 159,
+        "end": 164
+      },
+      "normalised": "uakti",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 23,
+      "section": "§BP",
+      "raw": "karla",
+      "span": {
+        "start": 167,
+        "end": 172
+      },
+      "normalised": "karla",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 24,
+      "section": "§BP",
+      "raw": "[sa",
+      "span": {
+        "start": 176,
+        "end": 179
+      },
+      "normalised": "sa",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 25,
+      "section": "§BP",
+      "raw": "þar]",
+      "span": {
+        "start": 180,
+        "end": 185
+      },
+      "normalised": "þar",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 26,
+      "section": "§BP",
+      "raw": "sunr",
+      "span": {
+        "start": 189,
+        "end": 193
+      },
+      "normalised": "sunr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 27,
+      "section": "§BP",
+      "raw": "þaþ",
+      "span": {
+        "start": 194,
+        "end": 199
+      },
+      "normalised": "þaþ",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 28,
+      "section": "§BP",
+      "raw": "traknasuatau(k)i(f)maR[sua]",
+      "span": {
+        "start": 203,
+        "end": 230
+      },
+      "normalised": "traknasuataukifmaRsua",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 29,
+      "section": "§BQ",
+      "raw": "stain",
+      "span": {
+        "start": 238,
+        "end": 243
+      },
+      "normalised": "stain",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 30,
+      "section": "§BQ",
+      "raw": "saR",
+      "span": {
+        "start": 246,
+        "end": 249
+      },
+      "normalised": "saR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 31,
+      "section": "§BQ",
+      "raw": "si",
+      "span": {
+        "start": 250,
+        "end": 252
+      },
+      "normalised": "si",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 32,
+      "section": "§BQ",
+      "raw": "stanr",
+      "span": {
+        "start": 255,
+        "end": 260
+      },
+      "normalised": "stanr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 33,
+      "section": "§BQ",
+      "raw": "at",
+      "span": {
+        "start": 263,
+        "end": 265
+      },
+      "normalised": "at",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 34,
+      "section": "§BQ",
+      "raw": "ybi",
+      "span": {
+        "start": 268,
+        "end": 271
+      },
+      "normalised": "ybi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 35,
+      "section": "§BQ",
+      "raw": "o",
+      "span": {
+        "start": 274,
+        "end": 275
+      },
+      "normalised": "o",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 36,
+      "section": "§BQ",
+      "raw": "þik",
+      "span": {
+        "start": 276,
+        "end": 280
+      },
+      "normalised": "þik",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 37,
+      "section": "§BQ",
+      "raw": "staþi",
+      "span": {
+        "start": 282,
+        "end": 288
+      },
+      "normalised": "staþi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 38,
+      "section": "§BQ",
+      "raw": "at",
+      "span": {
+        "start": 291,
+        "end": 293
+      },
+      "normalised": "at",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 39,
+      "section": "§BQ",
+      "raw": "þuru",
+      "span": {
+        "start": 299,
+        "end": 304
+      },
+      "normalised": "þuru",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 40,
+      "section": "§BQ",
+      "raw": "uar",
+      "span": {
+        "start": 307,
+        "end": 310
+      },
+      "normalised": "uar",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 41,
+      "section": "§BQ",
+      "raw": "han",
+      "span": {
+        "start": 313,
+        "end": 316
+      },
+      "normalised": "han",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 42,
+      "section": "§BQ",
+      "raw": "uestarla",
+      "span": {
+        "start": 319,
+        "end": 327
+      },
+      "normalised": "uestarla",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 43,
+      "section": "§BQ",
+      "raw": "uakti",
+      "span": {
+        "start": 330,
+        "end": 335
+      },
+      "normalised": "uakti",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 44,
+      "section": "§BQ",
+      "raw": "karla",
+      "span": {
+        "start": 338,
+        "end": 343
+      },
+      "normalised": "karla",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 45,
+      "section": "§BQ",
+      "raw": "sunr",
+      "span": {
+        "start": 350,
+        "end": 354
+      },
+      "normalised": "sunr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 46,
+      "section": "§BQ",
+      "raw": "þat",
+      "span": {
+        "start": 355,
+        "end": 359
+      },
+      "normalised": "þat",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 47,
+      "section": "§BQ",
+      "raw": "raknasuatau-i(f)",
+      "span": {
+        "start": 360,
+        "end": 376
+      },
+      "normalised": "raknasuatau-if",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 48,
+      "section": "§BQ",
+      "raw": "maR",
+      "span": {
+        "start": 377,
+        "end": 380
+      },
+      "normalised": "maR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

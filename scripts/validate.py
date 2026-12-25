@@ -69,6 +69,49 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
         errors.append(f"{inscriptions_dir}: no inscription JSON files found")
         return errors
 
+    errors.extend(
+        _validate_corpus_dir(
+            files,
+            inscription_schema,
+            expected_sha,
+            vocab,
+            known_reviewers,
+            require_vocab_en=True,
+        )
+    )
+
+    viking_dir = root / "inscriptions-viking"
+    if viking_dir.is_dir():
+        viking_files = sorted(viking_dir.glob("*.json"))
+        if viking_files:
+            viking_cfg_path = root / "config" / "viking-age.json"
+            viking_sha = expected_sha
+            if viking_cfg_path.is_file():
+                viking_sha = json.loads(viking_cfg_path.read_text(encoding="utf-8")).get("sha256")
+            errors.extend(
+                _validate_corpus_dir(
+                    viking_files,
+                    inscription_schema,
+                    viking_sha,
+                    vocab,
+                    known_reviewers,
+                    require_vocab_en=False,
+                )
+            )
+
+    return errors
+
+
+def _validate_corpus_dir(
+    files: list[pathlib.Path],
+    inscription_schema: Draft202012Validator,
+    expected_sha: Any,
+    vocab: dict[tuple[str, str], str],
+    known_reviewers: set[str],
+    *,
+    require_vocab_en: bool,
+) -> list[str]:
+    errors: list[str] = []
     seen_ids: dict[str, pathlib.Path] = {}
     seen_signa: dict[str, pathlib.Path] = {}
 
@@ -121,9 +164,10 @@ def validate_repo(root: pathlib.Path = ROOT) -> list[str]:
             elif vocab:
                 expected_en = vocab.get((category, raw_val))
                 if expected_en is None:
-                    errors.append(
-                        f"{path}: object.{raw_key} {raw_val!r} missing from data/vocabulary-sv-en.tsv ({category})"
-                    )
+                    if require_vocab_en or en_val is not None:
+                        errors.append(
+                            f"{path}: object.{raw_key} {raw_val!r} missing from data/vocabulary-sv-en.tsv ({category})"
+                        )
                 elif en_val != expected_en:
                     errors.append(
                         f"{path}: object.{en_key} ({en_val!r}) != vocabulary translation ({expected_en!r})"
@@ -175,7 +219,12 @@ def main() -> int:
             print(f"ERROR: {err}", file=sys.stderr)
         return 1
     count = len(list((ROOT / "inscriptions").glob("*.json")))
-    print(f"Validated reviewers.yaml, config/source.json, and {count} inscription file(s).")
+    viking_dir = ROOT / "inscriptions-viking"
+    v_count = len(list(viking_dir.glob("*.json"))) if viking_dir.is_dir() else 0
+    if v_count:
+        print(f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse and {v_count} Viking Age inscription file(s).")
+    else:
+        print(f"Validated reviewers.yaml, config/source.json, and {count} inscription file(s).")
     return 0
 
 

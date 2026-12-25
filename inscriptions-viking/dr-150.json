@@ -1,0 +1,341 @@
+{
+  "format_version": 1,
+  "id": "dr-150",
+  "signum": "DR 150",
+  "rundata_signum": "DR 150 $",
+  "other_signa": [
+    "DK NJy 39"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Hurup",
+      "parish": "Hurup sn",
+      "district": "Refs hd, Nørrejylland",
+      "municipality": "Thisted",
+      "country": "DK"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V efter-Jelling",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A : þurmuþr : r-... ... §BP -- : þ(i)(s)... ¶ : iftiR ... ¶ ...þur : sin ¶ kuþr : ... §BQ -- : þ(i)(s)... ¶ : iftiR ... ¶ kuþr : ... ¶ ...þur : sin",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": ": þurmuþr : r-... ..."
+          }
+        ]
+      },
+      {
+        "label": "§BP",
+        "variant_group": "P",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "-- : þ(i)(s)..."
+          },
+          {
+            "index": 1,
+            "text": ": iftiR ..."
+          },
+          {
+            "index": 2,
+            "text": "...þur : sin"
+          },
+          {
+            "index": 3,
+            "text": "kuþr : ..."
+          }
+        ]
+      },
+      {
+        "label": "§BQ",
+        "variant_group": "Q",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "-- : þ(i)(s)..."
+          },
+          {
+            "index": 1,
+            "text": ": iftiR ..."
+          },
+          {
+            "index": 2,
+            "text": "kuþr : ..."
+          },
+          {
+            "index": 3,
+            "text": "...þur : sin"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "RAK"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Þormoþr r[esþi] ... §BP ... þæss[i] æftiR ... ... sin, goþr ... §BQ ... þæss[i] æftiR ... \"Goþr ... [fa]þur sin.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 150 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Þormóðr r[eisti] ... §BP ... þess[i] eptir ... ... sinn, góðr ... §BQ ... þess[i] eptir ... \"Góðr ... [fô]ður sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 150 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Þormóðr raised ... §BP ... these in memory of ... his, a good ... §BQ ... these in memory of ... -góðr ... his father.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 150 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "þurmuþr",
+      "span": {
+        "start": 6,
+        "end": 15
+      },
+      "normalised": "þurmuþr",
+      "fvn": "Þormóðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "r-...",
+      "span": {
+        "start": 18,
+        "end": 23
+      },
+      "normalised": "r-...",
+      "fvn": "r[eisti]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§BP",
+      "raw": "--",
+      "span": {
+        "start": 33,
+        "end": 35
+      },
+      "normalised": "--",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "§BP",
+      "raw": "þ(i)(s)...",
+      "span": {
+        "start": 38,
+        "end": 49
+      },
+      "normalised": "þis...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§BP",
+      "raw": "iftiR",
+      "span": {
+        "start": 55,
+        "end": 60
+      },
+      "normalised": "iftiR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "§BP",
+      "raw": "...þur",
+      "span": {
+        "start": 68,
+        "end": 75
+      },
+      "normalised": "...þur",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 6,
+      "section": "§BP",
+      "raw": "sin",
+      "span": {
+        "start": 78,
+        "end": 81
+      },
+      "normalised": "sin",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§BP",
+      "raw": "kuþr",
+      "span": {
+        "start": 85,
+        "end": 90
+      },
+      "normalised": "kuþr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§BQ",
+      "raw": "--",
+      "span": {
+        "start": 102,
+        "end": 104
+      },
+      "normalised": "--",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 9,
+      "section": "§BQ",
+      "raw": "þ(i)(s)...",
+      "span": {
+        "start": 107,
+        "end": 118
+      },
+      "normalised": "þis...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "§BQ",
+      "raw": "iftiR",
+      "span": {
+        "start": 124,
+        "end": 129
+      },
+      "normalised": "iftiR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§BQ",
+      "raw": "kuþr",
+      "span": {
+        "start": 137,
+        "end": 142
+      },
+      "normalised": "kuþr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 12,
+      "section": "§BQ",
+      "raw": "...þur",
+      "span": {
+        "start": 152,
+        "end": 159
+      },
+      "normalised": "...þur",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 13,
+      "section": "§BQ",
+      "raw": "sin",
+      "span": {
+        "start": 162,
+        "end": 165
+      },
+      "normalised": "sin",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

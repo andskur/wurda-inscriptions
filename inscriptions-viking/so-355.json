@@ -1,0 +1,156 @@
+{
+  "format_version": 1,
+  "id": "so-355",
+  "signum": "Sö 355",
+  "rundata_signum": "Sö 355 $",
+  "other_signa": [
+    "B 752",
+    "L 970"
+  ],
+  "object": {
+    "type": "fragment av gravhäll",
+    "object_type_sv": "fragment av gravhäll",
+    "object_type_en": "fragment of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Eskilstuna kyrka (Fors kyrka)",
+      "parish": "Eskilstuna",
+      "district": null,
+      "municipality": "Eskilstuna",
+      "country": "SE"
+    },
+    "current_location": "I vapenhusets södra vägg.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "... ... ...[uiþ](r) : letu : ... ... (þ)isa : ef... ...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... ... ...[uiþ](r) : letu : ... ... (þ)isa : ef... ..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr3?"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... ... \"...viðr letu ... ... þessa æf[tiR] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Sö 355 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... ... \"...viðr létu ... ... þessa ep[tir] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Sö 355 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... ... ... (and) ...-viðr had ... this/these ... in memory of ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Sö 355 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "...[uiþ](r)",
+      "span": {
+        "start": 8,
+        "end": 20
+      },
+      "normalised": "...uiþr",
+      "fvn": "viðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "letu",
+      "span": {
+        "start": 23,
+        "end": 27
+      },
+      "normalised": "letu",
+      "fvn": "létu",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(þ)isa",
+      "span": {
+        "start": 38,
+        "end": 45
+      },
+      "normalised": "þisa",
+      "fvn": "þessa",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "ef...",
+      "span": {
+        "start": 48,
+        "end": 53
+      },
+      "normalised": "ef...",
+      "fvn": "ep[tir]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}
