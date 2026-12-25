@@ -1,0 +1,173 @@
+{
+  "format_version": 1,
+  "id": "g-147",
+  "signum": "G 147",
+  "rundata_signum": "G 147 M",
+  "other_signa": [],
+  "object": {
+    "type": "sked",
+    "object_type_sv": "sked",
+    "object_type_en": "spoon",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "silver",
+    "material_sv": "silver",
+    "material_en": "silver",
+    "find_place": {
+      "place": "Dune (Näsungs)",
+      "parish": "Dalhems sn",
+      "district": "Halla ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "SHM (6849:15)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1350",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "sihlaivir · a mik",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sihlaivir · a mik"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"SiglæifR a mik.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 147 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Sigleifr á mik.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 147 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Sigleifr owns me.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 147 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "sihlaivir",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "sihlaivir",
+      "fvn": "Sigleifr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "a",
+      "span": {
+        "start": 13,
+        "end": 14
+      },
+      "normalised": "a",
+      "fvn": "á",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eiga-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "á",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 147 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "mik",
+      "span": {
+        "start": 15,
+        "end": 18
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/mik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 147 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

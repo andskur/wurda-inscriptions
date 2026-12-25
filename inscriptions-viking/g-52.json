@@ -116,21 +116,13 @@
           "basis": "translated_word_list",
           "status": "accepted",
           "matched_form": "sína",
-          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
           "sources": [
             {
               "kind": "rundata",
               "database": "Rundata 3.1",
               "file": "FVN",
               "signum": "G 52"
-            },
-            {
-              "kind": "wiktionary",
-              "page": "sinn",
-              "url": "https://en.wiktionary.org/wiki/sinn",
-              "dump_date": "2026-10-01",
-              "lexicon_pack": "2026.12.25-2",
-              "term": "sinn"
             }
           ]
         }
@@ -148,8 +140,25 @@
       "normalised": "koþa",
       "fvn": "góða",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "uncertain_reading"
+      "links": [
+        {
+          "entry": "non/godr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "góða",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 52"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {

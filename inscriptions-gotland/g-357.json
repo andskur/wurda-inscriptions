@@ -1,0 +1,164 @@
+{
+  "format_version": 1,
+  "id": "g-357",
+  "signum": "G 357",
+  "rundata_signum": "G 357 M?",
+  "other_signa": [],
+  "object": {
+    "type": "nyckel",
+    "object_type_sv": "nyckel",
+    "object_type_en": "key",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "koppar",
+    "material_sv": "koppar",
+    "material_en": "copper",
+    "find_place": {
+      "place": "?",
+      "parish": "?",
+      "district": "?",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "SHM (7571:634)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M? Ej äldre än 1500-t",
+    "period": "medieval_uncertain",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A freas : kalt §B (p)at : (u)l",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "freas : kalt"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(p)at : (u)l"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A \"Frans(?) \"Kalt(?) §B ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 357 M?"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Frans(?) \"Kalt(?) §B ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 357 M?"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Frans(?) Kalt(?) §B ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 357 M?"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "freas",
+      "span": {
+        "start": 4,
+        "end": 9
+      },
+      "normalised": "freas",
+      "fvn": "Frans(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "kalt",
+      "span": {
+        "start": 12,
+        "end": 16
+      },
+      "normalised": "kalt",
+      "fvn": "Kalt(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "(p)at",
+      "span": {
+        "start": 21,
+        "end": 26
+      },
+      "normalised": "pat",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "(u)l",
+      "span": {
+        "start": 29,
+        "end": 33
+      },
+      "normalised": "ul",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

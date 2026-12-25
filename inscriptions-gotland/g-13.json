@@ -1,0 +1,546 @@
+{
+  "format_version": 1,
+  "id": "g-13",
+  "signum": "G 13",
+  "rundata_signum": "G 13 M",
+  "other_signa": [
+    "L 1803"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Hamra kyrka",
+      "parish": "Hamra sn",
+      "district": "Hoburgs ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Lutad mot kyrkogårdsmuren.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M trol. 1300-t",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "iakoub[ar : ... kiara : s]tain : biþin : [bynir : iþrar : fyrir : sealu ...þuiar : k... : ...f]i : kaira : [s-a(s)l- : ...n... ...fb...tekum :] binidikta : in [m(u)... ...sk risti mik]",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "iakoub[ar : ... kiara : s]tain : biþin : [bynir : iþrar : fyrir : sealu ...þuiar : k... : ...f]i : kaira : [s-a(s)l- : ...n... ...fb...tekum :] binidikta : in [m(u)... ...sk risti mik]"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"Iacobr ... gæra stæin. Biðin bøniR iðrar fyriR sialu \"[Hro]ðviaR(?) ... ... ... ... ... ... benedicta in mu[lieribus] ... risti mik.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 13 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Jakobr ... gera stein. Biðið bœnir yðrar fyrir sálu \"[Hró]ðvéar(?) ... ... ... ... ... ... benedicta in mu[lieribus] ... risti mik.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 13 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Jakobr ... the stone made. Pray your prayers ... for the soul of Hróðvé(?) ... blessed among women ... carved me.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 13 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "iakoub[ar",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "iakoubar",
+      "fvn": "Jakobr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "kiara",
+      "span": {
+        "start": 16,
+        "end": 21
+      },
+      "normalised": "kiara",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "s]tain",
+      "span": {
+        "start": 24,
+        "end": 30
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "biþin",
+      "span": {
+        "start": 33,
+        "end": 39
+      },
+      "normalised": "biþin",
+      "fvn": "Biðið",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bidja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Biðið",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "[bynir",
+      "span": {
+        "start": 42,
+        "end": 48
+      },
+      "normalised": "bynir",
+      "fvn": "bœnir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/boen-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bœnir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "iþrar",
+      "span": {
+        "start": 51,
+        "end": 57
+      },
+      "normalised": "iþrar",
+      "fvn": "yðrar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ydarr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "yðrar",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "fyrir",
+      "span": {
+        "start": 60,
+        "end": 65
+      },
+      "normalised": "fyrir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "sealu",
+      "span": {
+        "start": 68,
+        "end": 73
+      },
+      "normalised": "sealu",
+      "fvn": "sálu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sala-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sálu",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "...þuiar",
+      "span": {
+        "start": 74,
+        "end": 83
+      },
+      "normalised": "...þuiar",
+      "fvn": "[Hró]ðvéar(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "k...",
+      "span": {
+        "start": 86,
+        "end": 90
+      },
+      "normalised": "k...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "...f]i",
+      "span": {
+        "start": 93,
+        "end": 99
+      },
+      "normalised": "...fi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "kaira",
+      "span": {
+        "start": 102,
+        "end": 107
+      },
+      "normalised": "kaira",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "[s-a(s)l-",
+      "span": {
+        "start": 110,
+        "end": 119
+      },
+      "normalised": "s-asl-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "...n...",
+      "span": {
+        "start": 122,
+        "end": 129
+      },
+      "normalised": "...n...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "...fb...tekum",
+      "span": {
+        "start": 130,
+        "end": 143
+      },
+      "normalised": "...fb...tekum",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "binidikta",
+      "span": {
+        "start": 147,
+        "end": 156
+      },
+      "normalised": "binidikta",
+      "fvn": "benedicta",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "in",
+      "span": {
+        "start": 159,
+        "end": 161
+      },
+      "normalised": "in",
+      "fvn": "in",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 17,
+      "section": "A",
+      "raw": "[m(u)...",
+      "span": {
+        "start": 162,
+        "end": 170
+      },
+      "normalised": "mu...",
+      "fvn": "mu[lieribus]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 18,
+      "section": "A",
+      "raw": "...sk",
+      "span": {
+        "start": 171,
+        "end": 176
+      },
+      "normalised": "...sk",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 19,
+      "section": "A",
+      "raw": "risti",
+      "span": {
+        "start": 177,
+        "end": 182
+      },
+      "normalised": "risti",
+      "fvn": "risti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rista-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "risti",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 20,
+      "section": "A",
+      "raw": "mik]",
+      "span": {
+        "start": 183,
+        "end": 187
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/mik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 13 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

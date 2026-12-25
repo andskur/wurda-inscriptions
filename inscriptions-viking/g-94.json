@@ -93,10 +93,10 @@
         "end": 7
       },
       "normalised": "sailafr",
-      "fvn": null,
-      "is_name": false,
+      "fvn": "Sælafr",
+      "is_name": true,
       "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "unlinked_reason": "no_entry"
     },
     {
       "index": 1,
@@ -107,10 +107,27 @@
         "end": 13
       },
       "normalised": "lit",
-      "fvn": null,
+      "fvn": "lét",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 94 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     },
     {
       "index": 2,
@@ -121,7 +138,7 @@
         "end": 20
       },
       "normalised": "kuml",
-      "fvn": null,
+      "fvn": "kuml(?)",
       "is_name": false,
       "links": [],
       "unlinked_reason": "unmatched_pending"

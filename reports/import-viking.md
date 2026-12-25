@@ -353,7 +353,7 @@ The 278 Proto-Norse records under `inscriptions/` are untouched.
 
 ## Swedish terms left untranslated (not sourced in `data/vocabulary-sv-en.tsv`)
 
-Total distinct untranslated terms: 425. Each record preserves the verbatim Swedish string in `*_sv` and stores `null` in `*_en`.
+Total distinct untranslated terms: 417. Each record preserves the verbatim Swedish string in `*_sv` and stores `null` in `*_en`.
 
 | Category | Swedish term | Count |
 | --- | --- | --- |
@@ -378,10 +378,8 @@ Total distinct untranslated terms: 425. Each record preserves the verbatim Swedi
 | `material` | gulröd sandsten | 3 |
 | `material` | jotnisk sandsten | 3 |
 | `material` | ljus gnejsgranit | 3 |
-| `material` | ljus kalksten | 3 |
 | `material` | marmor | 3 |
 | `material` | mörk gnejs | 3 |
-| `material` | röd kalksten | 3 |
 | `material` | rödaktig sandsten | 3 |
 | `material` | rödbrun kalksten | 3 |
 | `material` | rödgrå gnejsgranit | 3 |
@@ -439,7 +437,6 @@ Total distinct untranslated terms: 425. Each record preserves the verbatim Swedi
 | `object_type` | fragment av runsten i bildstensform | 2 |
 | `object_type` | gammalt iriskt stenkors | 2 |
 | `object_type` | gavelsten i gravkista | 2 |
-| `object_type` | kors | 2 |
 | `object_type` | runkavel | 2 |
 | `object_type` | skaft | 2 |
 | `object_type` | spännbuckla i form av djurhuvud | 2 |
@@ -575,7 +572,6 @@ Total distinct untranslated terms: 425. Each record preserves the verbatim Swedi
 | `material` | ljusröd medelkornig gnejs | 1 |
 | `material` | ljusröd nästan skär gnejs | 1 |
 | `material` | ländkota(?) | 1 |
-| `material` | lövträ | 1 |
 | `material` | lövträ (ek?) | 1 |
 | `material` | medel till grovkornig rödaktig granit | 1 |
 | `material` | medel till grovkornig svagt rödaktig granit | 1 |
@@ -621,13 +617,11 @@ Total distinct untranslated terms: 425. Each record preserves the verbatim Swedi
 | `material` | röd jotnisk sandsten | 1 |
 | `material` | röd medelkornig granit | 1 |
 | `material` | rödaktig fältspatsrik granit | 1 |
-| `material` | rödaktig kalksten | 1 |
 | `material` | rödaktig medel till grovkornig granit | 1 |
 | `material` | rödaktig medelkornig gnejs | 1 |
 | `material` | rödgrå granit med ljusgröna inslag | 1 |
 | `material` | rödgrå granit med röda strimmor | 1 |
 | `material` | rödgrå granit med svarta inslag | 1 |
-| `material` | rödgrå kalksten | 1 |
 | `material` | rödgrå sandsten | 1 |
 | `material` | rödgul gävlesandsten | 1 |
 | `material` | rödgul sandsten | 1 |
@@ -695,7 +689,6 @@ Total distinct untranslated terms: 425. Each record preserves the verbatim Swedi
 | `object_type` | gavelsten till kista | 1 |
 | `object_type` | granitskärva | 1 |
 | `object_type` | gravhäll i två delar | 1 |
-| `object_type` | gravhäll(?) | 1 |
 | `object_type` | gravhäll, eskilstunakista | 1 |
 | `object_type` | gravhäll, lockhäll till eskilstunakista | 1 |
 | `object_type` | gravsten | 1 |
@@ -714,7 +707,6 @@ Total distinct untranslated terms: 425. Each record preserves the verbatim Swedi
 | `object_type` | klämma för kamtillverkning | 1 |
 | `object_type` | kniv (bryne) | 1 |
 | `object_type` | kors avsett att ligga | 1 |
-| `object_type` | kvadersten | 1 |
 | `object_type` | käpp | 1 |
 | `object_type` | lejonfigur | 1 |
 | `object_type` | litet fragment av stenkors | 1 |

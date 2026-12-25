@@ -1,0 +1,624 @@
+{
+  "format_version": 1,
+  "id": "g-331",
+  "signum": "G 331",
+  "rundata_signum": "G 331 M",
+  "other_signa": [],
+  "object": {
+    "type": "putsinskrifter",
+    "object_type_sv": "putsinskrifter",
+    "object_type_en": "plaster inscriptions",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Bunge kyrka",
+      "parish": "Bunge sn",
+      "district": "Rute ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I tornkammaren, västra väggen norr om västporten.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M trol. s 1500-t",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A her ulaf i rute {1[5]-3} ÷ þie ¶ (f) ¶ b(a) §B iuan : klukeri §C sante · lafr-ns §D guþ ÷ han ÷ ier ÷ goþer ÷ þet ÷ ier ÷ s[a]nt §E roihie §F hþ...-or(r)",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "her ulaf i rute {1[5]-3} ÷ þie"
+          },
+          {
+            "index": 1,
+            "text": "(f)"
+          },
+          {
+            "index": 2,
+            "text": "b(a)"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "iuan : klukeri"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sante · lafr-ns"
+          }
+        ]
+      },
+      {
+        "label": "§D",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "guþ ÷ han ÷ ier ÷ goþer ÷ þet ÷ ier ÷ s[a]nt"
+          }
+        ]
+      },
+      {
+        "label": "§E",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "roihie"
+          }
+        ]
+      },
+      {
+        "label": "§F",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "hþ...-or(r)"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A Herra \"OlafR i \"Ruti/\"Rute {15[9]3(?)} ... ... ... §B \"Iohan klokkari. §C Sankt \"Lafr[a]nz. §D \"Guð hann eR goðr. Þet eR satt. §E ... §F ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 331 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Herra \"Ólafr í \"Ruti/\"Rute {15[9]3(?)} ... ... ... §B \"Jóhan klokkari. §C Sankt \"Lafr[a]nz. §D \"Guð hann er góðr. Þat er satt. §E ... §F ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 331 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Master Ólafr in Ruti/Rute {1593(?)} ... ... ... §B Jóhan the organist. §C Saint Lafranz §D God i good. That is true. §E ... §F ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 331 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "her",
+      "span": {
+        "start": 4,
+        "end": 7
+      },
+      "normalised": "her",
+      "fvn": "Herra",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/herra-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Herra",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ulaf",
+      "span": {
+        "start": 8,
+        "end": 12
+      },
+      "normalised": "ulaf",
+      "fvn": "Ólafr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/olafr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Ólafr",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "i",
+      "span": {
+        "start": 13,
+        "end": 14
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "rute",
+      "span": {
+        "start": 15,
+        "end": 19
+      },
+      "normalised": "rute",
+      "fvn": "Ruti/\"Rute",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "{1[5]-3}",
+      "span": {
+        "start": 20,
+        "end": 28
+      },
+      "normalised": "{15-3}",
+      "fvn": "{15[9]3(?)}",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "þie",
+      "span": {
+        "start": 32,
+        "end": 36
+      },
+      "normalised": "þie",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "(f)",
+      "span": {
+        "start": 40,
+        "end": 43
+      },
+      "normalised": "f",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "b(a)",
+      "span": {
+        "start": 47,
+        "end": 51
+      },
+      "normalised": "ba",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§B",
+      "raw": "iuan",
+      "span": {
+        "start": 56,
+        "end": 60
+      },
+      "normalised": "iuan",
+      "fvn": "Jóhan",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "klukeri",
+      "span": {
+        "start": 63,
+        "end": 70
+      },
+      "normalised": "klukeri",
+      "fvn": "klokkari",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "§C",
+      "raw": "sante",
+      "span": {
+        "start": 75,
+        "end": 80
+      },
+      "normalised": "sante",
+      "fvn": "Sankt",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 11,
+      "section": "§C",
+      "raw": "lafr-ns",
+      "span": {
+        "start": 84,
+        "end": 91
+      },
+      "normalised": "lafr-ns",
+      "fvn": "Lafr[a]nz",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 12,
+      "section": "§D",
+      "raw": "guþ",
+      "span": {
+        "start": 96,
+        "end": 100
+      },
+      "normalised": "guþ",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "§D",
+      "raw": "han",
+      "span": {
+        "start": 104,
+        "end": 107
+      },
+      "normalised": "han",
+      "fvn": "hann",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hann",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "§D",
+      "raw": "ier",
+      "span": {
+        "start": 111,
+        "end": 114
+      },
+      "normalised": "ier",
+      "fvn": "er",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "er",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "§D",
+      "raw": "goþer",
+      "span": {
+        "start": 118,
+        "end": 124
+      },
+      "normalised": "goþer",
+      "fvn": "góðr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/godr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "góðr",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "§D",
+      "raw": "þet",
+      "span": {
+        "start": 128,
+        "end": 132
+      },
+      "normalised": "þet",
+      "fvn": "Þat",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/that-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Þat",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 17,
+      "section": "§D",
+      "raw": "ier",
+      "span": {
+        "start": 136,
+        "end": 139
+      },
+      "normalised": "ier",
+      "fvn": "er",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "er",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 18,
+      "section": "§D",
+      "raw": "s[a]nt",
+      "span": {
+        "start": 143,
+        "end": 149
+      },
+      "normalised": "sant",
+      "fvn": "satt",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sannr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "satt",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 331 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 19,
+      "section": "§E",
+      "raw": "roihie",
+      "span": {
+        "start": 154,
+        "end": 160
+      },
+      "normalised": "roihie",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 20,
+      "section": "§F",
+      "raw": "hþ...-or(r)",
+      "span": {
+        "start": 165,
+        "end": 177
+      },
+      "normalised": "hþ...-orr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

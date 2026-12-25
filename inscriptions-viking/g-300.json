@@ -123,8 +123,8 @@
         "end": 23
       },
       "normalised": "-eiknar",
-      "fvn": null,
-      "is_name": false,
+      "fvn": "[L]eiknarr",
+      "is_name": true,
       "links": [],
       "unlinked_reason": "uncertain_reading"
     },
@@ -137,7 +137,7 @@
         "end": 31
       },
       "normalised": "riti",
-      "fvn": null,
+      "fvn": "rétti(?)",
       "is_name": false,
       "links": [],
       "unlinked_reason": "unmatched_pending"
@@ -151,10 +151,27 @@
         "end": 40
       },
       "normalised": "stain",
-      "fvn": null,
+      "fvn": "stein",
       "is_name": false,
-      "links": [],
-      "unlinked_reason": "unmatched_pending"
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 300 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
     }
   ],
   "source": {

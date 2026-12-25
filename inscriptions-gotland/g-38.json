@@ -1,0 +1,650 @@
+{
+  "format_version": 1,
+  "id": "g-38",
+  "signum": "G 38",
+  "rundata_signum": "G 38 †M",
+  "other_signa": [],
+  "object": {
+    "type": "putsinskrift, §B dessutom målad med rödkrita",
+    "object_type_sv": "putsinskrift, §B dessutom målad med rödkrita",
+    "object_type_en": "plaster inscription, §B also painted in red chalk",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Grötlingbo kyrka",
+      "parish": "Grötlingbo sn",
+      "district": "Grötlinge ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M 1400-t - 1500-t (A)",
+    "period": "medieval",
+    "year_from": 1400,
+    "year_to": 1599,
+    "basis": "A"
+  },
+  "inscription": {
+    "transliteration": "§A [kesus ÷ naþi alhlum : krisnum : sialum : amen fuþokh-- gesus · naþi : h... ... otars : sial ... ...ien... iuan ...hyraR fuþorkhn...blmR ??? olafr ... guþ aþi si... raþi fuþorkhnias----- fuiatoie : þuuiaoie : rytoie] §B [...-gusar-sþiuR · ki... ...olr...iua^n...uitnu · mai...]",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[kesus ÷ naþi alhlum : krisnum : sialum : amen fuþokh-- gesus · naþi : h... ... otars : sial ... ...ien... iuan ...hyraR fuþorkhn...blmR ??? olafr ... guþ aþi si... raþi fuþorkhnias----- fuiatoie : þuuiaoie : rytoie]"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[...-gusar-sþiuR · ki... ...olr...iua^n...uitnu · mai...]"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A \"Iesus naði allum kristnum sialum. Amen. <fuþo[r]k...> \"Iesus naði ... ... \"Ottars(?) sial ... ... \"Iohan ... <fuþorkhn[iast]blmR> ... \"OlafR ... \"Guð naði si[al](?). Raði <fuþorkhnias...> ... ... ... §B ... ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 38 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Jésús náði ôllum kristnum sálum. Amen. <fuþo[r]k...> \"Jésús náði ... ... \"Óttars(?) sál ... ... \"Jóhan ... <fuþorkhn[iast]blmR> ... \"Ólafr ... \"Guð náði sá[l](?). Ráði <fuþorkhnias...> ... ... ... §B ... ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 38 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A May Jesus be gracious to all Christian souls. Amen. <fuþork...> May Jesus be gracious ... Óttarr's(?) soul ... Jóhan ... <fuþorkhniastblmR> ... Ólafr ... May God be gracious to the soul(?). Interpret <fuþorkhnias...> ... §B ... ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 38 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "[kesus",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "kesus",
+      "fvn": "Jésús",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "naþi",
+      "span": {
+        "start": 14,
+        "end": 19
+      },
+      "normalised": "naþi",
+      "fvn": "náði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nada-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "náði",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 38 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "alhlum",
+      "span": {
+        "start": 20,
+        "end": 26
+      },
+      "normalised": "alhlum",
+      "fvn": "ôllum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/allr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ôllum",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 38 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "krisnum",
+      "span": {
+        "start": 29,
+        "end": 36
+      },
+      "normalised": "krisnum",
+      "fvn": "kristnum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kristinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kristnum",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 38 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "sialum",
+      "span": {
+        "start": 39,
+        "end": 45
+      },
+      "normalised": "sialum",
+      "fvn": "sálum",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "amen",
+      "span": {
+        "start": 48,
+        "end": 52
+      },
+      "normalised": "amen",
+      "fvn": "Amen",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "fuþokh--",
+      "span": {
+        "start": 53,
+        "end": 62
+      },
+      "normalised": "fuþokh--",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "gesus",
+      "span": {
+        "start": 63,
+        "end": 68
+      },
+      "normalised": "gesus",
+      "fvn": "Jésús",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "naþi",
+      "span": {
+        "start": 72,
+        "end": 77
+      },
+      "normalised": "naþi",
+      "fvn": "náði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nada-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "náði",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 38 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "h...",
+      "span": {
+        "start": 80,
+        "end": 84
+      },
+      "normalised": "h...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "otars",
+      "span": {
+        "start": 89,
+        "end": 94
+      },
+      "normalised": "otars",
+      "fvn": "Óttars(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "sial",
+      "span": {
+        "start": 97,
+        "end": 101
+      },
+      "normalised": "sial",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 38 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§A",
+      "raw": "...ien...",
+      "span": {
+        "start": 106,
+        "end": 115
+      },
+      "normalised": "...ien...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 13,
+      "section": "§A",
+      "raw": "iuan",
+      "span": {
+        "start": 116,
+        "end": 120
+      },
+      "normalised": "iuan",
+      "fvn": "Jóhan",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 14,
+      "section": "§A",
+      "raw": "...hyraR",
+      "span": {
+        "start": 121,
+        "end": 129
+      },
+      "normalised": "...hyraR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 15,
+      "section": "§A",
+      "raw": "fuþorkhn...blmR",
+      "span": {
+        "start": 130,
+        "end": 146
+      },
+      "normalised": "fuþorkhn...blmR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 16,
+      "section": "§A",
+      "raw": "olafr",
+      "span": {
+        "start": 151,
+        "end": 156
+      },
+      "normalised": "olafr",
+      "fvn": "Ólafr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/olafr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Ólafr",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 38 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 17,
+      "section": "§A",
+      "raw": "guþ",
+      "span": {
+        "start": 161,
+        "end": 165
+      },
+      "normalised": "guþ",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 38 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 18,
+      "section": "§A",
+      "raw": "aþi",
+      "span": {
+        "start": 166,
+        "end": 170
+      },
+      "normalised": "aþi",
+      "fvn": "náði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nada-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "náði",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 38 †M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 19,
+      "section": "§A",
+      "raw": "si...",
+      "span": {
+        "start": 171,
+        "end": 176
+      },
+      "normalised": "si...",
+      "fvn": "sá[l](?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 20,
+      "section": "§A",
+      "raw": "raþi",
+      "span": {
+        "start": 177,
+        "end": 182
+      },
+      "normalised": "raþi",
+      "fvn": "Ráði",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 21,
+      "section": "§A",
+      "raw": "fuþorkhnias-----",
+      "span": {
+        "start": 183,
+        "end": 200
+      },
+      "normalised": "fuþorkhnias-----",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 22,
+      "section": "§A",
+      "raw": "fuiatoie",
+      "span": {
+        "start": 201,
+        "end": 209
+      },
+      "normalised": "fuiatoie",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 23,
+      "section": "§A",
+      "raw": "þuuiaoie",
+      "span": {
+        "start": 212,
+        "end": 221
+      },
+      "normalised": "þuuiaoie",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 24,
+      "section": "§A",
+      "raw": "rytoie]",
+      "span": {
+        "start": 224,
+        "end": 231
+      },
+      "normalised": "rytoie",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 25,
+      "section": "§B",
+      "raw": "[...-gusar-sþiuR",
+      "span": {
+        "start": 236,
+        "end": 253
+      },
+      "normalised": "...-gusar-sþiuR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 26,
+      "section": "§B",
+      "raw": "ki...",
+      "span": {
+        "start": 257,
+        "end": 262
+      },
+      "normalised": "ki...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 27,
+      "section": "§B",
+      "raw": "...olr...iua^n...uitnu",
+      "span": {
+        "start": 263,
+        "end": 285
+      },
+      "normalised": "...olr...iuan...uitnu",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 28,
+      "section": "§B",
+      "raw": "mai...]",
+      "span": {
+        "start": 289,
+        "end": 296
+      },
+      "normalised": "mai...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}
