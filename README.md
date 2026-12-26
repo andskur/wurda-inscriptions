@@ -1,8 +1,6 @@
 # Wurda Inscriptions Corpus
 
-The Wurda Inscriptions Corpus stores Scandinavian Elder Futhark (Proto-Norse
-period) runic inscription records and their links to stable Wurda lexicon
-entry IDs.
+The Wurda Inscriptions Corpus stores Scandinavian runic inscription records and their links to stable Wurda lexicon entry IDs. Signed releases include Proto-Norse `2026.12.20-1` (`Latest`), Viking Age `viking-age-2026.12.25-4` (`3,400` inscriptions), medieval `medieval-2026.12.25-4` (`2,462` inscriptions), and Gotland medieval `gotland-medieval-2026.12.25-4` (`302` inscriptions).
 
 This corpus is based on the Scandinavian Runic-text Database (Samnordisk
 runtextdatabas), Uppsala University:
