@@ -1,0 +1,361 @@
+{
+  "format_version": 1,
+  "id": "n-245",
+  "signum": "N 245",
+  "rundata_signum": "N 245",
+  "other_signa": [
+    "L 1462"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Helland III",
+      "parish": "Sola sn",
+      "district": "Rogaland fylke",
+      "municipality": "Sola",
+      "country": "NO"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þurmuþr · risti : stin : þono aft : þrunt : sun sin",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þurmuþr · risti : stin : þono aft : þrunt : sun sin"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "RAK"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Þormóðr reisti stein þenna ept \"Þrónd, son sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 245"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Þormóðr reisti stein þenna ept \"Þrónd, son sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 245"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Þormóðr raised this stone in memory of Þróndr, his son.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 245"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "þurmuþr",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "þurmuþr",
+      "fvn": "Þormóðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "risti",
+      "span": {
+        "start": 13,
+        "end": 18
+      },
+      "normalised": "risti",
+      "fvn": "reisti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 245"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "stin",
+      "span": {
+        "start": 21,
+        "end": 25
+      },
+      "normalised": "stin",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 245"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "þono",
+      "span": {
+        "start": 28,
+        "end": 33
+      },
+      "normalised": "þono",
+      "fvn": "þenna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 245"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "aft",
+      "span": {
+        "start": 34,
+        "end": 37
+      },
+      "normalised": "aft",
+      "fvn": "ept",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ept-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ept",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 245"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ept",
+              "url": "https://en.wiktionary.org/wiki/ept",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ept"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "þrunt",
+      "span": {
+        "start": 40,
+        "end": 46
+      },
+      "normalised": "þrunt",
+      "fvn": "Þrónd",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "sun",
+      "span": {
+        "start": 49,
+        "end": 52
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 245"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 53,
+        "end": 56
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 245"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

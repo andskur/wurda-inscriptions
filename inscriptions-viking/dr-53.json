@@ -1,0 +1,478 @@
+{
+  "format_version": 1,
+  "id": "dr-53",
+  "signum": "DR 53",
+  "rundata_signum": "DR 53",
+  "other_signa": [
+    "DK MJy 70"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Gylling",
+      "parish": "Gylling sn",
+      "district": "Hads hd, Nørrejylland",
+      "municipality": "Odder",
+      "country": "DK"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V Jelling",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A tuki : þurkisls| : |sun : raisi : stain : §B þansi : aft : ---... §C kuþan : auk · risbiik : sin : buruþur :",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "tuki : þurkisls| : |sun : raisi : stain :"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þansi : aft : ---..."
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kuþan : auk · risbiik : sin : buruþur :"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "RAK"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Toki \"Þorgisls sun resþi sten §B þænsi æft ... §C goþan ok \"<risbiik> sin broþur.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 53"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Tóki \"Þorgísls sonr reisti stein §B þenna ept ... §C góðan ok \"<risbiik> sinn bróður.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 53"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Tóki Þorgísl's son raised this stone §B in memory of ... §C good and <risbiik> his brother.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 53"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "tuki",
+      "span": {
+        "start": 4,
+        "end": 8
+      },
+      "normalised": "tuki",
+      "fvn": "Tóki",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "þurkisls",
+      "span": {
+        "start": 11,
+        "end": 20
+      },
+      "normalised": "þurkisls",
+      "fvn": "Þorgísls",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "sun",
+      "span": {
+        "start": 25,
+        "end": 28
+      },
+      "normalised": "sun",
+      "fvn": "sonr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonr",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 53"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "raisi",
+      "span": {
+        "start": 31,
+        "end": 36
+      },
+      "normalised": "raisi",
+      "fvn": "reisti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 53"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "stain",
+      "span": {
+        "start": 39,
+        "end": 44
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 53"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "þansi",
+      "span": {
+        "start": 51,
+        "end": 57
+      },
+      "normalised": "þansi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "aft",
+      "span": {
+        "start": 60,
+        "end": 63
+      },
+      "normalised": "aft",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "---...",
+      "span": {
+        "start": 66,
+        "end": 72
+      },
+      "normalised": "---...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 8,
+      "section": "§C",
+      "raw": "kuþan",
+      "span": {
+        "start": 77,
+        "end": 83
+      },
+      "normalised": "kuþan",
+      "fvn": "góðan",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/godr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "góðan",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 53"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "góðr",
+              "url": "https://en.wiktionary.org/wiki/g%C3%B3%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "góðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§C",
+      "raw": "auk",
+      "span": {
+        "start": 86,
+        "end": 89
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 53"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§C",
+      "raw": "risbiik",
+      "span": {
+        "start": 93,
+        "end": 100
+      },
+      "normalised": "risbiik",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§C",
+      "raw": "sin",
+      "span": {
+        "start": 103,
+        "end": 106
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 53"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§C",
+      "raw": "buruþur",
+      "span": {
+        "start": 109,
+        "end": 117
+      },
+      "normalised": "buruþur",
+      "fvn": "bróður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/brodir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bróður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 53"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "bróðir",
+              "url": "https://en.wiktionary.org/wiki/br%C3%B3%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "bróðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

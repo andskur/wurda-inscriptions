@@ -1,0 +1,596 @@
+{
+  "format_version": 1,
+  "id": "u-440",
+  "signum": "U 440",
+  "rundata_signum": "U 440 $",
+  "other_signa": [
+    "B 170",
+    "L 1556"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Odensala kyrka",
+      "parish": "Odensala sn",
+      "district": "Ärlinghundra hd",
+      "municipality": "Sigtuna",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[þo](r) · ok · siriþ · litu · kiara merki · eftiR · su^n sin · sihþor · kuþ · berhi · siulu · hans",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[þo](r) · ok · siriþ · litu · kiara merki · eftiR · su^n sin · sihþor · kuþ · berhi · siulu · hans"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Þorðr/\"Þorr/\"Þorn ok \"Sigrið letu gæra mærki æftiR sun sinn \"Sigþor(?)/\"Sigþorn(?). \"Guð bergi siolu hans.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 440 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Þórðr/\"Þórr/\"Þorn ok \"Sigríðr létu gera merki eptir son sinn \"Sigþór(?)/\"Sigþorn(?). \"Guð bjargi sálu hans.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 440 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Þórðr/Þórðr/Þorn and Sigríðr had the landmark made in memory of their son Sigþórr(?)/Sigþorn(?). May God save his soul.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 440 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[þo](r)",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "þor",
+      "fvn": "Þórðr/\"Þórr/\"Þorn",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ok",
+      "span": {
+        "start": 12,
+        "end": 14
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "siriþ",
+      "span": {
+        "start": 18,
+        "end": 24
+      },
+      "normalised": "siriþ",
+      "fvn": "Sigríðr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/sigridr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Sigríðr",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Sigríðr",
+              "url": "https://en.wiktionary.org/wiki/Sigr%C3%AD%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Sigríðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "litu",
+      "span": {
+        "start": 28,
+        "end": 32
+      },
+      "normalised": "litu",
+      "fvn": "létu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "létu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "kiara",
+      "span": {
+        "start": 36,
+        "end": 41
+      },
+      "normalised": "kiara",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gera",
+              "url": "https://en.wiktionary.org/wiki/gera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "gera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "merki",
+      "span": {
+        "start": 42,
+        "end": 47
+      },
+      "normalised": "merki",
+      "fvn": "merki",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/merki-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "merki",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "merki",
+              "url": "https://en.wiktionary.org/wiki/merki",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "merki"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "eftiR",
+      "span": {
+        "start": 51,
+        "end": 56
+      },
+      "normalised": "eftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "su^n",
+      "span": {
+        "start": 60,
+        "end": 64
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 65,
+        "end": 68
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "sihþor",
+      "span": {
+        "start": 72,
+        "end": 79
+      },
+      "normalised": "sihþor",
+      "fvn": "Sigþór(?)/\"Sigþorn(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "kuþ",
+      "span": {
+        "start": 83,
+        "end": 87
+      },
+      "normalised": "kuþ",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "berhi",
+      "span": {
+        "start": 91,
+        "end": 96
+      },
+      "normalised": "berhi",
+      "fvn": "bjargi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bjarga-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bjargi",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "bjarga",
+              "url": "https://en.wiktionary.org/wiki/bjarga",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "bjarga"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "siulu",
+      "span": {
+        "start": 100,
+        "end": 105
+      },
+      "normalised": "siulu",
+      "fvn": "sálu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sala-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sálu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sála",
+              "url": "https://en.wiktionary.org/wiki/s%C3%A1la",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sála"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "hans",
+      "span": {
+        "start": 109,
+        "end": 113
+      },
+      "normalised": "hans",
+      "fvn": "hans",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hans",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 440 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hann",
+              "url": "https://en.wiktionary.org/wiki/hann",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hann"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

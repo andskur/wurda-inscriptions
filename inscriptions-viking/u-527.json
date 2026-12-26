@@ -1,0 +1,641 @@
+{
+  "format_version": 1,
+  "id": "u-527",
+  "signum": "U 527",
+  "rundata_signum": "U 527 $",
+  "other_signa": [
+    "B 257",
+    "L 629"
+  ],
+  "object": {
+    "type": "fragment av runsten",
+    "object_type_sv": "fragment av runsten",
+    "object_type_en": "fragment of runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Frötuna kyrka",
+      "parish": "Frötuna sn",
+      "district": "Frötuna och Länna skeppslag",
+      "municipality": "Norrtälje",
+      "country": "SE"
+    },
+    "current_location": "I vapenhuset.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "· ayiti ... [...si] atir : faþu(r) ... ...(k) : sut : (o) : kutloti : hkni : o : syk[um : in : ur : basti] : buti : uhlmstan :",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "· ayiti ... [...si] atir : faþu(r) ... ...(k) : sut : (o) : kutloti : hkni : o : syk[um : in : ur : basti] : buti : uhlmstan :"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr3"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Øyndr ... [þann]si æftiR faður ... [to]k sott a \"Gutlandi, \"Hagni(?)/\"Agni(?) a \"Sikum(?). Hann(?) vaR bæzti bondi. \"Holmstæinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 527 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Eyndr ... [þenn]a eptir fôður ... [tó]k sótt á \"Gotlandi, \"Hagni(?)/\"Agni(?) á \"Sikum(?). Hann(?) var bezti bóndi. \"Holmsteinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 527 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Eyndr ... this in memory of ... father ... was taken ill on Gotland, Hagni(?)/Agni(?) of Sikum(?). He(?) was the best of husbandmen. Holmsteinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 527 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ayiti",
+      "span": {
+        "start": 3,
+        "end": 8
+      },
+      "normalised": "ayiti",
+      "fvn": "Eyndr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "[...si]",
+      "span": {
+        "start": 13,
+        "end": 20
+      },
+      "normalised": "...si",
+      "fvn": "[þenn]a",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "atir",
+      "span": {
+        "start": 21,
+        "end": 25
+      },
+      "normalised": "atir",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "faþu(r)",
+      "span": {
+        "start": 28,
+        "end": 36
+      },
+      "normalised": "faþur",
+      "fvn": "fôður",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "...(k)",
+      "span": {
+        "start": 41,
+        "end": 47
+      },
+      "normalised": "...k",
+      "fvn": "[tó]k",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "sut",
+      "span": {
+        "start": 50,
+        "end": 53
+      },
+      "normalised": "sut",
+      "fvn": "sótt",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sott-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sótt",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sótt",
+              "url": "https://en.wiktionary.org/wiki/s%C3%B3tt",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sótt"
+            }
+          ]
+        },
+        {
+          "entry": "non/suga-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sótt",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "súga",
+              "url": "https://en.wiktionary.org/wiki/s%C3%BAga",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "súga"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "(o)",
+      "span": {
+        "start": 56,
+        "end": 59
+      },
+      "normalised": "o",
+      "fvn": "á",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "kutloti",
+      "span": {
+        "start": 62,
+        "end": 69
+      },
+      "normalised": "kutloti",
+      "fvn": "Gotlandi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "hkni",
+      "span": {
+        "start": 72,
+        "end": 76
+      },
+      "normalised": "hkni",
+      "fvn": "Hagni(?)/\"Agni(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "o",
+      "span": {
+        "start": 79,
+        "end": 80
+      },
+      "normalised": "o",
+      "fvn": "á",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/a-10",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-11",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-7",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-8",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-9",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/aer-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ær",
+              "url": "https://en.wiktionary.org/wiki/%C3%A6r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ær"
+            }
+          ]
+        },
+        {
+          "entry": "non/ai-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ái",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1i",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ái"
+            }
+          ]
+        },
+        {
+          "entry": "non/o-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ǫ́",
+              "url": "https://en.wiktionary.org/wiki/%C7%AB%CC%81",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ǫ́"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "syk[um",
+      "span": {
+        "start": 83,
+        "end": 89
+      },
+      "normalised": "sykum",
+      "fvn": "Sikum(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "in",
+      "span": {
+        "start": 92,
+        "end": 94
+      },
+      "normalised": "in",
+      "fvn": "Hann(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "ur",
+      "span": {
+        "start": 97,
+        "end": 99
+      },
+      "normalised": "ur",
+      "fvn": "var",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "var",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vera",
+              "url": "https://en.wiktionary.org/wiki/vera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "vera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "basti]",
+      "span": {
+        "start": 102,
+        "end": 108
+      },
+      "normalised": "basti",
+      "fvn": "bezti",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "buti",
+      "span": {
+        "start": 111,
+        "end": 115
+      },
+      "normalised": "buti",
+      "fvn": "bóndi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bondi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bóndi",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 527 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "bóndi",
+              "url": "https://en.wiktionary.org/wiki/b%C3%B3ndi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "bóndi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "uhlmstan",
+      "span": {
+        "start": 118,
+        "end": 126
+      },
+      "normalised": "uhlmstan",
+      "fvn": "Holmsteinn",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

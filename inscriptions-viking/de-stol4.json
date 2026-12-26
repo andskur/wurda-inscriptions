@@ -1,0 +1,335 @@
+{
+  "format_version": 1,
+  "id": "de-stol4",
+  "signum": "DE StOl4",
+  "rundata_signum": "DE StOl4",
+  "other_signa": [],
+  "object": {
+    "type": "runben",
+    "object_type_sv": "runben",
+    "object_type_en": "runic bone",
+    "material_type": "ben/horn",
+    "material_type_sv": "ben/horn",
+    "material_type_en": "bone/horn",
+    "material": "ben",
+    "material_sv": "ben",
+    "material_en": "bone",
+    "find_place": {
+      "place": "Oldenburg",
+      "parish": "Stadt Oldenburg",
+      "district": "Kreis Ostholstein (Schleswig-Holstein), Tyskland",
+      "municipality": "Oldenburg",
+      "country": "DE"
+    },
+    "current_location": "Stiftung Schleswig-Holsteinische Landesmuseen Schloß Gottorf (Museumsnr. 08 09 071 KM)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V s 1000-t",
+    "period": "viking",
+    "year_from": 1067,
+    "year_to": 1099,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A abi : bataba : iestaba §B kukr : kuc kutu ¶ kys",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "abi : bataba : iestaba"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kukr : kuc kutu"
+          },
+          {
+            "index": 1,
+            "text": "kys"
+          }
+        ]
+      }
+    ],
+    "rune_variant": [
+      "short-twig"
+    ],
+    "rune_types_raw": "kortkvist-s translittererad \"c\"",
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A ... ... ... §B KukR kyss kuntu, kyss!",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DE StOl4"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A ... ... ... §B Kúkr kyss kuntu, kyss!",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DE StOl4"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A ... ... ... §B Prick kiss the cunt, kiss!",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DE StOl4"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "abi",
+      "span": {
+        "start": 4,
+        "end": 7
+      },
+      "normalised": "abi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "bataba",
+      "span": {
+        "start": 10,
+        "end": 16
+      },
+      "normalised": "bataba",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "iestaba",
+      "span": {
+        "start": 19,
+        "end": 26
+      },
+      "normalised": "iestaba",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "kukr",
+      "span": {
+        "start": 31,
+        "end": 35
+      },
+      "normalised": "kukr",
+      "fvn": "Kúkr",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "kuc",
+      "span": {
+        "start": 38,
+        "end": 41
+      },
+      "normalised": "kuc",
+      "fvn": "kyss",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kjosa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "kyss",
+          "why": "not in verified word list (2 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DE StOl4"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kjósa",
+              "url": "https://en.wiktionary.org/wiki/kj%C3%B3sa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kjósa"
+            }
+          ]
+        },
+        {
+          "entry": "non/kyssa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "kyss",
+          "why": "not in verified word list (2 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DE StOl4"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kyssa",
+              "url": "https://en.wiktionary.org/wiki/kyssa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kyssa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "kutu",
+      "span": {
+        "start": 42,
+        "end": 46
+      },
+      "normalised": "kutu",
+      "fvn": "kuntu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kunta-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kuntu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DE StOl4"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kunta",
+              "url": "https://en.wiktionary.org/wiki/kunta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kunta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "kys",
+      "span": {
+        "start": 50,
+        "end": 53
+      },
+      "normalised": "kys",
+      "fvn": "kyss",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kjosa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "kyss",
+          "why": "not in verified word list (2 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DE StOl4"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kjósa",
+              "url": "https://en.wiktionary.org/wiki/kj%C3%B3sa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kjósa"
+            }
+          ]
+        },
+        {
+          "entry": "non/kyssa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "kyss",
+          "why": "not in verified word list (2 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DE StOl4"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kyssa",
+              "url": "https://en.wiktionary.org/wiki/kyssa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kyssa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,973 @@
+{
+  "format_version": 1,
+  "id": "so-159",
+  "signum": "Sö 159",
+  "rundata_signum": "Sö 159 $",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Österberga",
+      "parish": "Runtuna sn",
+      "district": "Rönö hd",
+      "municipality": "Nyköping",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": ": ikialtr : ak : aluiR : raisþu : stain : þansi : at : þurbiurn : faþur : sin : han uaistr hafR/(a)fR uf/(u)f uaRit leki ¶ rorikR · kumytr biu · kunlaifR hiuk ru-aR",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": ": ikialtr : ak : aluiR : raisþu : stain : þansi : at : þurbiurn : faþur : sin : han uaistr hafR/(a)fR uf/(u)f uaRit leki ¶ rorikR · kumytr biu · kunlaifR hiuk ru-aR"
+          }
+        ]
+      }
+    ],
+    "rune_variant": [
+      "long-branch",
+      "staveless"
+    ],
+    "rune_types_raw": "långkvist och stavlösa",
+    "style": "Pr1? [Källström 2007a:362]"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Ingialdr ok \"AlveR/\"ØlveR ræisþu stæin þannsi at \"Þorbiorn, faður sinn. Hann vestr hafR of vaRit længi. \"HrøRikR(?), \"Guðmundr(?), \"<biu>. \"GunnlæifR hiogg ru[n]aR.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Sö 159 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Ingjaldr ok \"Ôlvir reistu stein þenna at \"Þorbjôrn, fôður sinn. Hann vestr hefir of verit lengi. \"Hrœríkr(?), \"Guðmundr(?), \"<biu>. \"Gunnleifr hjogg rú[n]ar.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Sö 159 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ingjaldr and Ôlvir raised this stone in memory of Þorbjôrn, their father. He has been long in the west. Hrœríkr(?), Guðmundr(?), <biu>. Gunnleifr cut the runes.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Sö 159 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ikialtr",
+      "span": {
+        "start": 2,
+        "end": 9
+      },
+      "normalised": "ikialtr",
+      "fvn": "Ingjaldr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/ingjaldr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Ingjaldr",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Ingjaldr",
+              "url": "https://en.wiktionary.org/wiki/Ingjaldr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Ingjaldr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ak",
+      "span": {
+        "start": 12,
+        "end": 14
+      },
+      "normalised": "ak",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "aluiR",
+      "span": {
+        "start": 17,
+        "end": 22
+      },
+      "normalised": "aluiR",
+      "fvn": "Ôlvir",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "raisþu",
+      "span": {
+        "start": 25,
+        "end": 32
+      },
+      "normalised": "raisþu",
+      "fvn": "reistu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reistu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "stain",
+      "span": {
+        "start": 35,
+        "end": 40
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "þansi",
+      "span": {
+        "start": 43,
+        "end": 49
+      },
+      "normalised": "þansi",
+      "fvn": "þenna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "at",
+      "span": {
+        "start": 52,
+        "end": 54
+      },
+      "normalised": "at",
+      "fvn": "at",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/at-10",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-5",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-6",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-7",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "át",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1t",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "át"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-8",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-9",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/eta-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eta",
+              "url": "https://en.wiktionary.org/wiki/eta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "þurbiurn",
+      "span": {
+        "start": 57,
+        "end": 66
+      },
+      "normalised": "þurbiurn",
+      "fvn": "Þorbjôrn",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/thorbjorn-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Þorbjôrn",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Þorbjǫrn",
+              "url": "https://en.wiktionary.org/wiki/%C3%9Eorbj%C7%ABrn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Þorbjǫrn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "faþur",
+      "span": {
+        "start": 69,
+        "end": 75
+      },
+      "normalised": "faþur",
+      "fvn": "fôður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fadir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fôður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "faðir",
+              "url": "https://en.wiktionary.org/wiki/fa%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "faðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 78,
+        "end": 81
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "han",
+      "span": {
+        "start": 84,
+        "end": 87
+      },
+      "normalised": "han",
+      "fvn": "Hann",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Hann",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hann",
+              "url": "https://en.wiktionary.org/wiki/hann",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hann"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "uaistr",
+      "span": {
+        "start": 88,
+        "end": 94
+      },
+      "normalised": "uaistr",
+      "fvn": "vestr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vestr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "vestr",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vestr",
+              "url": "https://en.wiktionary.org/wiki/vestr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "vestr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "hafR/(a)fR",
+      "span": {
+        "start": 95,
+        "end": 105
+      },
+      "normalised": "hafR/afR",
+      "fvn": "hefir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "uf/(u)f",
+      "span": {
+        "start": 106,
+        "end": 113
+      },
+      "normalised": "uf/uf",
+      "fvn": "of",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "uaRit",
+      "span": {
+        "start": 114,
+        "end": 119
+      },
+      "normalised": "uaRit",
+      "fvn": "verit",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ver-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "verit",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ver",
+              "url": "https://en.wiktionary.org/wiki/ver",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ver"
+            }
+          ]
+        },
+        {
+          "entry": "non/ver-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "verit",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ver",
+              "url": "https://en.wiktionary.org/wiki/ver",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ver"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "leki",
+      "span": {
+        "start": 120,
+        "end": 124
+      },
+      "normalised": "leki",
+      "fvn": "lengi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lengi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lengi",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 159 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lengi",
+              "url": "https://en.wiktionary.org/wiki/lengi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lengi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "rorikR",
+      "span": {
+        "start": 128,
+        "end": 134
+      },
+      "normalised": "rorikR",
+      "fvn": "Hrœríkr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 17,
+      "section": "A",
+      "raw": "kumytr",
+      "span": {
+        "start": 138,
+        "end": 144
+      },
+      "normalised": "kumytr",
+      "fvn": "Guðmundr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 18,
+      "section": "A",
+      "raw": "biu",
+      "span": {
+        "start": 145,
+        "end": 148
+      },
+      "normalised": "biu",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 19,
+      "section": "A",
+      "raw": "kunlaifR",
+      "span": {
+        "start": 152,
+        "end": 160
+      },
+      "normalised": "kunlaifR",
+      "fvn": "Gunnleifr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 20,
+      "section": "A",
+      "raw": "hiuk",
+      "span": {
+        "start": 161,
+        "end": 165
+      },
+      "normalised": "hiuk",
+      "fvn": "hjogg",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 21,
+      "section": "A",
+      "raw": "ru-aR",
+      "span": {
+        "start": 166,
+        "end": 171
+      },
+      "normalised": "ru-aR",
+      "fvn": "rú[n]ar",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

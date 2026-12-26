@@ -1,0 +1,393 @@
+{
+  "format_version": 1,
+  "id": "u-1008",
+  "signum": "U 1008",
+  "rundata_signum": "U 1008 $",
+  "other_signa": [
+    "B 534",
+    "L 295"
+  ],
+  "object": {
+    "type": "fragment av runsten",
+    "object_type_sv": "fragment av runsten",
+    "object_type_en": "fragment of runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "ljus gråröd granit",
+    "material_sv": "ljus gråröd granit",
+    "material_en": null,
+    "find_place": {
+      "place": "Västerberga",
+      "parish": "Rasbo sn",
+      "district": "Rasbo hd",
+      "municipality": "Uppsala",
+      "country": "SE"
+    },
+    "current_location": "I vapenhuset i Rasbo kyrka.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[kuni lit · rasa · stain · e]ftiR ki---uku · kunu [sino ·] (k)uþ h[ialbi ont en]or",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[kuni lit · rasa · stain · e]ftiR ki---uku · kunu [sino ·] (k)uþ h[ialbi ont en]or"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr4"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Gunni let ræisa stæin æftiR \"Gi[nnla]ugu, konu sina. \"Guð hialpi and hennaR.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 1008 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Gunni lét reisa stein eptir \"Gi[nnla]ugu, konu sína. \"Guð hjalpi ônd hennar.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 1008 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Gunni had the stone raised in memory of Ginnlaug, his wife. May God help her spirit.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 1008 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[kuni",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "kuni",
+      "fvn": "Gunni",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "lit",
+      "span": {
+        "start": 6,
+        "end": 9
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 1008 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "rasa",
+      "span": {
+        "start": 13,
+        "end": 17
+      },
+      "normalised": "rasa",
+      "fvn": "reisa",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisa",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 1008 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "stain",
+      "span": {
+        "start": 21,
+        "end": 26
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 1008 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "e]ftiR",
+      "span": {
+        "start": 30,
+        "end": 36
+      },
+      "normalised": "eftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "ki---uku",
+      "span": {
+        "start": 37,
+        "end": 45
+      },
+      "normalised": "ki---uku",
+      "fvn": "Gi[nnla]ugu",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "kunu",
+      "span": {
+        "start": 49,
+        "end": 53
+      },
+      "normalised": "kunu",
+      "fvn": "konu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kona-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "konu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 1008 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kona",
+              "url": "https://en.wiktionary.org/wiki/kona",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kona"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "[sino",
+      "span": {
+        "start": 54,
+        "end": 59
+      },
+      "normalised": "sino",
+      "fvn": "sína",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "(k)uþ",
+      "span": {
+        "start": 64,
+        "end": 70
+      },
+      "normalised": "kuþ",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "h[ialbi",
+      "span": {
+        "start": 71,
+        "end": 78
+      },
+      "normalised": "hialbi",
+      "fvn": "hjalpi",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "ont",
+      "span": {
+        "start": 79,
+        "end": 82
+      },
+      "normalised": "ont",
+      "fvn": "ônd",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ond-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ônd",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 1008 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ǫnd",
+              "url": "https://en.wiktionary.org/wiki/%C7%ABnd",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ǫnd"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "en]or",
+      "span": {
+        "start": 83,
+        "end": 88
+      },
+      "normalised": "enor",
+      "fvn": "hennar",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

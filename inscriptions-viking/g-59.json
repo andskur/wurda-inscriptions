@@ -1,0 +1,298 @@
+{
+  "format_version": 1,
+  "id": "g-59",
+  "signum": "G 59",
+  "rundata_signum": "G 59 $",
+  "other_signa": [
+    "L 1575"
+  ],
+  "object": {
+    "type": "bildsten med runor",
+    "object_type_sv": "bildsten med runor",
+    "object_type_en": "picture stone with runes",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Hablingbo kyrka",
+      "parish": "Hablingbo sn",
+      "district": "Hablinge ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I tornkammaren.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V 1000-t",
+    "period": "viking",
+    "year_from": 1000,
+    "year_to": 1099,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "· hlkaiR · auk · frusti · a-(k) · atli · (þ)... ... · heftiR in...- · iþiuf... ...ku-n ·",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "· hlkaiR · auk · frusti · a-(k) · atli · (þ)... ... · heftiR in...- · iþiuf... ...ku-n ·"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr3"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"HallgæiRR/\"HæilgæiRR ok \"Frosti ok \"Atli(?) þ[æiR](?) ... æftiR ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 59 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Hallgeirr/\"Heilgeirr ok \"Frosti ok \"Atli(?) þ[eir](?) ... eptir ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 59 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Hallgeirr/Heilgeirr and Frosti and Atli(?), they(?) ... in memory of ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 59 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "hlkaiR",
+      "span": {
+        "start": 3,
+        "end": 9
+      },
+      "normalised": "hlkaiR",
+      "fvn": "Hallgeirr/\"Heilgeirr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 13,
+        "end": 16
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 59 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "frusti",
+      "span": {
+        "start": 20,
+        "end": 26
+      },
+      "normalised": "frusti",
+      "fvn": "Frosti",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/frosti-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Frosti",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 59 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Frosti",
+              "url": "https://en.wiktionary.org/wiki/Frosti",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Frosti"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "a-(k)",
+      "span": {
+        "start": 30,
+        "end": 35
+      },
+      "normalised": "a-k",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "atli",
+      "span": {
+        "start": 39,
+        "end": 43
+      },
+      "normalised": "atli",
+      "fvn": "Atli(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "(þ)...",
+      "span": {
+        "start": 47,
+        "end": 54
+      },
+      "normalised": "þ...",
+      "fvn": "þ[eir](?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "heftiR",
+      "span": {
+        "start": 62,
+        "end": 68
+      },
+      "normalised": "heftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 59 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "in...-",
+      "span": {
+        "start": 69,
+        "end": 75
+      },
+      "normalised": "in...-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "iþiuf...",
+      "span": {
+        "start": 79,
+        "end": 88
+      },
+      "normalised": "iþiuf...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "...ku-n",
+      "span": {
+        "start": 89,
+        "end": 96
+      },
+      "normalised": "...ku-n",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

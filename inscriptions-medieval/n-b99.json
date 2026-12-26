@@ -1,0 +1,308 @@
+{
+  "format_version": 1,
+  "id": "n-b99",
+  "signum": "N B99",
+  "rundata_signum": "N B99 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "rund pinne",
+    "object_type_sv": "rund pinne",
+    "object_type_en": "round stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Søndre Engelgården, Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 0/16413a",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1300",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1300,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "at(a^r)i sk^yldi a^uþ foltu| |una þæims lifom u--",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "at(a^r)i sk^yldi a^uþ foltu| |una þæims lifom u--"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Aldri skyldi \"Auðr fôldu unna þeim's lyfum u[nnu].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B99 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Aldri skyldi \"Auðr fôldu unna þeim's lyfum u[nnu].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B99 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Never should the woman (= I) love them who resisted magic.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B99 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "at(a^r)i",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "atari",
+      "fvn": "Aldri",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "sk^yldi",
+      "span": {
+        "start": 9,
+        "end": 16
+      },
+      "normalised": "skyldi",
+      "fvn": "skyldi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/skulu-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "skyldi",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B99 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "skulu",
+              "url": "https://en.wiktionary.org/wiki/skulu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "skulu"
+            }
+          ]
+        },
+        {
+          "entry": "non/skyldr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "skyldi",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B99 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "skyldr",
+              "url": "https://en.wiktionary.org/wiki/skyldr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "skyldr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "a^uþ",
+      "span": {
+        "start": 17,
+        "end": 22
+      },
+      "normalised": "auþ",
+      "fvn": "Auðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "foltu",
+      "span": {
+        "start": 23,
+        "end": 28
+      },
+      "normalised": "foltu",
+      "fvn": "fôldu",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "una",
+      "span": {
+        "start": 31,
+        "end": 34
+      },
+      "normalised": "una",
+      "fvn": "unna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/unna-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "unna",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B99 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "unna",
+              "url": "https://en.wiktionary.org/wiki/unna",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "unna"
+            }
+          ]
+        },
+        {
+          "entry": "non/unnr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "unna",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B99 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "unnr",
+              "url": "https://en.wiktionary.org/wiki/unnr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "unnr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "þæims",
+      "span": {
+        "start": 35,
+        "end": 42
+      },
+      "normalised": "þæims",
+      "fvn": "þeim's",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "lifom",
+      "span": {
+        "start": 43,
+        "end": 48
+      },
+      "normalised": "lifom",
+      "fvn": "lyfum",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "u--",
+      "span": {
+        "start": 49,
+        "end": 52
+      },
+      "normalised": "u--",
+      "fvn": "u[nnu]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

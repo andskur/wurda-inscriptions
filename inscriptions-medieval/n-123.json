@@ -1,0 +1,215 @@
+{
+  "format_version": 1,
+  "id": "n-123",
+  "signum": "N 123",
+  "rundata_signum": "N 123 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "träinskrift",
+    "object_type_sv": "träinskrift",
+    "object_type_en": "wood inscription",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Ål kirke",
+      "parish": "Ål sn",
+      "district": "Buskerud fylke",
+      "municipality": "Ål",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (nr. 10593)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þeta hefir æyitr",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þeta hefir æyitr"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Þetta hefir \"Eyvindr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 123 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Þetta hefir \"Eyvindr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 123 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Eyvindr has this ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 123 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "þeta",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "þeta",
+      "fvn": "Þetta",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þetta",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 123 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "hefir",
+      "span": {
+        "start": 6,
+        "end": 11
+      },
+      "normalised": "hefir",
+      "fvn": "hefir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hafa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hefir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 123 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hafa",
+              "url": "https://en.wiktionary.org/wiki/hafa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hafa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "æyitr",
+      "span": {
+        "start": 12,
+        "end": 18
+      },
+      "normalised": "æyitr",
+      "fvn": "Eyvindr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/eyvindr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Eyvindr",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 123 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Eyvindr",
+              "url": "https://en.wiktionary.org/wiki/Eyvindr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Eyvindr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

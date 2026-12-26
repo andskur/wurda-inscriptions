@@ -1,0 +1,241 @@
+{
+  "format_version": 1,
+  "id": "n-320",
+  "signum": "N 320",
+  "rundata_signum": "N 320 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "träinskrift",
+    "object_type_sv": "träinskrift",
+    "object_type_en": "wood inscription",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Urnes kirke",
+      "parish": "Solvorn sn",
+      "district": "Sogn og Fjordane fylke",
+      "municipality": "Luster",
+      "country": "NO"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[ha^ld](i) (÷) (h)(i)(n) (÷) hæ^lhi ÷ d(r)oti(n) ÷ h",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[ha^ld](i) (÷) (h)(i)(n) (÷) hæ^lhi ÷ d(r)oti(n) ÷ h"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Haldi hinn helga dróttinn h[ônd]",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 320 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Haldi hinn helga dróttinn h[ônd]",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 320 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "may the holy Lord hold (His) hand",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 320 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "[ha^ld](i)",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": "haldi",
+      "fvn": "Haldi",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "(h)(i)(n)",
+      "span": {
+        "start": 16,
+        "end": 25
+      },
+      "normalised": "hin",
+      "fvn": "hinn",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "hæ^lhi",
+      "span": {
+        "start": 31,
+        "end": 38
+      },
+      "normalised": "hælhi",
+      "fvn": "helga",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/heilagr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "helga",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 320 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "heilagr",
+              "url": "https://en.wiktionary.org/wiki/heilagr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "heilagr"
+            }
+          ]
+        },
+        {
+          "entry": "non/helga-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "helga",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 320 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "helga",
+              "url": "https://en.wiktionary.org/wiki/helga",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "helga"
+            }
+          ]
+        },
+        {
+          "entry": "non/helgr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "helga",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 320 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "helgr",
+              "url": "https://en.wiktionary.org/wiki/helgr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "helgr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "d(r)oti(n)",
+      "span": {
+        "start": 42,
+        "end": 52
+      },
+      "normalised": "drotin",
+      "fvn": "dróttinn",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "h",
+      "span": {
+        "start": 56,
+        "end": 57
+      },
+      "normalised": "h",
+      "fvn": "h[ônd]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

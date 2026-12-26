@@ -1,0 +1,181 @@
+{
+  "format_version": 1,
+  "id": "u-442",
+  "signum": "U 442",
+  "rundata_signum": "U 442 $",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "blågrå",
+    "material_sv": "blågrå",
+    "material_en": null,
+    "find_place": {
+      "place": "Prästgården",
+      "parish": "Odensala sn",
+      "district": "Ärlinghundra hd",
+      "municipality": "Sigtuna",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "b(r)usi ' u[k] (þ)(u)...(m)...n(t)(r) ...-tu rit... ... faþu... ...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "b(r)usi ' u[k] (þ)(u)...(m)...n(t)(r) ...-tu rit... ... faþu... ..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "?"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Brusi ok \"Þo[r]m[u]ndr [le]tu rett[a] ... faðu[r] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 442 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Brúsi ok \"Þo[r]m[u]ndr [lé]tu rétt[a] ... fôðu[r] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 442 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Brúsi and Þormundr had the stone erected ... (their) father.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 442 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "b(r)usi",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "brusi",
+      "fvn": "Brúsi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "u[k]",
+      "span": {
+        "start": 10,
+        "end": 14
+      },
+      "normalised": "uk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "(þ)(u)...(m)...n(t)(r)",
+      "span": {
+        "start": 15,
+        "end": 38
+      },
+      "normalised": "þu...m...ntr",
+      "fvn": "Þo[r]m[u]ndr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "...-tu",
+      "span": {
+        "start": 39,
+        "end": 45
+      },
+      "normalised": "...-tu",
+      "fvn": "[lé]tu",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "rit...",
+      "span": {
+        "start": 46,
+        "end": 52
+      },
+      "normalised": "rit...",
+      "fvn": "rétt[a]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "faþu...",
+      "span": {
+        "start": 57,
+        "end": 65
+      },
+      "normalised": "faþu...",
+      "fvn": "fôðu[r]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

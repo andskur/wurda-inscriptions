@@ -1,0 +1,165 @@
+{
+  "format_version": 1,
+  "id": "n-304",
+  "signum": "N 304",
+  "rundata_signum": "N 304 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "träinskrift",
+    "object_type_sv": "träinskrift",
+    "object_type_en": "wood inscription",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Fortun kirke",
+      "parish": "Fortun sn",
+      "district": "Sogn og Fjordane fylke",
+      "municipality": "Luster",
+      "country": "NO"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "hika ihkiporh (þ)",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "hika ihkiporh (þ)"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Helga(?), \"Ingibjôrg ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 304 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Helga(?), \"Ingibjôrg ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 304 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Helga, / Holy(?) Ingibjôrg ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 304 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "hika",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "hika",
+      "fvn": "Helga(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ihkiporh",
+      "span": {
+        "start": 5,
+        "end": 13
+      },
+      "normalised": "ihkiporh",
+      "fvn": "Ingibjôrg",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/ingibjorg-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Ingibjǫrg",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 304 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Ingibjǫrg",
+              "url": "https://en.wiktionary.org/wiki/Ingibj%C7%ABrg",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Ingibjǫrg"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "(þ)",
+      "span": {
+        "start": 14,
+        "end": 18
+      },
+      "normalised": "þ",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "format_version": 1,
+  "id": "n-b489",
+  "signum": "N B489",
+  "rundata_signum": "N B489 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "spik",
+    "object_type_sv": "spik",
+    "object_type_en": "nail",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 0/46571",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A (k)(r)--(e)k : kona · kanik : (o)- §B ar(i) : lakaþi : unim(e)(r)(k)- §C : (m) : ka(u)nostof^nakraunosta-",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(k)(r)--(e)k : kona · kanik : (o)-"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ar(i) : lakaþi : unim(e)(r)(k)-"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": ": (m) : ka(u)nostof^nakraunosta-"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A ... kona kanik ... §B \"Ari lagaði ... §C ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B489 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A ... kona kanik ... §B \"Ari lagaði ... §C ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B489 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "[Norska] §A ... kona kanik ... §B Are bryggde ... §C ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B489 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "(k)(r)--(e)k",
+      "span": {
+        "start": 4,
+        "end": 16
+      },
+      "normalised": "kr--ek",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "kona",
+      "span": {
+        "start": 19,
+        "end": 23
+      },
+      "normalised": "kona",
+      "fvn": "kona",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kona-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kona",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B489 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kona",
+              "url": "https://en.wiktionary.org/wiki/kona",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kona"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "kanik",
+      "span": {
+        "start": 27,
+        "end": 32
+      },
+      "normalised": "kanik",
+      "fvn": "kanik",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "(o)-",
+      "span": {
+        "start": 35,
+        "end": 39
+      },
+      "normalised": "o-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "ar(i)",
+      "span": {
+        "start": 44,
+        "end": 49
+      },
+      "normalised": "ari",
+      "fvn": "Ari",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "lakaþi",
+      "span": {
+        "start": 52,
+        "end": 59
+      },
+      "normalised": "lakaþi",
+      "fvn": "lagaði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/laga-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lagaði",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B489 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "laga",
+              "url": "https://en.wiktionary.org/wiki/laga",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "laga"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "unim(e)(r)(k)-",
+      "span": {
+        "start": 62,
+        "end": 76
+      },
+      "normalised": "unimerk-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "§C",
+      "raw": "(m)",
+      "span": {
+        "start": 83,
+        "end": 86
+      },
+      "normalised": "m",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§C",
+      "raw": "ka(u)nostof^nakraunosta-",
+      "span": {
+        "start": 89,
+        "end": 113
+      },
+      "normalised": "kaunostofnakraunosta-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "id": "dr-105",
+  "signum": "DR 105",
+  "rundata_signum": "DR 105",
+  "other_signa": [
+    "DK MJy 44"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Laurbjerg",
+      "parish": "Laurbjerg sn",
+      "district": "Galten hd, Nørrejylland",
+      "municipality": "Favrskov",
+      "country": "DK"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V för-Jelling",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A bulnaus| |sanstai(n) §B uili",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "bulnaus| |sanstai(n)"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "uili"
+          }
+        ]
+      }
+    ],
+    "rune_variant": [
+      "short-twig"
+    ],
+    "rune_types_raw": "kortkvist-a och -n",
+    "style": "RAK"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Bolnøts(?) sansten(?). §B \"Willi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 105"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Bólnauts(?) sannsteinn(?). §B \"Villi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 105"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Bólnautrs(?) true(?) stone(?). §B Villi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 105"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "bulnaus",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "bulnaus",
+      "fvn": "Bólnauts(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "sanstai(n)",
+      "span": {
+        "start": 14,
+        "end": 24
+      },
+      "normalised": "sanstain",
+      "fvn": "sannsteinn(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "uili",
+      "span": {
+        "start": 29,
+        "end": 33
+      },
+      "normalised": "uili",
+      "fvn": "Villi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

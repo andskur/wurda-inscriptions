@@ -1,0 +1,298 @@
+{
+  "format_version": 1,
+  "id": "vg-64",
+  "signum": "Vg 64",
+  "rundata_signum": "Vg 64 †M",
+  "other_signa": [
+    "L 1689"
+  ],
+  "language": "non",
+  "object": {
+    "type": "trapetsforming gravhäll",
+    "object_type_sv": "trapetsforming gravhäll",
+    "object_type_en": "trapezoid grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "sandsten",
+    "material_sv": "sandsten",
+    "material_en": "sandstone",
+    "find_place": {
+      "place": "Jungs gamla kyrka",
+      "parish": "Jungs sn",
+      "district": "Skånings hd",
+      "municipality": "Vara",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M 1200-t",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1299,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[· hær : ligr aur mattiosa · sun : af · føtto-]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[· hær : ligr aur mattiosa · sun : af · føtto-]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Her liggR \"AvæiRR(?), \"Mattiasa sunn, af \"<føtto->.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 64 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Hér liggr \"Ávarr(?), \"Mattiasar sonr, af \"<føtto->.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 64 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Here lies Ávarrr(?), Mattias' son, of <føtto->.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 64 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "hær",
+      "span": {
+        "start": 4,
+        "end": 8
+      },
+      "normalised": "hær",
+      "fvn": "Hér",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/her-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hér",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 64 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hér",
+              "url": "https://en.wiktionary.org/wiki/h%C3%A9r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hér"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ligr",
+      "span": {
+        "start": 11,
+        "end": 15
+      },
+      "normalised": "ligr",
+      "fvn": "liggr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/liggja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "liggr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 64 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "liggja",
+              "url": "https://en.wiktionary.org/wiki/liggja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "liggja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "aur",
+      "span": {
+        "start": 16,
+        "end": 19
+      },
+      "normalised": "aur",
+      "fvn": "Ávarr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "mattiosa",
+      "span": {
+        "start": 20,
+        "end": 28
+      },
+      "normalised": "mattiosa",
+      "fvn": "Mattiasar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "sun",
+      "span": {
+        "start": 32,
+        "end": 35
+      },
+      "normalised": "sun",
+      "fvn": "sonr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 64 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "af",
+      "span": {
+        "start": 38,
+        "end": 40
+      },
+      "normalised": "af",
+      "fvn": "af",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/af-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "af",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 64 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "af",
+              "url": "https://en.wiktionary.org/wiki/af",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "af"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "føtto-]",
+      "span": {
+        "start": 44,
+        "end": 52
+      },
+      "normalised": "føtto-",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

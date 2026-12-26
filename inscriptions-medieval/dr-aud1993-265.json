@@ -1,0 +1,185 @@
+{
+  "format_version": 1,
+  "id": "dr-aud1993-265",
+  "signum": "DR AUD1993;265",
+  "rundata_signum": "DR AUD1993;265 M",
+  "other_signa": [
+    "DR AUD1993",
+    "C",
+    "DK Sj 18"
+  ],
+  "language": "non",
+  "object": {
+    "type": "liten remsa, amulett",
+    "object_type_sv": "liten remsa, amulett",
+    "object_type_en": "small strip, amulet",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "bly",
+    "material_sv": "bly",
+    "material_en": "lead",
+    "find_place": {
+      "place": "Høje Taastrup, kirkegården",
+      "parish": "Høje Tåstrup sn",
+      "district": "Smørum hd, Sjælland",
+      "municipality": "Høje-Taastrup",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet (D 414/1993)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A + --(-)---nes markus (l)ukas + §B + -t(a)(s)(n)sius : gr^amaton",
+    "ornamental": false,
+    "rune_variant": [
+      "short-twig"
+    ],
+    "rune_types_raw": "kortkvist-s",
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ --(-)---nes markus (l)ukas +"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ -t(a)(s)(n)sius : gr^amaton"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"[Johan]nes \"Marcus \"Lucas §B \"Dionysius(?) [tetra]grammaton.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR AUD1993;265 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"[Johan]nes \"Marcus \"Lucas §B \"Dionysius(?) [tetra]grammaton.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR AUD1993;265 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A John, Mark, Luke. §B Dionysius(?) Tetragrammaton.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR AUD1993;265 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "--(-)---nes",
+      "span": {
+        "start": 6,
+        "end": 17
+      },
+      "normalised": "------nes",
+      "fvn": "[Johan]nes",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "markus",
+      "span": {
+        "start": 18,
+        "end": 24
+      },
+      "normalised": "markus",
+      "fvn": "Marcus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "(l)ukas",
+      "span": {
+        "start": 25,
+        "end": 32
+      },
+      "normalised": "lukas",
+      "fvn": "Lucas",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "-t(a)(s)(n)sius",
+      "span": {
+        "start": 41,
+        "end": 56
+      },
+      "normalised": "-tasnsius",
+      "fvn": "Dionysius(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "gr^amaton",
+      "span": {
+        "start": 59,
+        "end": 68
+      },
+      "normalised": "gramaton",
+      "fvn": "[tetra]grammaton",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

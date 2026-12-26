@@ -1,0 +1,287 @@
+{
+  "format_version": 1,
+  "id": "u-721",
+  "signum": "U 721",
+  "rundata_signum": "U 721",
+  "other_signa": [
+    "B 586",
+    "L 689"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "röd sandsten",
+    "material_sv": "röd sandsten",
+    "material_en": "red sandstone",
+    "find_place": {
+      "place": "Löts kyrka",
+      "parish": "Löts sn",
+      "district": "Trögds hd",
+      "municipality": "Enköping",
+      "country": "SE"
+    },
+    "current_location": "I en nisch t.h. om altaret.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "· ikikirþ · l... ... · boanta · hulmfiþaR · boþur · terfs · bali · risti :",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "· ikikirþ · l... ... · boanta · hulmfiþaR · boþur · terfs · bali · risti :"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr3 - Pr4"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Ingigærðr l[et] ... boanda \"HolmfriðaR, broður \"Diarfs. \"Balli risti.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 721"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Ingigerðr l[ét] ... bónda \"Holmfríðar, bróður \"Djarfs. \"Balli risti.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 721"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ingigerðr had ... Holmfríðr's husbandman, Djarfr's brother. Balli carved.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 721"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ikikirþ",
+      "span": {
+        "start": 3,
+        "end": 11
+      },
+      "normalised": "ikikirþ",
+      "fvn": "Ingigerðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "l...",
+      "span": {
+        "start": 15,
+        "end": 19
+      },
+      "normalised": "l...",
+      "fvn": "l[ét]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "boanta",
+      "span": {
+        "start": 27,
+        "end": 33
+      },
+      "normalised": "boanta",
+      "fvn": "bónda",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bondi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bónda",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 721"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "bóndi",
+              "url": "https://en.wiktionary.org/wiki/b%C3%B3ndi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "bóndi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "hulmfiþaR",
+      "span": {
+        "start": 37,
+        "end": 47
+      },
+      "normalised": "hulmfiþaR",
+      "fvn": "Holmfríðar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "boþur",
+      "span": {
+        "start": 51,
+        "end": 57
+      },
+      "normalised": "boþur",
+      "fvn": "bróður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/brodir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bróður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 721"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "bróðir",
+              "url": "https://en.wiktionary.org/wiki/br%C3%B3%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "bróðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "terfs",
+      "span": {
+        "start": 61,
+        "end": 66
+      },
+      "normalised": "terfs",
+      "fvn": "Djarfs",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "bali",
+      "span": {
+        "start": 70,
+        "end": 74
+      },
+      "normalised": "bali",
+      "fvn": "Balli",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "risti",
+      "span": {
+        "start": 78,
+        "end": 83
+      },
+      "normalised": "risti",
+      "fvn": "risti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rista-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "risti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 721"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rísta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADsta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rísta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

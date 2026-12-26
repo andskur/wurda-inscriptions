@@ -1,0 +1,151 @@
+{
+  "format_version": 1,
+  "id": "vg-36",
+  "signum": "Vg 36",
+  "rundata_signum": "Vg 36 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "gravhäll, fragmentarisk liljesten",
+    "object_type_sv": "gravhäll, fragmentarisk liljesten",
+    "object_type_en": "grave slab, fragmentary lily stone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "sandsten",
+    "material_sv": "sandsten",
+    "material_en": "sandstone",
+    "find_place": {
+      "place": "Rackeby kyrka",
+      "parish": "Rackeby sn",
+      "district": "Kållands hd",
+      "municipality": "Lidköping",
+      "country": "SE"
+    },
+    "current_location": "På kyrkogården.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1200-t",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1299,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ gunnur : øþ(g)er +",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ gunnur : øþ(g)er +"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Gunnur. \"AuðgæiRR.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 36 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Gunnvôr. \"Auðgeirr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 36 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Gunnvôr. Auðgeirr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 36 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "gunnur",
+      "span": {
+        "start": 2,
+        "end": 8
+      },
+      "normalised": "gunnur",
+      "fvn": "Gunnvôr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gunnvor-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Gunnvǫr",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 36 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Gunnvǫr",
+              "url": "https://en.wiktionary.org/wiki/Gunnv%C7%ABr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Gunnvǫr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "øþ(g)er",
+      "span": {
+        "start": 11,
+        "end": 20
+      },
+      "normalised": "øþger",
+      "fvn": "Auðgeirr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

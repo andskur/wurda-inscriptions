@@ -1,0 +1,569 @@
+{
+  "format_version": 1,
+  "id": "u-419",
+  "signum": "U 419",
+  "rundata_signum": "U 419",
+  "other_signa": [
+    "B 190",
+    "L 540"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "blågrå stenart",
+    "material_sv": "blågrå stenart",
+    "material_en": null,
+    "find_place": {
+      "place": "Norslunda",
+      "parish": "Norrsunda sn",
+      "district": "Ärlinghundra hd",
+      "municipality": "Sigtuna",
+      "country": "SE"
+    },
+    "current_location": "Skansen",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þaun kulfinkr ' auk stinfriþr ' auk s[ikfast]r litu r[a]is(a) (s)tin þino| |ofti(R) austnin ' kun[a]rs| |su[n] s at iuria kuþ [h]ialbi hons| |s-lu",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þaun kulfinkr ' auk stinfriþr ' auk s[ikfast]r litu r[a]is(a) (s)tin þino| |ofti(R) austnin ' kun[a]rs| |su[n] s at iuria kuþ [h]ialbi hons| |s-lu"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr2"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Þaun \"KylfingR ok \"Stæinfriðr ok \"Sigfastr letu ræisa stæin þenna æftiR \"Øystæin, \"Gunnars sun <s> <at> <iuria> \"Guð hialpi hans s[a]lu.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 419"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Þau \"Kylfingr ok \"Steinfríðr ok \"Sigfastr létu reisa stein þenna eptir \"Eystein, \"Gunnars son <s> <at> <iuria> \"Guð hjalpi hans s[á]lu.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 419"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Kylfingr and Steinfríðr and Sigfastr, they had this stone raised in memory of Eysteinn, Gunnarr's son ... May God help his soul.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 419"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "þaun",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "þaun",
+      "fvn": "Þau",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thau-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Þau",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 419"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þau",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEau",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þau"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "kulfinkr",
+      "span": {
+        "start": 6,
+        "end": 14
+      },
+      "normalised": "kulfinkr",
+      "fvn": "Kylfingr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 17,
+        "end": 20
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 419"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "stinfriþr",
+      "span": {
+        "start": 21,
+        "end": 31
+      },
+      "normalised": "stinfriþr",
+      "fvn": "Steinfríðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 34,
+        "end": 37
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 419"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "s[ikfast]r",
+      "span": {
+        "start": 38,
+        "end": 48
+      },
+      "normalised": "sikfastr",
+      "fvn": "Sigfastr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "litu",
+      "span": {
+        "start": 49,
+        "end": 53
+      },
+      "normalised": "litu",
+      "fvn": "létu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "létu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 419"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "r[a]is(a)",
+      "span": {
+        "start": 54,
+        "end": 63
+      },
+      "normalised": "raisa",
+      "fvn": "reisa",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "(s)tin",
+      "span": {
+        "start": 64,
+        "end": 70
+      },
+      "normalised": "stin",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "þino",
+      "span": {
+        "start": 71,
+        "end": 76
+      },
+      "normalised": "þino",
+      "fvn": "þenna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 419"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "ofti(R)",
+      "span": {
+        "start": 79,
+        "end": 86
+      },
+      "normalised": "oftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "austnin",
+      "span": {
+        "start": 87,
+        "end": 94
+      },
+      "normalised": "austnin",
+      "fvn": "Eystein",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "kun[a]rs",
+      "span": {
+        "start": 97,
+        "end": 105
+      },
+      "normalised": "kunars",
+      "fvn": "Gunnars",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "su[n]",
+      "span": {
+        "start": 108,
+        "end": 113
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "s",
+      "span": {
+        "start": 114,
+        "end": 115
+      },
+      "normalised": "s",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "at",
+      "span": {
+        "start": 116,
+        "end": 118
+      },
+      "normalised": "at",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "iuria",
+      "span": {
+        "start": 119,
+        "end": 124
+      },
+      "normalised": "iuria",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 17,
+      "section": "A",
+      "raw": "kuþ",
+      "span": {
+        "start": 125,
+        "end": 129
+      },
+      "normalised": "kuþ",
+      "fvn": "Guð",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guð",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 419"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "guð",
+              "url": "https://en.wiktionary.org/wiki/gu%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "guð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 18,
+      "section": "A",
+      "raw": "[h]ialbi",
+      "span": {
+        "start": 130,
+        "end": 138
+      },
+      "normalised": "hialbi",
+      "fvn": "hjalpi",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 19,
+      "section": "A",
+      "raw": "hons",
+      "span": {
+        "start": 139,
+        "end": 143
+      },
+      "normalised": "hons",
+      "fvn": "hans",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hans",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 419"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hann",
+              "url": "https://en.wiktionary.org/wiki/hann",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hann"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 20,
+      "section": "A",
+      "raw": "s-lu",
+      "span": {
+        "start": 146,
+        "end": 150
+      },
+      "normalised": "s-lu",
+      "fvn": "s[á]lu",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

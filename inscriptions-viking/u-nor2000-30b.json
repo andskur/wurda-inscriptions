@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "id": "u-nor2000-30b",
+  "signum": "U NOR2000;30B",
+  "rundata_signum": "U NOR2000;30B $",
+  "other_signa": [],
+  "object": {
+    "type": "runben",
+    "object_type_sv": "runben",
+    "object_type_en": "runic bone",
+    "material_type": "ben/horn",
+    "material_type_sv": "ben/horn",
+    "material_type_en": "bone/horn",
+    "material": "ben",
+    "material_sv": "ben",
+    "material_en": "bone",
+    "find_place": {
+      "place": "Sigtuna, kv. Professorn 1",
+      "parish": "Sigtuna",
+      "district": null,
+      "municipality": "Sigtuna",
+      "country": "SE"
+    },
+    "current_location": "Sigtuna museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "V 1073-1093",
+    "period": "viking",
+    "year_from": 1073,
+    "year_to": 1093,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fr {PAX TEC}",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fr {PAX TEC}"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Fr[iðr](?). {Pax tec[um].}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U NOR2000;30B $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Fr[iðr](?). {Pax tec[um].}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U NOR2000;30B $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Peace(?). {Pax tecum.}",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U NOR2000;30B $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fr",
+      "span": {
+        "start": 0,
+        "end": 2
+      },
+      "normalised": "fr",
+      "fvn": "Fr[iðr](?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "{PAX",
+      "span": {
+        "start": 3,
+        "end": 7
+      },
+      "normalised": "{PAX",
+      "fvn": "{Pax",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "TEC}",
+      "span": {
+        "start": 8,
+        "end": 12
+      },
+      "normalised": "TEC}",
+      "fvn": "tec[um].}",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

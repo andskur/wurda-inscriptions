@@ -1,0 +1,164 @@
+{
+  "format_version": 1,
+  "id": "na-13",
+  "signum": "Nä 13",
+  "rundata_signum": "Nä 13",
+  "other_signa": [],
+  "object": {
+    "type": "2 fragment av gravhäll",
+    "object_type_sv": "2 fragment av gravhäll",
+    "object_type_en": "2 fragments of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "grå kalksten",
+    "material_sv": "grå kalksten",
+    "material_en": "grey limestone",
+    "find_place": {
+      "place": "Stora Mellösa kyrka",
+      "parish": "Stora Mellösa sn",
+      "district": "Askers hd",
+      "municipality": "Örebro",
+      "country": "SE"
+    },
+    "current_location": "Ett fragment inmurat i vapenhusets östra vägg, ett i en materialbod i vapenhuset.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V ca 1100",
+    "period": "viking",
+    "year_from": 1100,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "sbialbuþi : l... ... auk : ...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sbialbuþi : l... ... auk : ..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr3"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Spiallbuði l[et] ... ok ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Nä 13"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Spjallboði l[ét] ... ok ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Nä 13"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Spjallboði had ... and ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Nä 13"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "sbialbuþi",
+      "span": {
+        "start": 0,
+        "end": 10
+      },
+      "normalised": "sbialbuþi",
+      "fvn": "Spjallboði",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "l...",
+      "span": {
+        "start": 13,
+        "end": 17
+      },
+      "normalised": "l...",
+      "fvn": "l[ét]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 22,
+        "end": 25
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Nä 13"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

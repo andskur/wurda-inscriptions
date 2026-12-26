@@ -1,0 +1,192 @@
+{
+  "format_version": 1,
+  "id": "g-371",
+  "signum": "G 371",
+  "rundata_signum": "G 371 M",
+  "other_signa": [],
+  "object": {
+    "type": "putsinskrifter",
+    "object_type_sv": "putsinskrifter",
+    "object_type_en": "plaster inscriptions",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Hablingbo kyrka",
+      "parish": "Hablingbo sn",
+      "district": "Hablinge ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Tornrummets sydvägg.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M efter ca 1200, trol. 1400-t (A)",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": "A"
+  },
+  "inscription": {
+    "transliteration": "§A roþuisl : ha--- §B ola(f) §C matt------",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "roþuisl : ha---"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ola(f)"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "matt------"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A \"Hroðvisl ... §B \"OlafR §C \"Matt[ias](?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 371 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Hróðvísl ... §B \"Ólafr §C \"Matt[ias](?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 371 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Hróðvísl ... §B Ólafr §C Mattias(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 371 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "roþuisl",
+      "span": {
+        "start": 4,
+        "end": 12
+      },
+      "normalised": "roþuisl",
+      "fvn": "Hróðvísl",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ha---",
+      "span": {
+        "start": 15,
+        "end": 20
+      },
+      "normalised": "ha---",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "ola(f)",
+      "span": {
+        "start": 25,
+        "end": 31
+      },
+      "normalised": "olaf",
+      "fvn": "Ólafr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/olafr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Ólafr",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 371 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§C",
+      "raw": "matt------",
+      "span": {
+        "start": 36,
+        "end": 46
+      },
+      "normalised": "matt------",
+      "fvn": "Matt[ias](?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

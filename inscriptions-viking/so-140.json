@@ -1,0 +1,1026 @@
+{
+  "format_version": 1,
+  "id": "so-140",
+  "signum": "Sö 140",
+  "rundata_signum": "Sö 140 $",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "gråsten",
+    "material_sv": "gråsten",
+    "material_en": "grey stone",
+    "find_place": {
+      "place": "Korpbron, Jursta ägor",
+      "parish": "Ludgo sn",
+      "district": "Rönö hd",
+      "municipality": "Nyköping",
+      "country": "SE"
+    },
+    "current_location": "Står 3,5 m VSV om Sö 139.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P : santar : raisþi : stain : eftiR : iuar : franta sin : inki : fuþiR : sun · snialiRa ¶ siþi þur §Q : santar : raisþi : stain : eftiR : iuar : franta sin : inki : fuþiR : sun · snialiRa ¶ i siþiuþu",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": ": santar : raisþi : stain : eftiR : iuar : franta sin : inki : fuþiR : sun · snialiRa"
+          },
+          {
+            "index": 1,
+            "text": "siþi þur"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": ": santar : raisþi : stain : eftiR : iuar : franta sin : inki : fuþiR : sun · snialiRa"
+          },
+          {
+            "index": 1,
+            "text": "i siþiuþu"
+          }
+        ]
+      }
+    ],
+    "rune_variant": [
+      "long-branch"
+    ],
+    "rune_types_raw": "långkvist och korsformig bindruna",
+    "style": "Fp"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P \"Sandarr ræisþi stæin æftiR \"Ioar/\"Ivar, frænda sinn. Ængi føðiR sun sniallara. Siði(?) \"Þorr(?). §Q \"Sandarr ræisþi stæin æftiR \"Ioar/\"Ivar, frænda sinn. Ængi føðiR sun sniallara i \"Sveþiuðu.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Sö 140 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P \"Sandarr reisti stein eptir \"Jóar/\"Ívar, frænda sinn. Engi fœðir son snjallara. Síði(?) \"Þórr(?). §Q \"Sandarr reisti stein eptir \"Jóar/\"Ívar, frænda sinn. Engi fœðir son snjallara í \"Svíþjóðu.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Sö 140 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P Sandarr raised the stone in memory of Jóarr/Ívarr, his kinsman. No-one will bear a more able son. May Þórr(?) safeguard(?) §Q Sandarr raised the stone in memory of Jóarr/Ívarr, his kinsman. No-one will bear a more able son in Sweden.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Sö 140 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "santar",
+      "span": {
+        "start": 6,
+        "end": 12
+      },
+      "normalised": "santar",
+      "fvn": "Sandarr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§P",
+      "raw": "raisþi",
+      "span": {
+        "start": 15,
+        "end": 22
+      },
+      "normalised": "raisþi",
+      "fvn": "reisti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§P",
+      "raw": "stain",
+      "span": {
+        "start": 25,
+        "end": 30
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§P",
+      "raw": "eftiR",
+      "span": {
+        "start": 33,
+        "end": 38
+      },
+      "normalised": "eftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§P",
+      "raw": "iuar",
+      "span": {
+        "start": 41,
+        "end": 45
+      },
+      "normalised": "iuar",
+      "fvn": "Jóar/\"Ívar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "§P",
+      "raw": "franta",
+      "span": {
+        "start": 48,
+        "end": 54
+      },
+      "normalised": "franta",
+      "fvn": "frænda",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fraendi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "frænda",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "frændi",
+              "url": "https://en.wiktionary.org/wiki/fr%C3%A6ndi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "frændi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§P",
+      "raw": "sin",
+      "span": {
+        "start": 55,
+        "end": 58
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§P",
+      "raw": "inki",
+      "span": {
+        "start": 61,
+        "end": 65
+      },
+      "normalised": "inki",
+      "fvn": "Engi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eng-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Engi",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eng",
+              "url": "https://en.wiktionary.org/wiki/eng",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eng"
+            }
+          ]
+        },
+        {
+          "entry": "non/engi-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Engi",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "engi",
+              "url": "https://en.wiktionary.org/wiki/engi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "engi"
+            }
+          ]
+        },
+        {
+          "entry": "non/engi-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Engi",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "engi",
+              "url": "https://en.wiktionary.org/wiki/engi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "engi"
+            }
+          ]
+        },
+        {
+          "entry": "non/engi-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Engi",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "engi",
+              "url": "https://en.wiktionary.org/wiki/engi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "engi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§P",
+      "raw": "fuþiR",
+      "span": {
+        "start": 68,
+        "end": 74
+      },
+      "normalised": "fuþiR",
+      "fvn": "fœðir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 9,
+      "section": "§P",
+      "raw": "sun",
+      "span": {
+        "start": 77,
+        "end": 80
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§P",
+      "raw": "snialiRa",
+      "span": {
+        "start": 84,
+        "end": 92
+      },
+      "normalised": "snialiRa",
+      "fvn": "snjallara",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 11,
+      "section": "§P",
+      "raw": "siþi",
+      "span": {
+        "start": 96,
+        "end": 101
+      },
+      "normalised": "siþi",
+      "fvn": "Síði(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 12,
+      "section": "§P",
+      "raw": "þur",
+      "span": {
+        "start": 102,
+        "end": 106
+      },
+      "normalised": "þur",
+      "fvn": "Þórr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 13,
+      "section": "§Q",
+      "raw": "santar",
+      "span": {
+        "start": 113,
+        "end": 119
+      },
+      "normalised": "santar",
+      "fvn": "Sandarr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 14,
+      "section": "§Q",
+      "raw": "raisþi",
+      "span": {
+        "start": 122,
+        "end": 129
+      },
+      "normalised": "raisþi",
+      "fvn": "reisti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "§Q",
+      "raw": "stain",
+      "span": {
+        "start": 132,
+        "end": 137
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "§Q",
+      "raw": "eftiR",
+      "span": {
+        "start": 140,
+        "end": 145
+      },
+      "normalised": "eftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 17,
+      "section": "§Q",
+      "raw": "iuar",
+      "span": {
+        "start": 148,
+        "end": 152
+      },
+      "normalised": "iuar",
+      "fvn": "Jóar/\"Ívar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 18,
+      "section": "§Q",
+      "raw": "franta",
+      "span": {
+        "start": 155,
+        "end": 161
+      },
+      "normalised": "franta",
+      "fvn": "frænda",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fraendi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "frænda",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "frændi",
+              "url": "https://en.wiktionary.org/wiki/fr%C3%A6ndi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "frændi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 19,
+      "section": "§Q",
+      "raw": "sin",
+      "span": {
+        "start": 162,
+        "end": 165
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 20,
+      "section": "§Q",
+      "raw": "inki",
+      "span": {
+        "start": 168,
+        "end": 172
+      },
+      "normalised": "inki",
+      "fvn": "Engi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eng-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Engi",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eng",
+              "url": "https://en.wiktionary.org/wiki/eng",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eng"
+            }
+          ]
+        },
+        {
+          "entry": "non/engi-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Engi",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "engi",
+              "url": "https://en.wiktionary.org/wiki/engi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "engi"
+            }
+          ]
+        },
+        {
+          "entry": "non/engi-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Engi",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "engi",
+              "url": "https://en.wiktionary.org/wiki/engi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "engi"
+            }
+          ]
+        },
+        {
+          "entry": "non/engi-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Engi",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "engi",
+              "url": "https://en.wiktionary.org/wiki/engi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "engi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 21,
+      "section": "§Q",
+      "raw": "fuþiR",
+      "span": {
+        "start": 175,
+        "end": 181
+      },
+      "normalised": "fuþiR",
+      "fvn": "fœðir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 22,
+      "section": "§Q",
+      "raw": "sun",
+      "span": {
+        "start": 184,
+        "end": 187
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 23,
+      "section": "§Q",
+      "raw": "snialiRa",
+      "span": {
+        "start": 191,
+        "end": 199
+      },
+      "normalised": "snialiRa",
+      "fvn": "snjallara",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 24,
+      "section": "§Q",
+      "raw": "i",
+      "span": {
+        "start": 203,
+        "end": 204
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "í",
+              "url": "https://en.wiktionary.org/wiki/%C3%AD",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "í"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 25,
+      "section": "§Q",
+      "raw": "siþiuþu",
+      "span": {
+        "start": 205,
+        "end": 214
+      },
+      "normalised": "siþiuþu",
+      "fvn": "Svíþjóðu",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/svithjod-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Svíþjóðu",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 140 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Svíþjóð",
+              "url": "https://en.wiktionary.org/wiki/Sv%C3%AD%C3%BEj%C3%B3%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Svíþjóð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

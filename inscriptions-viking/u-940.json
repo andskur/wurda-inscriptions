@@ -1,0 +1,1134 @@
+{
+  "format_version": 1,
+  "id": "u-940",
+  "signum": "U 940",
+  "rundata_signum": "U 940 $",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "ljus granit",
+    "material_sv": "ljus granit",
+    "material_en": "light granite",
+    "find_place": {
+      "place": "Uppsala, kv. Torget",
+      "parish": "Uppsala",
+      "district": null,
+      "municipality": "Uppsala",
+      "country": "SE"
+    },
+    "current_location": "I Universitetsparken.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P · ihul · a(u)(k) · þurkiR · litu · rita · stain · iftiR · kitilfastr · faþur · sin · hialbi · sal kilauh hont riþ · runaR · ubiR §Q kilauh hont · ihul · a(u)(k) · þurkiR · litu · rita · stain · iftiR · kitilfastr · faþur · sin · hialbi · sal riþ · runaR · ubiR",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "· ihul · a(u)(k) · þurkiR · litu · rita · stain · iftiR · kitilfastr · faþur · sin · hialbi · sal kilauh hont riþ · runaR · ubiR"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kilauh hont · ihul · a(u)(k) · þurkiR · litu · rita · stain · iftiR · kitilfastr · faþur · sin · hialbi · sal riþ · runaR · ubiR"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr3"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P \"Igull ok \"ÞorgæiRR letu retta stæin æftiR \"Kætilfast, faður sinn. Hialpi sal. \"Gillaug and(?)/\"Hand(?). Reð runaR \"ØpiR. §Q \"Gillaug, \"Hand(?), \"Igull ok \"ÞorgæiRR letu retta stæin æftiR \"Kætilfast, faður sinn. Hialpi sal. Reð runaR \"ØpiR.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 940 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P \"Ígull ok \"Þorgeirr létu rétta stein eptir \"Ketilfast, fôður sinn. Hjalpi sál. \"Gillaug ônd(?)/\"Hônd(?). Réð rúnar \"Œpir. §Q \"Gillaug, \"Hônd(?), \"Ígull ok \"Þorgeirr létu rétta stein eptir \"Ketilfast, fôður sinn. Hjalpi sál. Réð rúnar \"Œpir.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 940 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P Ígull and Þorgeirr had the stone erected in memory of Ketilfastr, their father. May (God) help (his) soul. Gillaug spirit(?)/Hônd(?). Œpir arranged the runes. §Q Gillaug, Hônd(?), Ígull and Þorgeirr had the stone erected in memory of Ketilfastr, their father. May (God) help (his) soul. Œpir arranged the runes.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 940 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "ihul",
+      "span": {
+        "start": 7,
+        "end": 11
+      },
+      "normalised": "ihul",
+      "fvn": "Ígull",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§P",
+      "raw": "a(u)(k)",
+      "span": {
+        "start": 15,
+        "end": 22
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§P",
+      "raw": "þurkiR",
+      "span": {
+        "start": 26,
+        "end": 33
+      },
+      "normalised": "þurkiR",
+      "fvn": "Þorgeirr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/thorgeirr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Þorgeirr",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Þorgeirr",
+              "url": "https://en.wiktionary.org/wiki/%C3%9Eorgeirr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Þorgeirr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§P",
+      "raw": "litu",
+      "span": {
+        "start": 37,
+        "end": 41
+      },
+      "normalised": "litu",
+      "fvn": "létu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "létu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§P",
+      "raw": "rita",
+      "span": {
+        "start": 45,
+        "end": 49
+      },
+      "normalised": "rita",
+      "fvn": "rétta",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/retta-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rétta",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rétta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%A9tta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rétta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§P",
+      "raw": "stain",
+      "span": {
+        "start": 53,
+        "end": 58
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§P",
+      "raw": "iftiR",
+      "span": {
+        "start": 62,
+        "end": 67
+      },
+      "normalised": "iftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§P",
+      "raw": "kitilfastr",
+      "span": {
+        "start": 71,
+        "end": 81
+      },
+      "normalised": "kitilfastr",
+      "fvn": "Ketilfast",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 8,
+      "section": "§P",
+      "raw": "faþur",
+      "span": {
+        "start": 85,
+        "end": 91
+      },
+      "normalised": "faþur",
+      "fvn": "fôður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fadir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fôður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "faðir",
+              "url": "https://en.wiktionary.org/wiki/fa%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "faðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§P",
+      "raw": "sin",
+      "span": {
+        "start": 95,
+        "end": 98
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§P",
+      "raw": "hialbi",
+      "span": {
+        "start": 102,
+        "end": 108
+      },
+      "normalised": "hialbi",
+      "fvn": "Hjalpi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hjalpa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Hjalpi",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hjalpa",
+              "url": "https://en.wiktionary.org/wiki/hjalpa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hjalpa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "§P",
+      "raw": "sal",
+      "span": {
+        "start": 112,
+        "end": 115
+      },
+      "normalised": "sal",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sál",
+              "url": "https://en.wiktionary.org/wiki/sál",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sál"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§P",
+      "raw": "kilauh",
+      "span": {
+        "start": 116,
+        "end": 122
+      },
+      "normalised": "kilauh",
+      "fvn": "Gillaug",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 13,
+      "section": "§P",
+      "raw": "hont",
+      "span": {
+        "start": 123,
+        "end": 127
+      },
+      "normalised": "hont",
+      "fvn": "ônd(?)/\"Hônd(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 14,
+      "section": "§P",
+      "raw": "riþ",
+      "span": {
+        "start": 128,
+        "end": 132
+      },
+      "normalised": "riþ",
+      "fvn": "Réð",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rada-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Réð",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ráða",
+              "url": "https://en.wiktionary.org/wiki/r%C3%A1%C3%B0a",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ráða"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "§P",
+      "raw": "runaR",
+      "span": {
+        "start": 136,
+        "end": 141
+      },
+      "normalised": "runaR",
+      "fvn": "rúnar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/run-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rúnar",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rún",
+              "url": "https://en.wiktionary.org/wiki/r%C3%BAn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rún"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "§P",
+      "raw": "ubiR",
+      "span": {
+        "start": 145,
+        "end": 149
+      },
+      "normalised": "ubiR",
+      "fvn": "Œpir",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 17,
+      "section": "§Q",
+      "raw": "kilauh",
+      "span": {
+        "start": 154,
+        "end": 160
+      },
+      "normalised": "kilauh",
+      "fvn": "Gillaug",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 18,
+      "section": "§Q",
+      "raw": "hont",
+      "span": {
+        "start": 161,
+        "end": 165
+      },
+      "normalised": "hont",
+      "fvn": "Hônd(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 19,
+      "section": "§Q",
+      "raw": "ihul",
+      "span": {
+        "start": 169,
+        "end": 173
+      },
+      "normalised": "ihul",
+      "fvn": "Ígull",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 20,
+      "section": "§Q",
+      "raw": "a(u)(k)",
+      "span": {
+        "start": 177,
+        "end": 184
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 21,
+      "section": "§Q",
+      "raw": "þurkiR",
+      "span": {
+        "start": 188,
+        "end": 195
+      },
+      "normalised": "þurkiR",
+      "fvn": "Þorgeirr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/thorgeirr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Þorgeirr",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Þorgeirr",
+              "url": "https://en.wiktionary.org/wiki/%C3%9Eorgeirr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Þorgeirr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 22,
+      "section": "§Q",
+      "raw": "litu",
+      "span": {
+        "start": 199,
+        "end": 203
+      },
+      "normalised": "litu",
+      "fvn": "létu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "létu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 23,
+      "section": "§Q",
+      "raw": "rita",
+      "span": {
+        "start": 207,
+        "end": 211
+      },
+      "normalised": "rita",
+      "fvn": "rétta",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/retta-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rétta",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rétta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%A9tta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rétta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 24,
+      "section": "§Q",
+      "raw": "stain",
+      "span": {
+        "start": 215,
+        "end": 220
+      },
+      "normalised": "stain",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 25,
+      "section": "§Q",
+      "raw": "iftiR",
+      "span": {
+        "start": 224,
+        "end": 229
+      },
+      "normalised": "iftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 26,
+      "section": "§Q",
+      "raw": "kitilfastr",
+      "span": {
+        "start": 233,
+        "end": 243
+      },
+      "normalised": "kitilfastr",
+      "fvn": "Ketilfast",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 27,
+      "section": "§Q",
+      "raw": "faþur",
+      "span": {
+        "start": 247,
+        "end": 253
+      },
+      "normalised": "faþur",
+      "fvn": "fôður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fadir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fôður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "faðir",
+              "url": "https://en.wiktionary.org/wiki/fa%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "faðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 28,
+      "section": "§Q",
+      "raw": "sin",
+      "span": {
+        "start": 257,
+        "end": 260
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 29,
+      "section": "§Q",
+      "raw": "hialbi",
+      "span": {
+        "start": 264,
+        "end": 270
+      },
+      "normalised": "hialbi",
+      "fvn": "Hjalpi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hjalpa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Hjalpi",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hjalpa",
+              "url": "https://en.wiktionary.org/wiki/hjalpa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hjalpa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 30,
+      "section": "§Q",
+      "raw": "sal",
+      "span": {
+        "start": 274,
+        "end": 277
+      },
+      "normalised": "sal",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sál",
+              "url": "https://en.wiktionary.org/wiki/sál",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sál"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 31,
+      "section": "§Q",
+      "raw": "riþ",
+      "span": {
+        "start": 278,
+        "end": 282
+      },
+      "normalised": "riþ",
+      "fvn": "Réð",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rada-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Réð",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ráða",
+              "url": "https://en.wiktionary.org/wiki/r%C3%A1%C3%B0a",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ráða"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 32,
+      "section": "§Q",
+      "raw": "runaR",
+      "span": {
+        "start": 286,
+        "end": 291
+      },
+      "normalised": "runaR",
+      "fvn": "rúnar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/run-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rúnar",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 940 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rún",
+              "url": "https://en.wiktionary.org/wiki/r%C3%BAn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rún"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 33,
+      "section": "§Q",
+      "raw": "ubiR",
+      "span": {
+        "start": 295,
+        "end": 299
+      },
+      "normalised": "ubiR",
+      "fvn": "Œpir",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

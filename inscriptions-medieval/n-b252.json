@@ -1,0 +1,695 @@
+{
+  "format_version": 1,
+  "id": "n-b252",
+  "signum": "N B252",
+  "rundata_signum": "N B252 M",
+  "other_signa": [],
+  "language": "mixed",
+  "object": {
+    "type": "fyrkantig pinne",
+    "object_type_sv": "fyrkantig pinne",
+    "object_type_en": "four-sided stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Søndre Gullskoen, Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 0/28465",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1300",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1300,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "imi stæin hæitti a^ldri røykr riuki : a^ldri sæyþir soþni : ut yl : in^n kyl imi stæin hæitti :",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "imi stæin hæitti a^ldri røykr riuki : a^ldri sæyþir soþni : ut yl : in^n kyl imi stæin hæitti :"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Ími stein heitti. Aldri reykr rjúki! Aldri seyðir soðni! Út yl, inn kyl! Ími stein heitti!",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B252 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Ími stein heitti. Aldri reykr rjúki! Aldri seyðir soðni! Út yl, inn kyl! Ími stein heitti!",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B252 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "[Norska] Ime varmet steinen. Aldri skal røyken ryke. Aldri skal maten bli kokt. Ut med varmen, inn med kulda! Ime varmet steinen.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B252 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "imi",
+      "span": {
+        "start": 0,
+        "end": 3
+      },
+      "normalised": "imi",
+      "fvn": "Ími",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/im-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "ími",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ím",
+              "url": "https://en.wiktionary.org/wiki/%C3%ADm",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ím"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "stæin",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "stæin",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "hæitti",
+      "span": {
+        "start": 11,
+        "end": 18
+      },
+      "normalised": "hæitti",
+      "fvn": "heitti",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "a^ldri",
+      "span": {
+        "start": 19,
+        "end": 25
+      },
+      "normalised": "aldri",
+      "fvn": "Aldri",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/aldri-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "aldri",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "aldri",
+              "url": "https://en.wiktionary.org/wiki/aldri",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "aldri"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "røykr",
+      "span": {
+        "start": 26,
+        "end": 32
+      },
+      "normalised": "røykr",
+      "fvn": "reykr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reykr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reykr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reykr",
+              "url": "https://en.wiktionary.org/wiki/reykr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reykr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "riuki",
+      "span": {
+        "start": 33,
+        "end": 38
+      },
+      "normalised": "riuki",
+      "fvn": "rjúki",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rjuka-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rjúki",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rjúka",
+              "url": "https://en.wiktionary.org/wiki/rj%C3%BAka",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rjúka"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "a^ldri",
+      "span": {
+        "start": 41,
+        "end": 47
+      },
+      "normalised": "aldri",
+      "fvn": "Aldri",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/aldri-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "aldri",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "aldri",
+              "url": "https://en.wiktionary.org/wiki/aldri",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "aldri"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "sæyþir",
+      "span": {
+        "start": 48,
+        "end": 56
+      },
+      "normalised": "sæyþir",
+      "fvn": "seyðir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/seydir-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "seyðir",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "seyðir",
+              "url": "https://en.wiktionary.org/wiki/seyðir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "seyðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "soþni",
+      "span": {
+        "start": 57,
+        "end": 63
+      },
+      "normalised": "soþni",
+      "fvn": "soðni",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "ut",
+      "span": {
+        "start": 66,
+        "end": 68
+      },
+      "normalised": "ut",
+      "fvn": "Út",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ut-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "út",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "út",
+              "url": "https://en.wiktionary.org/wiki/%C3%BAt",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "út"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "yl",
+      "span": {
+        "start": 69,
+        "end": 71
+      },
+      "normalised": "yl",
+      "fvn": "yl",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ylr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "yl",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ylr",
+              "url": "https://en.wiktionary.org/wiki/ylr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ylr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "in^n",
+      "span": {
+        "start": 74,
+        "end": 78
+      },
+      "normalised": "inn",
+      "fvn": "inn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/inn-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "inn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "inn",
+              "url": "https://en.wiktionary.org/wiki/inn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "inn"
+            }
+          ]
+        },
+        {
+          "entry": "non/inn-5",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "inn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "inn",
+              "url": "https://en.wiktionary.org/wiki/inn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "inn"
+            }
+          ]
+        },
+        {
+          "entry": "non/inna-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "inn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "inna",
+              "url": "https://en.wiktionary.org/wiki/inna",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "inna"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§A",
+      "raw": "kyl",
+      "span": {
+        "start": 79,
+        "end": 82
+      },
+      "normalised": "kyl",
+      "fvn": "kyl",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kylr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "kyl",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kylr",
+              "url": "https://en.wiktionary.org/wiki/kylr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kylr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "§A",
+      "raw": "imi",
+      "span": {
+        "start": 83,
+        "end": 86
+      },
+      "normalised": "imi",
+      "fvn": "Ími",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/im-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "ími",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ím",
+              "url": "https://en.wiktionary.org/wiki/%C3%ADm",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ím"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "§A",
+      "raw": "stæin",
+      "span": {
+        "start": 87,
+        "end": 93
+      },
+      "normalised": "stæin",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B252 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "§A",
+      "raw": "hæitti",
+      "span": {
+        "start": 94,
+        "end": 101
+      },
+      "normalised": "hæitti",
+      "fvn": "heitti",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

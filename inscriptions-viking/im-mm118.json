@@ -1,0 +1,367 @@
+{
+  "format_version": 1,
+  "id": "im-mm118",
+  "signum": "IM MM118",
+  "rundata_signum": "IM MM118 $",
+  "other_signa": [
+    "Br Olsen",
+    "193B"
+  ],
+  "object": {
+    "type": "stenkors",
+    "object_type_sv": "stenkors",
+    "object_type_en": "stone cross",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Bride",
+      "parish": "Bride",
+      "district": "Isle of Man",
+      "municipality": null,
+      "country": "IM"
+    },
+    "current_location": "I kyrkan, (MM 118).",
+    "lost": false
+  },
+  "dating": {
+    "text": "V 930-950",
+    "period": "viking",
+    "year_from": 930,
+    "year_to": 950,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[t]ruian : sur [t]u(f)kals : raisti krs þina : a(f)[t] aþmiu... : kunu si[n...]",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[t]ruian : sur [t]u(f)kals : raisti krs þina : a(f)[t] aþmiu... : kunu si[n...]"
+          }
+        ]
+      }
+    ],
+    "rune_variant": [
+      "short-twig"
+    ],
+    "rune_types_raw": "kortkvist",
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Druian, sonr \"Dufgals, reisti kross þenna ept \"Aþmiu[l], konu sín[a].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IM MM118 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Druian, sonr \"Dufgals, reisti kross þenna ept \"Aþmiu[l], konu sín[a].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IM MM118 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Druian, Dufgal's son raised this cross in memory of Aþmiu[l], his wife.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IM MM118 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "[t]ruian",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "truian",
+      "fvn": "Druian",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "sur",
+      "span": {
+        "start": 11,
+        "end": 14
+      },
+      "normalised": "sur",
+      "fvn": "sonr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonr",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM118 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "[t]u(f)kals",
+      "span": {
+        "start": 15,
+        "end": 26
+      },
+      "normalised": "tufkals",
+      "fvn": "Dufgals",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "raisti",
+      "span": {
+        "start": 29,
+        "end": 35
+      },
+      "normalised": "raisti",
+      "fvn": "reisti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM118 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "krs",
+      "span": {
+        "start": 36,
+        "end": 39
+      },
+      "normalised": "krs",
+      "fvn": "kross",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kross-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kross",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM118 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kross",
+              "url": "https://en.wiktionary.org/wiki/kross",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kross"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "þina",
+      "span": {
+        "start": 40,
+        "end": 45
+      },
+      "normalised": "þina",
+      "fvn": "þenna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM118 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "a(f)[t]",
+      "span": {
+        "start": 48,
+        "end": 55
+      },
+      "normalised": "aft",
+      "fvn": "ept",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "aþmiu...",
+      "span": {
+        "start": 56,
+        "end": 65
+      },
+      "normalised": "aþmiu...",
+      "fvn": "Aþmiu[l]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "kunu",
+      "span": {
+        "start": 68,
+        "end": 72
+      },
+      "normalised": "kunu",
+      "fvn": "konu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kona-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "konu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM118 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kona",
+              "url": "https://en.wiktionary.org/wiki/kona",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kona"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "si[n...]",
+      "span": {
+        "start": 73,
+        "end": 81
+      },
+      "normalised": "sin...",
+      "fvn": "sín[a]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

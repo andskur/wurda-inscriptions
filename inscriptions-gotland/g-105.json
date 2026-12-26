@@ -1,0 +1,245 @@
+{
+  "format_version": 1,
+  "id": "g-105",
+  "signum": "G 105",
+  "rundata_signum": "G 105 M",
+  "other_signa": [],
+  "object": {
+    "type": "runmålning med svart färg (A) och rödkrita (B)",
+    "object_type_sv": "runmålning med svart färg (A) och rödkrita (B)",
+    "object_type_en": "runes painted in black (A) and drawn in red chalk (B)",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Lye kyrka",
+      "parish": "Lye sn",
+      "district": "Garda ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "På södra korväggen och tornbågens norra sida.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A he(l)b maria iu--- §B mathis ¶ iohannes ma-iksen ¶ hans mariksen",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "he(l)b maria iu---"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "mathis"
+          },
+          {
+            "index": 1,
+            "text": "iohannes ma-iksen"
+          },
+          {
+            "index": 2,
+            "text": "hans mariksen"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A Hialp \"Maria ... §B \"Mattis, \"Iohannes \"Ma[r]iksen, \"Hans \"Mariksen",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 105 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Hjalp \"María ... §B \"Mattis, \"Jóhannes \"Ma[r]iksen, \"Hans \"Mariksen",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 105 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Help, Mary. §B Matthew, Jóhannes Mariksen, Hans Mariksen ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 105 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "he(l)b",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "helb",
+      "fvn": "Hjalp",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hjalpa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Hjalp",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 105 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "maria",
+      "span": {
+        "start": 11,
+        "end": 16
+      },
+      "normalised": "maria",
+      "fvn": "María",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "iu---",
+      "span": {
+        "start": 17,
+        "end": 22
+      },
+      "normalised": "iu---",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "mathis",
+      "span": {
+        "start": 27,
+        "end": 33
+      },
+      "normalised": "mathis",
+      "fvn": "Mattis",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "iohannes",
+      "span": {
+        "start": 37,
+        "end": 45
+      },
+      "normalised": "iohannes",
+      "fvn": "Jóhannes",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "ma-iksen",
+      "span": {
+        "start": 46,
+        "end": 54
+      },
+      "normalised": "ma-iksen",
+      "fvn": "Ma[r]iksen",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "hans",
+      "span": {
+        "start": 58,
+        "end": 62
+      },
+      "normalised": "hans",
+      "fvn": "Hans",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "mariksen",
+      "span": {
+        "start": 63,
+        "end": 71
+      },
+      "normalised": "mariksen",
+      "fvn": "Mariksen",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

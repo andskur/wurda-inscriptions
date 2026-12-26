@@ -1,0 +1,451 @@
+{
+  "format_version": 1,
+  "id": "g-3",
+  "signum": "G 3",
+  "rundata_signum": "G 3 M",
+  "other_signa": [
+    "L 1819"
+  ],
+  "object": {
+    "type": "fragment av gravhäll",
+    "object_type_sv": "fragment av gravhäll",
+    "object_type_en": "fragment of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "rödaktig kalksten",
+    "material_sv": "rödaktig kalksten",
+    "material_en": "reddish limestone",
+    "find_place": {
+      "place": "Sundre kyrka",
+      "parish": "Sundre sn",
+      "district": "Hoburgs ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M andra hälften av 1300-t",
+    "period": "medieval",
+    "year_from": 1350,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[... ...garþum : lit : geara : mi]k : yfir : sina : (h)(u)(s)proiiu : ha^ldiia^uþu : hua^r : sum : biiþur : fyrri : henna... ...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[... ...garþum : lit : geara : mi]k : yfir : sina : (h)(u)(s)proiiu : ha^ldiia^uþu : hua^r : sum : biiþur : fyrri : henna... ..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "... \"...garðum/\"Västergårde(?) let gæra mik yfiR sina husfrøyiu \"Hallþiuðu. Hværr sum biðr fyriR hænna[R] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 3 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... \"...gôrðum/\"Västergårde(?) lét gera mik yfir sína húsfreyju \"Hallþjóðu. Hverr sem biðr fyrir henna[r] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 3 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... of ...-garðir/Västergård(?) had me made over his housewife Hallþjóð. Whosoever prays for her ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 3 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "...garþum",
+      "span": {
+        "start": 5,
+        "end": 15
+      },
+      "normalised": "...garþum",
+      "fvn": "gôrðum/\"Västergårde(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "lit",
+      "span": {
+        "start": 18,
+        "end": 21
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "geara",
+      "span": {
+        "start": 24,
+        "end": 29
+      },
+      "normalised": "geara",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "mi]k",
+      "span": {
+        "start": 32,
+        "end": 36
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "yfir",
+      "span": {
+        "start": 39,
+        "end": 43
+      },
+      "normalised": "yfir",
+      "fvn": "yfir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/yfir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "yfir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "sina",
+      "span": {
+        "start": 46,
+        "end": 50
+      },
+      "normalised": "sina",
+      "fvn": "sína",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sína",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "(h)(u)(s)proiiu",
+      "span": {
+        "start": 53,
+        "end": 68
+      },
+      "normalised": "husproiiu",
+      "fvn": "húsfreyju",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/husfreyja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "húsfreyju",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "ha^ldiia^uþu",
+      "span": {
+        "start": 71,
+        "end": 84
+      },
+      "normalised": "haldiiauþu",
+      "fvn": "Hallþjóðu",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "hua^r",
+      "span": {
+        "start": 87,
+        "end": 92
+      },
+      "normalised": "huar",
+      "fvn": "Hverr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hverr-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Hverr",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "sum",
+      "span": {
+        "start": 95,
+        "end": 98
+      },
+      "normalised": "sum",
+      "fvn": "sem",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sem-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sem",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "biiþur",
+      "span": {
+        "start": 101,
+        "end": 108
+      },
+      "normalised": "biiþur",
+      "fvn": "biðr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bidja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "biðr",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "fyrri",
+      "span": {
+        "start": 111,
+        "end": 116
+      },
+      "normalised": "fyrri",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 3 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "henna...",
+      "span": {
+        "start": 119,
+        "end": 127
+      },
+      "normalised": "henna...",
+      "fvn": "henna[r]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

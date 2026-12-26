@@ -1,0 +1,510 @@
+{
+  "format_version": 1,
+  "id": "g-48",
+  "signum": "G 48",
+  "rundata_signum": "G 48 M",
+  "other_signa": [
+    "L 1912",
+    "L 1913"
+  ],
+  "object": {
+    "type": "målning med svart färg",
+    "object_type_sv": "målning med svart färg",
+    "object_type_en": "painting in black",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Eke kyrka",
+      "parish": "Eke sn",
+      "district": "Hemse ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1361?",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A [arum ÷ ...bti(r) ÷ ...u... ÷ biyrþ ÷ þusinn ÷ ithuntraþ ÷ at ÷ ok ÷ sekstih ÷ ... ... ÷ kirkia] malaþ ÷ bu ÷ ra [?ur ÷ sif...na ÷ kari ÷ (a)-l(e) ÷ na^uþ] §B [i(r)a^l ru--r]",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[arum ÷ ...bti(r) ÷ ...u... ÷ biyrþ ÷ þusinn ÷ ithuntraþ ÷ at ÷ ok ÷ sekstih ÷ ... ... ÷ kirkia] malaþ ÷ bu ÷ ra [?ur ÷ sif...na ÷ kari ÷ (a)-l(e) ÷ na^uþ]"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[i(r)a^l ru--r]"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A Arum [æ]ftiR \"[G]u[ðs] byrð þusind þryhundrað æitt ok sækstigi [þa vaR] kirkia malað ... ... ... ... ... ... ... §B ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 48 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Árum [e]ptir \"[G]u[ðs] byrð þúsund þryhundrað eitt ok sextigi [þá var] kirkja málað ... ... ... ... ... ... ... §B ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 48 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "The church [was] painted one thousand, three hundred and sixty-one years after God's birth ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 48 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "[arum",
+      "span": {
+        "start": 4,
+        "end": 9
+      },
+      "normalised": "arum",
+      "fvn": "Árum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ar-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Árum",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 48 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "...bti(r)",
+      "span": {
+        "start": 13,
+        "end": 22
+      },
+      "normalised": "...btir",
+      "fvn": "[e]ptir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "...u...",
+      "span": {
+        "start": 26,
+        "end": 33
+      },
+      "normalised": "...u...",
+      "fvn": "[G]u[ðs]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "biyrþ",
+      "span": {
+        "start": 37,
+        "end": 43
+      },
+      "normalised": "biyrþ",
+      "fvn": "byrð",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/byrd-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "byrð",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 48 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "þusinn",
+      "span": {
+        "start": 47,
+        "end": 54
+      },
+      "normalised": "þusinn",
+      "fvn": "þúsund",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thusund-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þúsund",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 48 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "ithuntraþ",
+      "span": {
+        "start": 58,
+        "end": 68
+      },
+      "normalised": "ithuntraþ",
+      "fvn": "þryhundrað",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "at",
+      "span": {
+        "start": 72,
+        "end": 74
+      },
+      "normalised": "at",
+      "fvn": "eitt",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/einn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eitt",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 48 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "ok",
+      "span": {
+        "start": 78,
+        "end": 80
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 48 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "sekstih",
+      "span": {
+        "start": 84,
+        "end": 91
+      },
+      "normalised": "sekstih",
+      "fvn": "sextigi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sextigi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sextigi",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 48 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "kirkia]",
+      "span": {
+        "start": 106,
+        "end": 113
+      },
+      "normalised": "kirkia",
+      "fvn": "kirkja",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kirkja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kirkja",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 48 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "malaþ",
+      "span": {
+        "start": 114,
+        "end": 120
+      },
+      "normalised": "malaþ",
+      "fvn": "málað",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "bu",
+      "span": {
+        "start": 124,
+        "end": 126
+      },
+      "normalised": "bu",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 12,
+      "section": "§A",
+      "raw": "ra",
+      "span": {
+        "start": 130,
+        "end": 132
+      },
+      "normalised": "ra",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 13,
+      "section": "§A",
+      "raw": "[?ur",
+      "span": {
+        "start": 133,
+        "end": 137
+      },
+      "normalised": "?ur",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 14,
+      "section": "§A",
+      "raw": "sif...na",
+      "span": {
+        "start": 141,
+        "end": 149
+      },
+      "normalised": "sif...na",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 15,
+      "section": "§A",
+      "raw": "kari",
+      "span": {
+        "start": 153,
+        "end": 157
+      },
+      "normalised": "kari",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 16,
+      "section": "§A",
+      "raw": "(a)-l(e)",
+      "span": {
+        "start": 161,
+        "end": 169
+      },
+      "normalised": "a-le",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 17,
+      "section": "§A",
+      "raw": "na^uþ]",
+      "span": {
+        "start": 173,
+        "end": 180
+      },
+      "normalised": "nauþ",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 18,
+      "section": "§B",
+      "raw": "[i(r)a^l",
+      "span": {
+        "start": 185,
+        "end": 193
+      },
+      "normalised": "iral",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 19,
+      "section": "§B",
+      "raw": "ru--r]",
+      "span": {
+        "start": 194,
+        "end": 200
+      },
+      "normalised": "ru--r",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

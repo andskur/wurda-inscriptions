@@ -1,0 +1,477 @@
+{
+  "format_version": 1,
+  "id": "og-181",
+  "signum": "Ög 181",
+  "rundata_signum": "Ög 181 $",
+  "other_signa": [
+    "B 873",
+    "L 1146"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Ledbergs kyrkogård",
+      "parish": "Ledbergs sn",
+      "district": "Valkebo hd",
+      "municipality": "Linköping",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A (b)isi · sati : st[(n)] : þisi : iftiR : þurkut : u----þi : faþur §B : sin : uk : þu : kuna : baþi : þmk:iii:sss:ttt:iii:l[(l)]l :",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(b)isi · sati : st[(n)] : þisi : iftiR : þurkut : u----þi : faþur"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": ": sin : uk : þu : kuna : baþi : þmk:iii:sss:ttt:iii:l[(l)]l :"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "?"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Bisi satti stæin þennsi æftiR \"Þorgaut ..., faður §B sinn ok þau \"Gunna baði. Þistill/mistill/kistill.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Ög 181 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Bisi setti stein þenna eptir \"Þorgaut ..., fôður §B sinn ok þau \"Gunna bæði. Þistill/mistill/kistill.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Ög 181 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Bisi placed this stone in memory of Þorgautr ... his father. §B And Gunna, both. Thistle, mistletoe, casket.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Ög 181 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "(b)isi",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "bisi",
+      "fvn": "Bisi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "sati",
+      "span": {
+        "start": 14,
+        "end": 18
+      },
+      "normalised": "sati",
+      "fvn": "setti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/setja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "setti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 181 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "setja",
+              "url": "https://en.wiktionary.org/wiki/setja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "setja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "st[(n)]",
+      "span": {
+        "start": 21,
+        "end": 28
+      },
+      "normalised": "stn",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "þisi",
+      "span": {
+        "start": 31,
+        "end": 36
+      },
+      "normalised": "þisi",
+      "fvn": "þenna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 181 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "iftiR",
+      "span": {
+        "start": 39,
+        "end": 44
+      },
+      "normalised": "iftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 181 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "þurkut",
+      "span": {
+        "start": 47,
+        "end": 54
+      },
+      "normalised": "þurkut",
+      "fvn": "Þorgaut",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "u----þi",
+      "span": {
+        "start": 57,
+        "end": 65
+      },
+      "normalised": "u----þi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "faþur",
+      "span": {
+        "start": 68,
+        "end": 74
+      },
+      "normalised": "faþur",
+      "fvn": "fôður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fadir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fôður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 181 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "faðir",
+              "url": "https://en.wiktionary.org/wiki/fa%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "faðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§B",
+      "raw": "sin",
+      "span": {
+        "start": 81,
+        "end": 84
+      },
+      "normalised": "sin",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "uk",
+      "span": {
+        "start": 87,
+        "end": 89
+      },
+      "normalised": "uk",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 10,
+      "section": "§B",
+      "raw": "þu",
+      "span": {
+        "start": 92,
+        "end": 95
+      },
+      "normalised": "þu",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§B",
+      "raw": "kuna",
+      "span": {
+        "start": 98,
+        "end": 102
+      },
+      "normalised": "kuna",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 12,
+      "section": "§B",
+      "raw": "baþi",
+      "span": {
+        "start": 105,
+        "end": 110
+      },
+      "normalised": "baþi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 13,
+      "section": "§B",
+      "raw": "þmk",
+      "span": {
+        "start": 113,
+        "end": 117
+      },
+      "normalised": "þmk",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 14,
+      "section": "§B",
+      "raw": "iii",
+      "span": {
+        "start": 118,
+        "end": 121
+      },
+      "normalised": "iii",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 15,
+      "section": "§B",
+      "raw": "sss",
+      "span": {
+        "start": 122,
+        "end": 125
+      },
+      "normalised": "sss",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 16,
+      "section": "§B",
+      "raw": "ttt",
+      "span": {
+        "start": 126,
+        "end": 129
+      },
+      "normalised": "ttt",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 17,
+      "section": "§B",
+      "raw": "iii",
+      "span": {
+        "start": 130,
+        "end": 133
+      },
+      "normalised": "iii",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 18,
+      "section": "§B",
+      "raw": "l[(l)]l",
+      "span": {
+        "start": 134,
+        "end": 141
+      },
+      "normalised": "lll",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

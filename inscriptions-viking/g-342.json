@@ -1,0 +1,402 @@
+{
+  "format_version": 1,
+  "id": "g-342",
+  "signum": "G 342",
+  "rundata_signum": "G 342",
+  "other_signa": [
+    "L 1740"
+  ],
+  "object": {
+    "type": "runsten i bildstensform",
+    "object_type_sv": "runsten i bildstensform",
+    "object_type_en": "runestone in picture-stone form",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "S:t Hans kyrkoruin",
+      "parish": "Visby",
+      "district": null,
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V 1000-1150",
+    "period": "viking",
+    "year_from": 1000,
+    "year_to": 1150,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "munkair × auk ...nkair × þa-R × -(a)-...----- -aþur × -...-...-(k) × a... ...un...R × al × rusta × auk × raisa × sta(i)... -...-iR × k... ...þur × uina",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "munkair × auk ...nkair × þa-R × -(a)-...----- -aþur × -...-...-(k) × a... ...un...R × al × rusta × auk × raisa × sta(i)... -...-iR × k... ...þur × uina"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr4 [Gräslund muntligt]"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"MungæiRR ok \"[Æi]ngæiRR(?) þæ[i]R ... [f]aður(?) ... ... [r]un[a]R allaR(?) rista(?) ok ræisa stæin [æft]iR ... ... <uina>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 342"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Mungeirr ok \"[Ei]ngeirr(?) þe[i]r ... [f]ôður(?) ... ... [r]ún[a]r allar(?) rista(?) ok reisa stein [ept]ir ... ... <uina>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 342"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Mungeirr and Eingeirr they ... father(?) ... ... had all the runes carved and the stone erected in memory of ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 342"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "munkair",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "munkair",
+      "fvn": "Mungeirr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 11,
+        "end": 14
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 342"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "...nkair",
+      "span": {
+        "start": 15,
+        "end": 23
+      },
+      "normalised": "...nkair",
+      "fvn": "[Ei]ngeirr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "þa-R",
+      "span": {
+        "start": 27,
+        "end": 32
+      },
+      "normalised": "þa-R",
+      "fvn": "þe[i]r",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "-(a)-...-----",
+      "span": {
+        "start": 36,
+        "end": 49
+      },
+      "normalised": "-a-...-----",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "-aþur",
+      "span": {
+        "start": 50,
+        "end": 56
+      },
+      "normalised": "-aþur",
+      "fvn": "[f]ôður(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "-...-...-(k)",
+      "span": {
+        "start": 60,
+        "end": 72
+      },
+      "normalised": "-...-...-k",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "a...",
+      "span": {
+        "start": 76,
+        "end": 80
+      },
+      "normalised": "a...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "...un...R",
+      "span": {
+        "start": 81,
+        "end": 90
+      },
+      "normalised": "...un...R",
+      "fvn": "[r]ún[a]r",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "al",
+      "span": {
+        "start": 94,
+        "end": 96
+      },
+      "normalised": "al",
+      "fvn": "allar(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "rusta",
+      "span": {
+        "start": 100,
+        "end": 105
+      },
+      "normalised": "rusta",
+      "fvn": "rista(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 109,
+        "end": 112
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 342"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "raisa",
+      "span": {
+        "start": 116,
+        "end": 121
+      },
+      "normalised": "raisa",
+      "fvn": "reisa",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisa",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 342"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "sta(i)...",
+      "span": {
+        "start": 125,
+        "end": 134
+      },
+      "normalised": "stai...",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "-...-iR",
+      "span": {
+        "start": 135,
+        "end": 142
+      },
+      "normalised": "-...-iR",
+      "fvn": "[ept]ir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "k...",
+      "span": {
+        "start": 146,
+        "end": 150
+      },
+      "normalised": "k...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "...þur",
+      "span": {
+        "start": 151,
+        "end": 158
+      },
+      "normalised": "...þur",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 17,
+      "section": "A",
+      "raw": "uina",
+      "span": {
+        "start": 162,
+        "end": 166
+      },
+      "normalised": "uina",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

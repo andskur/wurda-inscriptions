@@ -1,0 +1,175 @@
+{
+  "format_version": 1,
+  "id": "ir-7",
+  "signum": "IR 7",
+  "rundata_signum": "IR 7",
+  "other_signa": [],
+  "object": {
+    "type": "trähandtag med doppsko av kopparlegering",
+    "object_type_sv": "trähandtag med doppsko av kopparlegering",
+    "object_type_en": "wooden handle with a copper-alloy ferrule",
+    "material_type": "övrigt",
+    "material_type_sv": "övrigt",
+    "material_type_en": "other",
+    "material": "trä och koppar",
+    "material_sv": "trä och koppar",
+    "material_en": null,
+    "find_place": {
+      "place": "Christ Church Place",
+      "parish": "Dublin",
+      "district": null,
+      "municipality": null,
+      "country": "IE"
+    },
+    "current_location": "National Museum of Ireland (E122:15554)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V m 1000-t",
+    "period": "viking",
+    "year_from": 1034,
+    "year_to": 1066,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§AP [stil(t)(i)r-] §AQ [stil(i)(n)r-] §B [stili(n)r ka...]",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§AP",
+        "variant_group": "P",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[stil(t)(i)r-]"
+          }
+        ]
+      },
+      {
+        "label": "§AQ",
+        "variant_group": "Q",
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[stil(i)(n)r-]"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[stili(n)r ka...]"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§AP ... §AQ \"Stillingr/\"Stílingr §B \"Stillingr/\"Stílingr ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IR 7"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§AP ... §AQ \"Stillingr/\"Stílingr §B \"Stillingr/\"Stílingr ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IR 7"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§AP ... §AQ Stillingr 'The quiet one'/Stílingr 'The chap with the stylus' §B Stillingr 'The quiet one/Stílingr 'The chap with the stylus'",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IR 7"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§AP",
+      "raw": "[stil(t)(i)r-]",
+      "span": {
+        "start": 5,
+        "end": 19
+      },
+      "normalised": "stiltir-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§AQ",
+      "raw": "[stil(i)(n)r-]",
+      "span": {
+        "start": 25,
+        "end": 39
+      },
+      "normalised": "stilinr-",
+      "fvn": "Stillingr/\"Stílingr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "[stili(n)r",
+      "span": {
+        "start": 44,
+        "end": 54
+      },
+      "normalised": "stilinr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "ka...]",
+      "span": {
+        "start": 55,
+        "end": 61
+      },
+      "normalised": "ka...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

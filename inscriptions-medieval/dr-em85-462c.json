@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-462c",
+  "signum": "DR EM85;462C",
+  "rundata_signum": "DR EM85;462C $M?",
+  "other_signa": [
+    "DK SkL 52"
+  ],
+  "language": "non",
+  "object": {
+    "type": "runben [21]",
+    "object_type_sv": "runben [21]",
+    "object_type_en": "rune bone [21]",
+    "material_type": "ben/horn",
+    "material_type_sv": "ben/horn",
+    "material_type_en": "bone/horn",
+    "material": "ben",
+    "material_sv": "ben",
+    "material_en": "bone",
+    "find_place": {
+      "place": "Lund, kv. Färgaren 28",
+      "parish": "Lund",
+      "district": "Skåne",
+      "municipality": "Lund",
+      "country": "SE"
+    },
+    "current_location": "Lunds kulturhistoriska museum (71075:176)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M?",
+    "period": "medieval_uncertain",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "...(i)(t)ønkugi : urat funti",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...(i)(t)ønkugi : urat funti"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... vrat fundi(?)/funti(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;462C $M?"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... vrat fundi(?)/funti(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;462C $M?"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... shook (the) encounter(?) / font(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;462C $M?"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "...(i)(t)ønkugi",
+      "span": {
+        "start": 0,
+        "end": 16
+      },
+      "normalised": "...itønkugi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "urat",
+      "span": {
+        "start": 19,
+        "end": 23
+      },
+      "normalised": "urat",
+      "fvn": "vrat",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "funti",
+      "span": {
+        "start": 24,
+        "end": 29
+      },
+      "normalised": "funti",
+      "fvn": "fundi(?)/funti(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

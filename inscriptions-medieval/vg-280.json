@@ -1,0 +1,324 @@
+{
+  "format_version": 1,
+  "id": "vg-280",
+  "signum": "Vg 280",
+  "rundata_signum": "Vg 280 $M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "sticka",
+    "object_type_sv": "sticka",
+    "object_type_en": "slip of wood",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä, bok",
+    "material_sv": "trä, bok",
+    "material_en": null,
+    "find_place": {
+      "place": "Lödöse, Kroken 14:2",
+      "parish": "Sankt Peders sn",
+      "district": "Ale hd",
+      "municipality": "Lilla Edet",
+      "country": "SE"
+    },
+    "current_location": "SHM (27600:73:GI 3035), dep i Lödöse Museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1100-t (stratigr.)",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A (u)ær þu · uin min · arnfintir · læk- ... §B ...-lek þit · hua · kenke",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(u)ær þu · uin min · arnfintir · læk- ..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...-lek þit · hua · kenke"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A VeR þu vin minn, \"Arnfinnr! Lægg(?) ... §B ... þitt/þit hvaR(?)/hværr(?) gængi(?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 280 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Ver þú vinr minn, \"Arnfinnr! Legg(?) ... §B ... þitt/þít hvárr(?)/hverr(?) gengi(?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 280 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Be my friend, Arnfinnr! Lay(?) ... §B ... ... wherever(?)/whoever(?) would go(?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 280 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "(u)ær",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "uær",
+      "fvn": "Ver",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "þu",
+      "span": {
+        "start": 11,
+        "end": 14
+      },
+      "normalised": "þu",
+      "fvn": "þú",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thu-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þú",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 280 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þú",
+              "url": "https://en.wiktionary.org/wiki/%C3%BE%C3%BA",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þú"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "uin",
+      "span": {
+        "start": 18,
+        "end": 21
+      },
+      "normalised": "uin",
+      "fvn": "vinr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vinr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "vinr",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 280 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vinr",
+              "url": "https://en.wiktionary.org/wiki/vinr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "vinr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "min",
+      "span": {
+        "start": 22,
+        "end": 25
+      },
+      "normalised": "min",
+      "fvn": "minn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/minn-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "minn",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 280 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "minn",
+              "url": "https://en.wiktionary.org/wiki/minn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "minn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "arnfintir",
+      "span": {
+        "start": 29,
+        "end": 38
+      },
+      "normalised": "arnfintir",
+      "fvn": "Arnfinnr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "læk-",
+      "span": {
+        "start": 42,
+        "end": 47
+      },
+      "normalised": "læk-",
+      "fvn": "Legg(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "...-lek",
+      "span": {
+        "start": 56,
+        "end": 63
+      },
+      "normalised": "...-lek",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "þit",
+      "span": {
+        "start": 64,
+        "end": 68
+      },
+      "normalised": "þit",
+      "fvn": "þitt/þít",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§B",
+      "raw": "hua",
+      "span": {
+        "start": 72,
+        "end": 75
+      },
+      "normalised": "hua",
+      "fvn": "hvárr(?)/hverr(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "kenke",
+      "span": {
+        "start": 79,
+        "end": 84
+      },
+      "normalised": "kenke",
+      "fvn": "gengi(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

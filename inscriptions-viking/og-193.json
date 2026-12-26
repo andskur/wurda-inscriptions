@@ -1,0 +1,217 @@
+{
+  "format_version": 1,
+  "id": "og-193",
+  "signum": "Ög 193",
+  "rundata_signum": "Ög 193 $",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Härberga kyrka (nu: Herrberga)",
+      "parish": "Härberga sn (nu Herrberga)",
+      "district": "Vifolka hd",
+      "municipality": "Mjölby",
+      "country": "SE"
+    },
+    "current_location": "Rest 1947 vid ingången till kyrkogården.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A · sistin · ris(þ)... ... §B ...ftiR · keRmut · mak si...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "· sistin · ris(þ)... ..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...ftiR · keRmut · mak si..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "FP"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Sigstæinn ræisþ[i] ... §B [æ]ftiR \"GæiRmund, mag si[nn].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Ög 193 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Sigsteinn reist[i] ... §B [e]ptir \"Geirmund, mág si[nn].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Ög 193 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Sigsteinn raised ... §B in memory of Geirmundr, his kinsman-by-marriage.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Ög 193 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "sistin",
+      "span": {
+        "start": 7,
+        "end": 13
+      },
+      "normalised": "sistin",
+      "fvn": "Sigsteinn",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ris(þ)...",
+      "span": {
+        "start": 17,
+        "end": 27
+      },
+      "normalised": "risþ...",
+      "fvn": "reist[i]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "...ftiR",
+      "span": {
+        "start": 36,
+        "end": 43
+      },
+      "normalised": "...ftiR",
+      "fvn": "[e]ptir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "keRmut",
+      "span": {
+        "start": 47,
+        "end": 53
+      },
+      "normalised": "keRmut",
+      "fvn": "Geirmund",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "mak",
+      "span": {
+        "start": 57,
+        "end": 60
+      },
+      "normalised": "mak",
+      "fvn": "mág",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/magr-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mág",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 193 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mágr",
+              "url": "https://en.wiktionary.org/wiki/m%C3%A1gr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "mágr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "si...",
+      "span": {
+        "start": 61,
+        "end": 66
+      },
+      "normalised": "si...",
+      "fvn": "si[nn]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

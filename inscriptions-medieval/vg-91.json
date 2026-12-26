@@ -1,0 +1,300 @@
+{
+  "format_version": 1,
+  "id": "vg-91",
+  "signum": "Vg 91",
+  "rundata_signum": "Vg 91 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "kistlockformad gravhäll",
+    "object_type_sv": "kistlockformad gravhäll",
+    "object_type_en": "coffin-lid-shaped grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "sandsten",
+    "material_sv": "sandsten",
+    "material_en": "sandstone",
+    "find_place": {
+      "place": "Högstena kyrkogård",
+      "parish": "Högstena sn",
+      "district": "Gudhems hd",
+      "municipality": "Falköping",
+      "country": "SE"
+    },
+    "current_location": "Västergötlands museum, Skara",
+    "lost": false
+  },
+  "dating": {
+    "text": "M s 1100-t",
+    "period": "medieval",
+    "year_from": 1167,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "-(e)idir : au : b(a)^rne : do : kona ¶ andræsa : præst :",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "-(e)idir : au : b(a)^rne : do : kona"
+          },
+          {
+            "index": 1,
+            "text": "andræsa : præst :"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"[H]æiðr(?). Af barni do kona \"Andresa præsts.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 91 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"[H]eiðr(?). Af barni dó kona \"Andresar prests.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 91 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Heiðr. Of childbirth died the wife of Andrés the priest.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 91 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "-(e)idir",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "-eidir",
+      "fvn": "[H]eiðr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "au",
+      "span": {
+        "start": 11,
+        "end": 13
+      },
+      "normalised": "au",
+      "fvn": "Af",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/af-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "af",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 91 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "af",
+              "url": "https://en.wiktionary.org/wiki/af",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "af"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "b(a)^rne",
+      "span": {
+        "start": 16,
+        "end": 24
+      },
+      "normalised": "barne",
+      "fvn": "barni",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "do",
+      "span": {
+        "start": 27,
+        "end": 29
+      },
+      "normalised": "do",
+      "fvn": "dó",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/deyja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "dó",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 91 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "deyja",
+              "url": "https://en.wiktionary.org/wiki/deyja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "deyja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "kona",
+      "span": {
+        "start": 32,
+        "end": 36
+      },
+      "normalised": "kona",
+      "fvn": "kona",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kona-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kona",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 91 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kona",
+              "url": "https://en.wiktionary.org/wiki/kona",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kona"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "andræsa",
+      "span": {
+        "start": 40,
+        "end": 48
+      },
+      "normalised": "andræsa",
+      "fvn": "Andresar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "præst",
+      "span": {
+        "start": 51,
+        "end": 57
+      },
+      "normalised": "præst",
+      "fvn": "prests",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/prestr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "prests",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 91 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "prestr",
+              "url": "https://en.wiktionary.org/wiki/prestr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "prestr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

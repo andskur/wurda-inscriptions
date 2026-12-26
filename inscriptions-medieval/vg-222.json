@@ -1,0 +1,170 @@
+{
+  "format_version": 1,
+  "id": "vg-222",
+  "signum": "Vg 222",
+  "rundata_signum": "Vg 222 M",
+  "other_signa": [
+    "L 1980"
+  ],
+  "language": "latin",
+  "object": {
+    "type": "kyrkklocka",
+    "object_type_sv": "kyrkklocka",
+    "object_type_en": "church bell",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "malm",
+    "material_sv": "malm",
+    "material_en": "bell metal",
+    "find_place": {
+      "place": "Malma kyrka",
+      "parish": "Malma sn",
+      "district": "Viste hd",
+      "municipality": "Essunga",
+      "country": "SE"
+    },
+    "current_location": "Nu i Fridhems kyrka, Lägnums sn",
+    "lost": false
+  },
+  "dating": {
+    "text": "M m 1300-t",
+    "period": "medieval",
+    "year_from": 1334,
+    "year_to": 1366,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "a^u^æ maria ÷ iæssus + {HAQUINUS MASISTER}",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "a^u^æ maria ÷ iæssus + {HAQUINUS MASISTER}"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Ave \"Maria \"Iesus \"{Haquinus magister}.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 222 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Ave \"Maria \"Jesus \"{Haquinus magister}.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 222 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ave Maria Jesus {Haquinus magister}.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 222 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "a^u^æ",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "auæ",
+      "fvn": "Ave",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "maria",
+      "span": {
+        "start": 7,
+        "end": 12
+      },
+      "normalised": "maria",
+      "fvn": "Maria",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "iæssus",
+      "span": {
+        "start": 16,
+        "end": 23
+      },
+      "normalised": "iæssus",
+      "fvn": "Jesus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "{HAQUINUS",
+      "span": {
+        "start": 26,
+        "end": 35
+      },
+      "normalised": "HAQUINUS",
+      "fvn": "{Haquinus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "MASISTER}",
+      "span": {
+        "start": 36,
+        "end": 45
+      },
+      "normalised": "MASISTER",
+      "fvn": "magister}",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_script"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

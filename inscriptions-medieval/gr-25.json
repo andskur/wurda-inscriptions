@@ -1,0 +1,162 @@
+{
+  "format_version": 1,
+  "id": "gr-25",
+  "signum": "GR 25",
+  "rundata_signum": "GR 25 $M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "sländtrissa",
+    "object_type_sv": "sländtrissa",
+    "object_type_en": "spindle whorl",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "täljsten",
+    "material_sv": "täljsten",
+    "material_en": "soapstone",
+    "find_place": {
+      "place": "Igaliku/Gardar (Ø 47)",
+      "parish": null,
+      "district": "Østerbygd (Grönland)",
+      "municipality": "Kujalleq",
+      "country": "GL"
+    },
+    "current_location": "Nationalmuseet, København (D10461)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P bi^a^r^n^i §Q b?",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "bi^a^r^n^i"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "b?"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P \"Bjarni §Q ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "GR 25 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P \"Bjarni §Q ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "GR 25 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P Bjarni §Q ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "GR 25 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "bi^a^r^n^i",
+      "span": {
+        "start": 4,
+        "end": 14
+      },
+      "normalised": "biarni",
+      "fvn": "Bjarni",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/bjarni-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Bjarni",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "GR 25 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Bjarni",
+              "url": "https://en.wiktionary.org/wiki/Bjarni",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Bjarni"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§Q",
+      "raw": "b?",
+      "span": {
+        "start": 19,
+        "end": 21
+      },
+      "normalised": "b?",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

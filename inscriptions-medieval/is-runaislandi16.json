@@ -1,0 +1,591 @@
+{
+  "format_version": 1,
+  "id": "is-runaislandi16",
+  "signum": "IS RunaIslandi16",
+  "rundata_signum": "IS RunaIslandi16 M",
+  "other_signa": [],
+  "language": "mixed",
+  "object": {
+    "type": "prisma",
+    "object_type_sv": "prisma",
+    "object_type_en": "prism",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "basalt",
+    "material_sv": "basalt",
+    "material_en": "basalt",
+    "find_place": {
+      "place": "Kalmanstunga",
+      "parish": null,
+      "district": "Mýra sýsla",
+      "municipality": null,
+      "country": "IS"
+    },
+    "current_location": "Þjóðminjasafn (nr. 15015)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1429",
+    "period": "medieval",
+    "year_from": 1429,
+    "year_to": 1429,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ her ÷ huiler ÷ ion : gils ÷ son fins ÷ sonar · les : eina : p-ter · noster · firir · hans · sal ·",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ her ÷ huiler ÷ ion : gils ÷ son fins ÷ sonar · les : eina : p-ter · noster · firir · hans · sal ·"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Hér hvílir \"Jón \"Gísl sonr Finns sonar. Les eina p[a]ter noster fyrir hans sál.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IS RunaIslandi16 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Hér hvílir \"Jón \"Gísl sonr Finns sonar. Les eina p[a]ter noster fyrir hans sál.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IS RunaIslandi16 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Here rests Jón, son of Gísl Finnr's son. Read one paternoster for his soul.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IS RunaIslandi16 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "her",
+      "span": {
+        "start": 2,
+        "end": 5
+      },
+      "normalised": "her",
+      "fvn": "Hér",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/her-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hér",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hér",
+              "url": "https://en.wiktionary.org/wiki/h%C3%A9r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hér"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "huiler",
+      "span": {
+        "start": 9,
+        "end": 15
+      },
+      "normalised": "huiler",
+      "fvn": "hvílir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hvila-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hvílir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hvíla",
+              "url": "https://en.wiktionary.org/wiki/hv%C3%ADla",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hvíla"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ion",
+      "span": {
+        "start": 19,
+        "end": 22
+      },
+      "normalised": "ion",
+      "fvn": "Jón",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "gils",
+      "span": {
+        "start": 25,
+        "end": 29
+      },
+      "normalised": "gils",
+      "fvn": "Gísl",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "son",
+      "span": {
+        "start": 33,
+        "end": 36
+      },
+      "normalised": "son",
+      "fvn": "sonr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "fins",
+      "span": {
+        "start": 37,
+        "end": 41
+      },
+      "normalised": "fins",
+      "fvn": "Finns",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "sonar",
+      "span": {
+        "start": 45,
+        "end": 50
+      },
+      "normalised": "sonar",
+      "fvn": "sonar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "les",
+      "span": {
+        "start": 54,
+        "end": 57
+      },
+      "normalised": "les",
+      "fvn": "Les",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/les-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "les",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "les",
+              "url": "https://en.wiktionary.org/wiki/les",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "les"
+            }
+          ]
+        },
+        {
+          "entry": "non/lesa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "les",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lesa",
+              "url": "https://en.wiktionary.org/wiki/lesa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lesa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "eina",
+      "span": {
+        "start": 60,
+        "end": 64
+      },
+      "normalised": "eina",
+      "fvn": "eina",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eina-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "eina",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eina",
+              "url": "https://en.wiktionary.org/wiki/eina",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eina"
+            }
+          ]
+        },
+        {
+          "entry": "non/einir-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "eina",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "einir",
+              "url": "https://en.wiktionary.org/wiki/einir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "einir"
+            }
+          ]
+        },
+        {
+          "entry": "non/einn-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "eina",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "einn",
+              "url": "https://en.wiktionary.org/wiki/einn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "einn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "p-ter",
+      "span": {
+        "start": 67,
+        "end": 72
+      },
+      "normalised": "p-ter",
+      "fvn": "p[a]ter",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "noster",
+      "span": {
+        "start": 76,
+        "end": 82
+      },
+      "normalised": "noster",
+      "fvn": "noster",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "firir",
+      "span": {
+        "start": 86,
+        "end": 91
+      },
+      "normalised": "firir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fyrir",
+              "url": "https://en.wiktionary.org/wiki/fyrir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "fyrir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§A",
+      "raw": "hans",
+      "span": {
+        "start": 95,
+        "end": 99
+      },
+      "normalised": "hans",
+      "fvn": "hans",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hans",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hann",
+              "url": "https://en.wiktionary.org/wiki/hann",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hann"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "§A",
+      "raw": "sal",
+      "span": {
+        "start": 103,
+        "end": 106
+      },
+      "normalised": "sal",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS RunaIslandi16 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sál",
+              "url": "https://en.wiktionary.org/wiki/sál",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sál"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

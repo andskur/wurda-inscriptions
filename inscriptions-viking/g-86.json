@@ -1,0 +1,195 @@
+{
+  "format_version": 1,
+  "id": "g-86",
+  "signum": "G 86",
+  "rundata_signum": "G 86",
+  "other_signa": [],
+  "object": {
+    "type": "fragment av bildsten med runor",
+    "object_type_sv": "fragment av bildsten med runor",
+    "object_type_en": "fragment of picture stone with runes",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "ljusgrå sandsten",
+    "material_sv": "ljusgrå sandsten",
+    "material_en": null,
+    "find_place": {
+      "place": "Stånga kyrka",
+      "parish": "Stånga sn",
+      "district": "Burs ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I sakristian.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V 1000-1150",
+    "period": "viking",
+    "year_from": 1000,
+    "year_to": 1150,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A ...R auk : b(o)... ... §B ...-ni · uili(n)... ...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...R auk : b(o)... ..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...-ni · uili(n)... ..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr4"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A ... ok \"Bo[t]... ... §B ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 86"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A ... ok \"Bó[t]... ... §B ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 86"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A ... and Bót-... ... §B ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 86"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "...R",
+      "span": {
+        "start": 4,
+        "end": 8
+      },
+      "normalised": "...R",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "auk",
+      "span": {
+        "start": 9,
+        "end": 12
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 86"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "b(o)...",
+      "span": {
+        "start": 15,
+        "end": 22
+      },
+      "normalised": "bo...",
+      "fvn": "Bó[t]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "...-ni",
+      "span": {
+        "start": 31,
+        "end": 37
+      },
+      "normalised": "...-ni",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "uili(n)...",
+      "span": {
+        "start": 41,
+        "end": 51
+      },
+      "normalised": "uilin...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

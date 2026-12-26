@@ -1,0 +1,539 @@
+{
+  "format_version": 1,
+  "id": "n-232",
+  "signum": "N 232",
+  "rundata_signum": "N 232 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Bore kirke",
+      "parish": "Bore sn",
+      "district": "Rogaland fylke",
+      "municipality": "Klepp",
+      "country": "NO"
+    },
+    "current_location": "Stavanger museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A [+ kyþa : a^ntaþish : tu]æm natum [fyrir :] ka-[ntaha · rlo : ahmutr] §B [+ st-...n (:) antaþesk (:) æi]ni ÷ not ÷ æftir] × bøn...us÷mæsu] §C [þo--io... htaiask : tio þiom · farir ol^u ×]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[+ kyþa : a^ntaþish : tu]æm natum [fyrir :] ka-[ntaha · rlo : ahmutr]"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[+ st-...n (:) antaþesk (:) æi]ni ÷ not ÷ æftir] × bøn...us÷mæsu]"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[þo--io... htaiask : tio þiom · farir ol^u ×]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Gyða andaðisk tveim nóttum fyrir gangdag ... \"Ôgmundr. §B \"St[einu]nn(?) andaðisk einni nátt eptir \"Ben[edikt]usmessu §C \"... andaðisk tíu nóttum(?) fyrir \"Ól[afs]v[ôku].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 232 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Gyða andaðisk tveim nóttum fyrir gangdag ... \"Ôgmundr. §B \"St[einu]nn(?) andaðisk einni nátt eptir \"Ben[edikt]usmessu §C \"... andaðisk tíu nóttum(?) fyrir \"Ól[afs]v[ôku].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 232 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Gyða met her end two nights before Rogation day ... Ôgmundr §B Steinunn met her end one night after Benediktus-mass §C ... met her end ten nights before Ólafr's-vigil.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 232 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "kyþa",
+      "span": {
+        "start": 7,
+        "end": 12
+      },
+      "normalised": "kyþa",
+      "fvn": "Gyða",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "a^ntaþish",
+      "span": {
+        "start": 15,
+        "end": 25
+      },
+      "normalised": "antaþish",
+      "fvn": "andaðisk",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/anda-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "andaðisk",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 232 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "anda",
+              "url": "https://en.wiktionary.org/wiki/anda",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "anda"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "tu]æm",
+      "span": {
+        "start": 28,
+        "end": 34
+      },
+      "normalised": "tuæm",
+      "fvn": "tveim",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "natum",
+      "span": {
+        "start": 35,
+        "end": 40
+      },
+      "normalised": "natum",
+      "fvn": "nóttum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nott-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "nóttum",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 232 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "nótt",
+              "url": "https://en.wiktionary.org/wiki/n%C3%B3tt",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "nótt"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "[fyrir",
+      "span": {
+        "start": 41,
+        "end": 47
+      },
+      "normalised": "fyrir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "ka-[ntaha",
+      "span": {
+        "start": 51,
+        "end": 60
+      },
+      "normalised": "ka-ntaha",
+      "fvn": "gangdag",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "rlo",
+      "span": {
+        "start": 64,
+        "end": 67
+      },
+      "normalised": "rlo",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "ahmutr]",
+      "span": {
+        "start": 70,
+        "end": 77
+      },
+      "normalised": "ahmutr",
+      "fvn": "Ôgmundr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 8,
+      "section": "§B",
+      "raw": "st-...n",
+      "span": {
+        "start": 85,
+        "end": 92
+      },
+      "normalised": "st-...n",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "antaþesk",
+      "span": {
+        "start": 97,
+        "end": 106
+      },
+      "normalised": "antaþesk",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 10,
+      "section": "§B",
+      "raw": "æi]ni",
+      "span": {
+        "start": 111,
+        "end": 117
+      },
+      "normalised": "æini",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§B",
+      "raw": "not",
+      "span": {
+        "start": 121,
+        "end": 124
+      },
+      "normalised": "not",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 12,
+      "section": "§B",
+      "raw": "æftir]",
+      "span": {
+        "start": 128,
+        "end": 135
+      },
+      "normalised": "æftir",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 13,
+      "section": "§B",
+      "raw": "bøn...us",
+      "span": {
+        "start": 139,
+        "end": 148
+      },
+      "normalised": "bøn...us",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 14,
+      "section": "§B",
+      "raw": "mæsu]",
+      "span": {
+        "start": 150,
+        "end": 156
+      },
+      "normalised": "mæsu",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 15,
+      "section": "§C",
+      "raw": "[þo--io...",
+      "span": {
+        "start": 161,
+        "end": 172
+      },
+      "normalised": "þo--io...",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 16,
+      "section": "§C",
+      "raw": "htaiask",
+      "span": {
+        "start": 173,
+        "end": 180
+      },
+      "normalised": "htaiask",
+      "fvn": "andaðisk",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/anda-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "andaðisk",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 232 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "anda",
+              "url": "https://en.wiktionary.org/wiki/anda",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "anda"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 17,
+      "section": "§C",
+      "raw": "tio",
+      "span": {
+        "start": 183,
+        "end": 186
+      },
+      "normalised": "tio",
+      "fvn": "tíu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/tiu-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "tíu",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 232 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "tíu",
+              "url": "https://en.wiktionary.org/wiki/t%C3%ADu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "tíu"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 18,
+      "section": "§C",
+      "raw": "þiom",
+      "span": {
+        "start": 187,
+        "end": 192
+      },
+      "normalised": "þiom",
+      "fvn": "nóttum(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 19,
+      "section": "§C",
+      "raw": "farir",
+      "span": {
+        "start": 196,
+        "end": 201
+      },
+      "normalised": "farir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 232 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fyrir",
+              "url": "https://en.wiktionary.org/wiki/fyrir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "fyrir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 20,
+      "section": "§C",
+      "raw": "ol^u",
+      "span": {
+        "start": 202,
+        "end": 206
+      },
+      "normalised": "olu",
+      "fvn": "Ól[afs]v[ôku]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

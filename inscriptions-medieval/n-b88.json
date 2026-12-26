@@ -1,0 +1,492 @@
+{
+  "format_version": 1,
+  "id": "n-b88",
+  "signum": "N B88",
+  "rundata_signum": "N B88 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "fyrkantig pinne",
+    "object_type_sv": "fyrkantig pinne",
+    "object_type_en": "four-sided stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Engelgård-passasjen, Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 0/15845",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1335",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "- -(f) siþir ÷ a^lin ua^r (e)^k þa^r (e)r amær upl(e)ndkær b(e)do nu : u(e)^r(þ) (e)(k) u(þ)--",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "- -(f) siþir ÷ a^lin ua^r (e)^k þa^r (e)r amær upl(e)ndkær b(e)do nu : u(e)^r(þ) (e)(k) u(þ)--"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... [o]f síðir. Alinn var ek þar er alma upplendingar bendu. Nú verð ek ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B88 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... [o]f síðir. Alinn var ek þar er alma upplendingar bendu. Nú verð ek ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B88 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "[Norska] ... om sider. Født ble jeg der opplendinger spente buene. Nå blir jeg ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B88 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "-(f)",
+      "span": {
+        "start": 2,
+        "end": 6
+      },
+      "normalised": "-f",
+      "fvn": "[o]f",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "siþir",
+      "span": {
+        "start": 7,
+        "end": 13
+      },
+      "normalised": "siþir",
+      "fvn": "síðir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sida-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "síðir",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B88 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "síða",
+              "url": "https://en.wiktionary.org/wiki/s%C3%AD%C3%B0a",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "síða"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "a^lin",
+      "span": {
+        "start": 17,
+        "end": 22
+      },
+      "normalised": "alin",
+      "fvn": "Alinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ala-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "alinn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B88 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ala",
+              "url": "https://en.wiktionary.org/wiki/ala",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ala"
+            }
+          ]
+        },
+        {
+          "entry": "non/alinn-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "alinn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B88 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "alinn",
+              "url": "https://en.wiktionary.org/wiki/alinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "alinn"
+            }
+          ]
+        },
+        {
+          "entry": "non/alr-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "alinn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B88 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "alr",
+              "url": "https://en.wiktionary.org/wiki/alr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "alr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "ua^r",
+      "span": {
+        "start": 23,
+        "end": 27
+      },
+      "normalised": "uar",
+      "fvn": "var",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "var",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B88 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vera",
+              "url": "https://en.wiktionary.org/wiki/vera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "vera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "(e)^k",
+      "span": {
+        "start": 28,
+        "end": 33
+      },
+      "normalised": "ek",
+      "fvn": "ek",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "þa^r",
+      "span": {
+        "start": 34,
+        "end": 39
+      },
+      "normalised": "þar",
+      "fvn": "þar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thar-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B88 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þar",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEar",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þar"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "(e)r",
+      "span": {
+        "start": 40,
+        "end": 44
+      },
+      "normalised": "er",
+      "fvn": "er",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "amær",
+      "span": {
+        "start": 45,
+        "end": 50
+      },
+      "normalised": "amær",
+      "fvn": "alma",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/almr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "alma",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B88 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "almr",
+              "url": "https://en.wiktionary.org/wiki/almr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "almr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "upl(e)ndkær",
+      "span": {
+        "start": 51,
+        "end": 63
+      },
+      "normalised": "uplendkær",
+      "fvn": "upplendingar",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "b(e)do",
+      "span": {
+        "start": 64,
+        "end": 70
+      },
+      "normalised": "bedo",
+      "fvn": "bendu",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "nu",
+      "span": {
+        "start": 71,
+        "end": 73
+      },
+      "normalised": "nu",
+      "fvn": "Nú",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nu-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "nú",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B88 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "nú",
+              "url": "https://en.wiktionary.org/wiki/n%C3%BA",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "nú"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "u(e)^r(þ)",
+      "span": {
+        "start": 76,
+        "end": 86
+      },
+      "normalised": "uerþ",
+      "fvn": "verð",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 12,
+      "section": "§A",
+      "raw": "(e)(k)",
+      "span": {
+        "start": 87,
+        "end": 93
+      },
+      "normalised": "ek",
+      "fvn": "ek",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 13,
+      "section": "§A",
+      "raw": "u(þ)--",
+      "span": {
+        "start": 94,
+        "end": 101
+      },
+      "normalised": "uþ--",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

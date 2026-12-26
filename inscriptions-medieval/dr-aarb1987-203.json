@@ -1,0 +1,310 @@
+{
+  "format_version": 1,
+  "id": "dr-aarb1987-203",
+  "signum": "DR Aarb1987;203",
+  "rundata_signum": "DR Aarb1987;203 M",
+  "other_signa": [
+    "DK Sj 68"
+  ],
+  "language": "non",
+  "object": {
+    "type": "amulett",
+    "object_type_sv": "amulett",
+    "object_type_en": "amulet",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "bly",
+    "material_sv": "bly",
+    "material_en": "lead",
+    "find_place": {
+      "place": "Tårnborg, Tårnborggård",
+      "parish": "Tårnborg sn",
+      "district": "Slagelse hd, Sjælland",
+      "municipality": "Slagelse",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet (D 334/1999)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1250-1425",
+    "period": "medieval",
+    "year_from": 1250,
+    "year_to": 1425,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "--- ¶ akla + kala + laka + ¶ --o-imi(k)(l)(i)(i)",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "---"
+          },
+          {
+            "index": 1,
+            "text": "akla + kala + laka +"
+          },
+          {
+            "index": 2,
+            "text": "--o-imi(k)(l)(i)(i)"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... agla gala laga ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR Aarb1987;203 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... agla gala laga ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR Aarb1987;203 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... agla gala laga ('agla' = Thou art strong in eternity, Lord) ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR Aarb1987;203 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "akla",
+      "span": {
+        "start": 7,
+        "end": 11
+      },
+      "normalised": "akla",
+      "fvn": "agla",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "kala",
+      "span": {
+        "start": 14,
+        "end": 18
+      },
+      "normalised": "kala",
+      "fvn": "gala",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gala-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "gala",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR Aarb1987;203 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gala",
+              "url": "https://en.wiktionary.org/wiki/gala",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "gala"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "laka",
+      "span": {
+        "start": 21,
+        "end": 25
+      },
+      "normalised": "laka",
+      "fvn": "laga",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lag-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "laga",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR Aarb1987;203 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lag",
+              "url": "https://en.wiktionary.org/wiki/lag",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lag"
+            }
+          ]
+        },
+        {
+          "entry": "non/laga-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "laga",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR Aarb1987;203 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "laga",
+              "url": "https://en.wiktionary.org/wiki/laga",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "laga"
+            }
+          ]
+        },
+        {
+          "entry": "non/laga-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "laga",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR Aarb1987;203 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "laga",
+              "url": "https://en.wiktionary.org/wiki/laga",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "laga"
+            }
+          ]
+        },
+        {
+          "entry": "non/log-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "laga",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR Aarb1987;203 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lǫg",
+              "url": "https://en.wiktionary.org/wiki/l%C7%ABg",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lǫg"
+            }
+          ]
+        },
+        {
+          "entry": "non/logr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "laga",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR Aarb1987;203 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lǫgr",
+              "url": "https://en.wiktionary.org/wiki/l%C7%ABgr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lǫgr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "--o-imi(k)(l)(i)(i)",
+      "span": {
+        "start": 31,
+        "end": 50
+      },
+      "normalised": "--o-imiklii",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

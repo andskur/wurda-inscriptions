@@ -1,0 +1,690 @@
+{
+  "format_version": 1,
+  "id": "or-barnes9",
+  "signum": "Or Barnes9",
+  "rundata_signum": "Or Barnes9 M",
+  "other_signa": [
+    "Br Barnes9"
+  ],
+  "language": "mixed",
+  "object": {
+    "type": "gravkummel",
+    "object_type_sv": "gravkummel",
+    "object_type_en": "burial mound",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Maeshowe",
+      "parish": null,
+      "district": "Orkney",
+      "municipality": null,
+      "country": "GB"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M m 1100-t",
+    "period": "medieval",
+    "year_from": 1134,
+    "year_to": 1166,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A ingibiorh · hin fahra · æhkia §B môrhk · kona · hæfer · faret · lu(t) in her mihgil oflate §C ærlikr",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": "norska",
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ingibiorh · hin fahra · æhkia"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "môrhk · kona · hæfer · faret · lu(t) in her mihgil oflate"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ærlikr"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Ingibjôrg, hin fagra ekkja. §B Môrg kona hefir farit lút inn hér. Mikill ofláti. §C \"Erlingr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Or Barnes9 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Ingibjôrg, hin fagra ekkja. §B Môrg kona hefir farit lút inn hér. Mikill ofláti. §C \"Erlingr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Or Barnes9 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Ingibjôrg, the fair widow. §B Many a wife has travelled stooping in here. A great show-off. §C Erlingr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Or Barnes9 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "ingibiorh",
+      "span": {
+        "start": 4,
+        "end": 13
+      },
+      "normalised": "ingibiorh",
+      "fvn": "Ingibjôrg",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/ingibjorg-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Ingibjǫrg",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Ingibjǫrg",
+              "url": "https://en.wiktionary.org/wiki/Ingibj%C7%ABrg",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Ingibjǫrg"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "hin",
+      "span": {
+        "start": 17,
+        "end": 20
+      },
+      "normalised": "hin",
+      "fvn": "hin",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "fahra",
+      "span": {
+        "start": 21,
+        "end": 26
+      },
+      "normalised": "fahra",
+      "fvn": "fagra",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fagr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "fagra",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fagr",
+              "url": "https://en.wiktionary.org/wiki/fagr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "fagr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "æhkia",
+      "span": {
+        "start": 30,
+        "end": 36
+      },
+      "normalised": "æhkia",
+      "fvn": "ekkja",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ekkja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "ekkja",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ekkja",
+              "url": "https://en.wiktionary.org/wiki/ekkja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ekkja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "môrhk",
+      "span": {
+        "start": 41,
+        "end": 47
+      },
+      "normalised": "môrhk",
+      "fvn": "Môrg",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/margr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mǫrg",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "margr",
+              "url": "https://en.wiktionary.org/wiki/margr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "margr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "kona",
+      "span": {
+        "start": 51,
+        "end": 55
+      },
+      "normalised": "kona",
+      "fvn": "kona",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kona-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kona",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kona",
+              "url": "https://en.wiktionary.org/wiki/kona",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kona"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "hæfer",
+      "span": {
+        "start": 59,
+        "end": 65
+      },
+      "normalised": "hæfer",
+      "fvn": "hefir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hafa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hefir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hafa",
+              "url": "https://en.wiktionary.org/wiki/hafa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hafa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "faret",
+      "span": {
+        "start": 69,
+        "end": 74
+      },
+      "normalised": "faret",
+      "fvn": "farit",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/far-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "farit",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "far",
+              "url": "https://en.wiktionary.org/wiki/far",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "far"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§B",
+      "raw": "lu(t)",
+      "span": {
+        "start": 78,
+        "end": 83
+      },
+      "normalised": "lut",
+      "fvn": "lút",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "in",
+      "span": {
+        "start": 84,
+        "end": 86
+      },
+      "normalised": "in",
+      "fvn": "inn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/inn-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "inn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "inn",
+              "url": "https://en.wiktionary.org/wiki/inn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "inn"
+            }
+          ]
+        },
+        {
+          "entry": "non/inn-5",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "inn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "inn",
+              "url": "https://en.wiktionary.org/wiki/inn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "inn"
+            }
+          ]
+        },
+        {
+          "entry": "non/inna-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "inn",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "inna",
+              "url": "https://en.wiktionary.org/wiki/inna",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "inna"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§B",
+      "raw": "her",
+      "span": {
+        "start": 87,
+        "end": 90
+      },
+      "normalised": "her",
+      "fvn": "hér",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/her-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hér",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hér",
+              "url": "https://en.wiktionary.org/wiki/h%C3%A9r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hér"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "§B",
+      "raw": "mihgil",
+      "span": {
+        "start": 91,
+        "end": 97
+      },
+      "normalised": "mihgil",
+      "fvn": "Mikill",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/mikill-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "mikill",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mikill",
+              "url": "https://en.wiktionary.org/wiki/mikill",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "mikill"
+            }
+          ]
+        },
+        {
+          "entry": "non/mikill-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "mikill",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mikill",
+              "url": "https://en.wiktionary.org/wiki/mikill",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "mikill"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§B",
+      "raw": "oflate",
+      "span": {
+        "start": 98,
+        "end": 104
+      },
+      "normalised": "oflate",
+      "fvn": "ofláti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/oflati-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ofláti",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ofláti",
+              "url": "https://en.wiktionary.org/wiki/ofláti",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ofláti"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "§C",
+      "raw": "ærlikr",
+      "span": {
+        "start": 109,
+        "end": 116
+      },
+      "normalised": "ærlikr",
+      "fvn": "Erlingr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/erlingr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Erlingr",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Or Barnes9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Erlingr",
+              "url": "https://en.wiktionary.org/wiki/Erlingr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Erlingr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}
