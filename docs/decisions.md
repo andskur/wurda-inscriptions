@@ -121,3 +121,27 @@ Norwegian or Danish/Swedish shapes were used for `s` and `y`.
 early = `C00..C33`, mid = `C34..C66`, late = `C67..C99`; first and second halves are
 `C00..C49` and `C50..C99`; single approximate years (`ca 1200`, `omkr. 1000`) yield
 `(year, year)`. CLI and web views always display Rundata's wording alongside the years.
+
+## Openly licensed photos as a separate collection
+
+The photo list lives here as text (`photos/photos.jsonl`), and the pictures are
+built into a separate collection, not committed and not put into the
+inscriptions pack. Photos have their own creators and licences, which must not
+mix with the ODbL data, and pictures would make the pack many times larger.
+
+One list covers all corpora, because inscription IDs are unique across them and
+the apps then load one index. Only public domain, CC0, CC BY and CC BY-SA
+pictures are accepted, as stated by the source for that picture. An inscription
+without one gets a link to a site that shows it, when we know of one.
+
+Early inscriptions (Proto-Norse, continental and Old English) get up to three
+photos, Viking Age inscriptions one. Medieval inscriptions are in packs now,
+but the collection has no photos or photo links for them yet.
+
+## Wikimedia Commons photos and collection hosting
+
+Wikimedia Commons photos are copied into the collection (downloaded as
+thumbnails and converted to WebP) rather than loaded from Wikimedia. Six small
+pictures still load directly from Wikimedia because Wikimedia only serves their
+full-size files: Düwel/Gebühr1981;168, Öl 7, U 933, U 938, U 939 and U 940. The
+collection is published as a GitHub pre-release.

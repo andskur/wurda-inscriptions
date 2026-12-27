@@ -54,6 +54,8 @@ Runic-text Database itself.
   ([config/gotland-medieval.json](config/gotland-medieval.json)).
 - [data/gotland-words.tsv](data/gotland-words.tsv): Which Old Norse dictionary
   word stands behind each normalised word on Gotland's inscriptions.
+- [photos/](photos/README.md): List of openly licensed photos of inscriptions,
+  for all Wurda corpora.
 - `scripts/`: Deterministic validation, import, normalisation, and linking
   scripts (MPL-2.0).
 - `reports/`: Import and linking reports (created by the importer and linker).

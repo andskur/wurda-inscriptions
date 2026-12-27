@@ -13,6 +13,7 @@ import yaml
 from jsonschema import Draft202012Validator
 
 import import_rundata as imp
+from photos import validate_photos
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -249,7 +250,7 @@ def _validate_corpus_dir(
 
 
 def main() -> int:
-    errors = validate_repo(ROOT)
+    errors = validate_repo(ROOT) + validate_photos(ROOT)
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
@@ -260,13 +261,13 @@ def main() -> int:
     med_count = sum(len(list((ROOT / folder).glob("*.json"))) for folder, _ in MEDIEVAL_CORPORA)
     if v_count and med_count:
         print(
-            f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse, "
+            f"Validated reviewers.yaml, config/source.json, photos/, {count} Proto-Norse, "
             f"{v_count} Viking Age, and {med_count} medieval inscription file(s)."
         )
     elif v_count:
-        print(f"Validated reviewers.yaml, config/source.json, {count} Proto-Norse and {v_count} Viking Age inscription file(s).")
+        print(f"Validated reviewers.yaml, config/source.json, photos/, {count} Proto-Norse and {v_count} Viking Age inscription file(s).")
     else:
-        print(f"Validated reviewers.yaml, config/source.json, and {count} inscription file(s).")
+        print(f"Validated reviewers.yaml, config/source.json, photos/, and {count} inscription file(s).")
     return 0
 
 

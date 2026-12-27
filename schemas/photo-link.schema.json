@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wurda.org/schemas/inscriptions/photo-link.schema.json",
+  "title": "Wurda Inscription Photo Link",
+  "description": "One line of photos/links.jsonl: a page that shows pictures which are not openly licensed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["inscription", "signum", "label", "url"],
+  "properties": {
+    "inscription": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "signum": { "type": "string", "minLength": 1 },
+    "label": { "type": "string", "minLength": 1 },
+    "url": { "type": "string", "pattern": "^https://" }
+  }
+}
