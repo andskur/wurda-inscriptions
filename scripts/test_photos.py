@@ -12,9 +12,9 @@ import tempfile
 import unittest
 from unittest import mock
 
+import build_photos
 from PIL import Image
 
-import build_photos
 import photos
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -176,8 +176,28 @@ class BuildTests(PhotoCase):
         self.assertIsNone(photo["file"])
         self.assertTrue(photo["remote_url"].endswith("/960px-Comb.jpg"))
         self.assertEqual(photo["changes"], "resized")
-        self.assertEqual(list(out.glob("*.webp")), [])
+        self.assertEqual(list(out.rglob("*.webp")), [])
+        self.assertIsNone(index["inscriptions"]["dr-207"]["thumb"])
         self.assertIn("loaded from Wikimedia", (out / "CREDITS.md").read_text(encoding="utf-8"))
+
+    def test_list_picture_is_a_small_square_of_the_first_photo(self) -> None:
+        link = {"inscription": "sg-1", "signum": "SG-1", "label": "RuneS", "url": "https://example.org/"}
+        second = "https://samlinger.natmus.dk/do/asset/2.jpg"
+        rows = [
+            _photo(self.data, crop=[0, 0, 30, 40]),
+            _photo(self.data, order=2, source_image=second, crop=[30, 0, 30, 40]),
+        ]
+        out, index = self.build(*rows, links=[link])
+        thumb = index["inscriptions"]["dr-207"]["thumb"]
+        self.assertEqual(thumb["file"], "thumbs/dr-207.webp")
+        data = (out / thumb["file"]).read_bytes()
+        self.assertEqual((thumb["bytes"], thumb["sha256"]), (len(data), hashlib.sha256(data).hexdigest()))
+        with Image.open(io.BytesIO(data)) as image:
+            self.assertEqual(image.size, (160, 160))
+            red, _, blue = image.convert("RGB").getpixel((80, 80))
+        self.assertGreater(red, blue)
+        self.assertIsNone(index["inscriptions"]["sg-1"]["thumb"])
+        self.assertIn(f"{thumb['sha256']}  thumbs/dr-207.webp", (out / "SHA256SUMS").read_text(encoding="utf-8"))
 
     def test_crop_is_applied(self) -> None:
         out, index = self.build(_photo(self.data, crop=[30, 0, 30, 40]))
