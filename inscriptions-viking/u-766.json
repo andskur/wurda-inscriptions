@@ -1,0 +1,443 @@
+{
+  "format_version": 1,
+  "id": "u-766",
+  "signum": "U 766",
+  "rundata_signum": "U 766",
+  "other_signa": [
+    "B 639",
+    "L 717"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "gråsvart granit",
+    "material_sv": "gråsvart granit",
+    "material_en": null,
+    "find_place": {
+      "place": "Norrby, Back-Norrby",
+      "parish": "Vårfrukyrka sn",
+      "district": "Åsunda hd",
+      "municipality": "Enköping",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ kuþastr + [l](i)t + akua + steno + (t)uo + yf(t)(i) + est + sun sen + ayk + selfon sik +",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ kuþastr + [l](i)t + akua + steno + (t)uo + yf(t)(i) + est + sun sen + ayk + selfon sik +"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr4"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Guðfastr let haggva stæina tva æftiR \"Æist, sun sinn, ok sialfan sik.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 766"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Guðfastr lét hôggva steina tvá eptir \"Eist, son sinn, ok sjalfan sik.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 766"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Guðfastr had the two stones cut in memory of Eistr, his son, and for himself.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 766"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "kuþastr",
+      "span": {
+        "start": 2,
+        "end": 10
+      },
+      "normalised": "kuþastr",
+      "fvn": "Guðfastr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "[l](i)t",
+      "span": {
+        "start": 13,
+        "end": 20
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "akua",
+      "span": {
+        "start": 23,
+        "end": 27
+      },
+      "normalised": "akua",
+      "fvn": "hôggva",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hoggva-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hôggva",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 766"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hǫggva",
+              "url": "https://en.wiktionary.org/wiki/h%C7%ABggva",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hǫggva"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "steno",
+      "span": {
+        "start": 30,
+        "end": 35
+      },
+      "normalised": "steno",
+      "fvn": "steina",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "steina",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 766"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "(t)uo",
+      "span": {
+        "start": 38,
+        "end": 43
+      },
+      "normalised": "tuo",
+      "fvn": "tvá",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "yf(t)(i)",
+      "span": {
+        "start": 46,
+        "end": 54
+      },
+      "normalised": "yfti",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "est",
+      "span": {
+        "start": 57,
+        "end": 60
+      },
+      "normalised": "est",
+      "fvn": "Eist",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "sun",
+      "span": {
+        "start": 63,
+        "end": 66
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 766"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "sen",
+      "span": {
+        "start": 67,
+        "end": 70
+      },
+      "normalised": "sen",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 766"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "ayk",
+      "span": {
+        "start": 73,
+        "end": 76
+      },
+      "normalised": "ayk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 766"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "selfon",
+      "span": {
+        "start": 79,
+        "end": 85
+      },
+      "normalised": "selfon",
+      "fvn": "sjalfan",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sjalfr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sjalfan",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 766"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sjalfr",
+              "url": "https://en.wiktionary.org/wiki/sjalfr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sjalfr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "sik",
+      "span": {
+        "start": 86,
+        "end": 89
+      },
+      "normalised": "sik",
+      "fvn": "sik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sik-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sik",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 766"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sik",
+              "url": "https://en.wiktionary.org/wiki/sik",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sik"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

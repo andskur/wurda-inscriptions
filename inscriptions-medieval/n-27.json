@@ -1,0 +1,179 @@
+{
+  "format_version": 1,
+  "id": "n-27",
+  "signum": "N 27",
+  "rundata_signum": "N 27 M",
+  "other_signa": [],
+  "language": "mixed",
+  "object": {
+    "type": "ring, amulett",
+    "object_type_sv": "ring, amulett",
+    "object_type_en": "ring, amulet",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "brons",
+    "material_sv": "brons",
+    "material_en": "bronze",
+    "find_place": {
+      "place": "Ulvildrud",
+      "parish": "Ringsaker sn",
+      "district": "Hedmark fylke",
+      "municipality": "Ringsaker",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (nr. 8724)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ha... mik : aue maria",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ha... mik : aue maria"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... mik. Ave \"Maria.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 27 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... mik. Ave \"Maria.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 27 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... me. Hail Mary.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 27 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "ha...",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "ha...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "mik",
+      "span": {
+        "start": 6,
+        "end": 9
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 27 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "aue",
+      "span": {
+        "start": 12,
+        "end": 15
+      },
+      "normalised": "aue",
+      "fvn": "Ave",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "maria",
+      "span": {
+        "start": 16,
+        "end": 21
+      },
+      "normalised": "maria",
+      "fvn": "Maria",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

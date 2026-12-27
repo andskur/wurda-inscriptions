@@ -1,0 +1,242 @@
+{
+  "format_version": 1,
+  "id": "vg-41",
+  "signum": "Vg 41",
+  "rundata_signum": "Vg 41",
+  "other_signa": [],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Råda kyrkogård",
+      "parish": "Råda sn",
+      "district": "Kållands hd",
+      "municipality": "Lidköping",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V ca 1100",
+    "period": "viking",
+    "year_from": 1100,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "þura × let × kira × itir × t...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "þura × let × kira × itir × t..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr1 [Ljung muntligt]"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Þora let gæra æftiR \"...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 41"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Þóra lét gera eptir \"...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 41"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Þóra had (this) made in memory of ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 41"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "þura",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "þura",
+      "fvn": "Þóra",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "let",
+      "span": {
+        "start": 9,
+        "end": 12
+      },
+      "normalised": "let",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 41"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "kira",
+      "span": {
+        "start": 16,
+        "end": 20
+      },
+      "normalised": "kira",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 41"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gera",
+              "url": "https://en.wiktionary.org/wiki/gera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "gera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "itir",
+      "span": {
+        "start": 24,
+        "end": 28
+      },
+      "normalised": "itir",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 41"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "t...",
+      "span": {
+        "start": 32,
+        "end": 36
+      },
+      "normalised": "t...",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

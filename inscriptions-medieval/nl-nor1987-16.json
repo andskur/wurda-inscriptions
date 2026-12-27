@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "id": "nl-nor1987-16",
+  "signum": "NL NOR1987;16",
+  "rundata_signum": "NL NOR1987;16 $M",
+  "other_signa": [
+    "X NlNOR1987",
+    "16"
+  ],
+  "language": "non",
+  "object": {
+    "type": "nyckel",
+    "object_type_sv": "nyckel",
+    "object_type_en": "key",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "järn",
+    "material_sv": "järn",
+    "material_en": "iron",
+    "find_place": {
+      "place": "?",
+      "parish": "?",
+      "district": "Nederländerna",
+      "municipality": "?",
+      "country": "NL"
+    },
+    "current_location": "Universitetsbiblioteket i Amsterdam (inv.nr 60)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M?",
+    "period": "medieval_uncertain",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ænua^rs",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ænua^rs"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Ærnwars(?)/\"Ærnwarðs(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "NL NOR1987;16 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Ernvars(?)/\"Ernvarðs(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "NL NOR1987;16 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ernvarr's(?)/Ernvarðr's(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "NL NOR1987;16 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "ænua^rs",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "ænuars",
+      "fvn": "Ernvars(?)/\"Ernvarðs(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

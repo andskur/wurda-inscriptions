@@ -1,0 +1,215 @@
+{
+  "format_version": 1,
+  "id": "nl-aarb1987-194",
+  "signum": "NL Aarb1987;194",
+  "rundata_signum": "NL Aarb1987;194 M",
+  "other_signa": [
+    "DR AARB1987",
+    "194",
+    "X NlAARB1987"
+  ],
+  "language": "non",
+  "object": {
+    "type": "spelbricka",
+    "object_type_sv": "spelbricka",
+    "object_type_en": "gaming piece",
+    "material_type": "ben/horn",
+    "material_type_sv": "ben/horn",
+    "material_type_en": "bone/horn",
+    "material": "valrosstand",
+    "material_sv": "valrosstand",
+    "material_en": "walrus ivory",
+    "find_place": {
+      "place": "Helmond",
+      "parish": "Noord-Brabant",
+      "district": "Noord-Brabant, Nederländerna",
+      "municipality": null,
+      "country": "NL"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1100-1200-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1299,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "agerot(r)(a) : mosel- ¶ mahtelt ok pætær r--",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "agerot(r)(a) : mosel-"
+          },
+          {
+            "index": 1,
+            "text": "mahtelt ok pætær r--"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... \"Mosel(?) \"Mekthild(?) ok \"Pætær ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "NL Aarb1987;194 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... \"Mosel(?) \"Mekthildr(?) ok \"Pétr ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "NL Aarb1987;194 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... Mosel(?) Mekthildr(?) and Pétr ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "NL Aarb1987;194 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "agerot(r)(a)",
+      "span": {
+        "start": 0,
+        "end": 12
+      },
+      "normalised": "agerotra",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "mosel-",
+      "span": {
+        "start": 15,
+        "end": 21
+      },
+      "normalised": "mosel-",
+      "fvn": "Mosel(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "mahtelt",
+      "span": {
+        "start": 25,
+        "end": 32
+      },
+      "normalised": "mahtelt",
+      "fvn": "Mekthildr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "ok",
+      "span": {
+        "start": 33,
+        "end": 35
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "NL Aarb1987;194 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "pætær",
+      "span": {
+        "start": 36,
+        "end": 43
+      },
+      "normalised": "pætær",
+      "fvn": "Pétr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "r--",
+      "span": {
+        "start": 44,
+        "end": 47
+      },
+      "normalised": "r--",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

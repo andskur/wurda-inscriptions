@@ -1,0 +1,390 @@
+{
+  "format_version": 1,
+  "id": "u-546",
+  "signum": "U 546",
+  "rundata_signum": "U 546 $",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "röd sandsten",
+    "material_sv": "röd sandsten",
+    "material_en": "red sandstone",
+    "find_place": {
+      "place": "Husby-Lyhundra kyrka (nu: Husby-Sjuhundra)",
+      "parish": "Husby-Lyhundra sn (nu Husby-Sjuhundra)",
+      "district": "Lyhundra hd",
+      "municipality": "Norrtälje",
+      "country": "SE"
+    },
+    "current_location": "I tornkammaren.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "ahni · ok · au(þ)ulfr · auk · suni · litu · rita · st(a)...(a) · e...-R ...(b)(i)arn · faþur · ...n",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ahni · ok · au(þ)ulfr · auk · suni · litu · rita · st(a)...(a) · e...-R ...(b)(i)arn · faþur · ...n"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr4"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Agni ok \"AuðulfR ok \"Suni letu retta stæ[in]a æ[fti]R \"...biorn, faður [si]nn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 546 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Agni ok \"Auðulfr ok \"Soni létu rétta ste[in]a e[pti]r \"...bjôrn, fôður [si]nn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 546 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Agni and Auðulfr and Soni had the stones erected in memory of ...-bjôrn, their father.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 546 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "ahni",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "ahni",
+      "fvn": "Agni",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "ok",
+      "span": {
+        "start": 8,
+        "end": 10
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 546 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "au(þ)ulfr",
+      "span": {
+        "start": 14,
+        "end": 24
+      },
+      "normalised": "auþulfr",
+      "fvn": "Auðulfr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 28,
+        "end": 31
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 546 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "suni",
+      "span": {
+        "start": 35,
+        "end": 39
+      },
+      "normalised": "suni",
+      "fvn": "Soni",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "litu",
+      "span": {
+        "start": 43,
+        "end": 47
+      },
+      "normalised": "litu",
+      "fvn": "létu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "létu",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 546 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "rita",
+      "span": {
+        "start": 51,
+        "end": 55
+      },
+      "normalised": "rita",
+      "fvn": "rétta",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/retta-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rétta",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 546 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rétta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%A9tta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rétta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "st(a)...(a)",
+      "span": {
+        "start": 59,
+        "end": 70
+      },
+      "normalised": "sta...a",
+      "fvn": "ste[in]a",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "e...-R",
+      "span": {
+        "start": 74,
+        "end": 80
+      },
+      "normalised": "e...-R",
+      "fvn": "e[pti]r",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "...(b)(i)arn",
+      "span": {
+        "start": 81,
+        "end": 93
+      },
+      "normalised": "...biarn",
+      "fvn": "bjôrn",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "faþur",
+      "span": {
+        "start": 97,
+        "end": 103
+      },
+      "normalised": "faþur",
+      "fvn": "fôður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fadir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fôður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 546 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "faðir",
+              "url": "https://en.wiktionary.org/wiki/fa%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "faðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "...n",
+      "span": {
+        "start": 107,
+        "end": 111
+      },
+      "normalised": "...n",
+      "fvn": "[si]nn",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "format_version": 1,
+  "id": "so-272",
+  "signum": "Sö 272",
+  "rundata_signum": "Sö 272 $",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "gnejs",
+    "material_sv": "gnejs",
+    "material_en": "gneiss",
+    "find_place": {
+      "place": "Upp-Norrby",
+      "parish": "Österhaninge sn",
+      "district": "Sotholms hd",
+      "municipality": "Haninge",
+      "country": "SE"
+    },
+    "current_location": "I en åker 400 m N Söderby gård.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "·· þurfa(s)tr · let · rai-- · s-aen · þena · aftiR · halftan · suna · s-n ··",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "·· þurfa(s)tr · let · rai-- · s-aen · þena · aftiR · halftan · suna · s-n ··"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr1 - Pr2"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Þorfastr let ræi[sa] s[t]æin þenna æftiR \"Halfdan, sun/\"Suna s[i]nn/s[u]n.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Sö 272 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Þorfastr lét rei[sa] s[t]ein þenna eptir \"Halfdan, son/\"Sona s[i]nn/s[o]n.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Sö 272 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Þorfastr had this stone raised in memory of Halfdan, his son / Soni's son.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Sö 272 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "þurfa(s)tr",
+      "span": {
+        "start": 5,
+        "end": 16
+      },
+      "normalised": "þurfastr",
+      "fvn": "Þorfastr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "let",
+      "span": {
+        "start": 20,
+        "end": 23
+      },
+      "normalised": "let",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 272 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "rai--",
+      "span": {
+        "start": 27,
+        "end": 32
+      },
+      "normalised": "rai--",
+      "fvn": "rei[sa]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "s-aen",
+      "span": {
+        "start": 36,
+        "end": 41
+      },
+      "normalised": "s-aen",
+      "fvn": "s[t]ein",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "þena",
+      "span": {
+        "start": 45,
+        "end": 50
+      },
+      "normalised": "þena",
+      "fvn": "þenna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 272 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "aftiR",
+      "span": {
+        "start": 54,
+        "end": 59
+      },
+      "normalised": "aftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sö 272 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "halftan",
+      "span": {
+        "start": 63,
+        "end": 70
+      },
+      "normalised": "halftan",
+      "fvn": "Halfdan",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "suna",
+      "span": {
+        "start": 74,
+        "end": 78
+      },
+      "normalised": "suna",
+      "fvn": "son/\"Sona",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "s-n",
+      "span": {
+        "start": 82,
+        "end": 85
+      },
+      "normalised": "s-n",
+      "fvn": "s[i]nn/s[o]n",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

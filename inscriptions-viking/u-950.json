@@ -1,0 +1,948 @@
+{
+  "format_version": 1,
+  "id": "u-950",
+  "signum": "U 950",
+  "rundata_signum": "U 950",
+  "other_signa": [
+    "B 412",
+    "L 209"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "ljus granit",
+    "material_sv": "ljus granit",
+    "material_en": "light granite",
+    "find_place": {
+      "place": "Myrby",
+      "parish": "Danmarks sn",
+      "district": "Vaksala hd",
+      "municipality": "Uppsala",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "kunbiarn ' lit ' risa ' stin at ' [asif... ... ...u]n ' in nefkiR ' at ' broþur sin",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kunbiarn ' lit ' risa ' stin at ' [asif... ... ...u]n ' in nefkiR ' at ' broþur sin"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr4"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Gunnbiorn let ræisa stæin at \"As... ... [s]un, en \"NæfgæiRR at broður sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 950"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Gunnbjôrn lét reisa stein at \"Ás... ... [s]on, en \"Nefgeirr at bróður sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 950"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Gunnbjôrn had the stone raised in memory of Ás-... ... son; and Nefgeirr in memory of his brother.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 950"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "kunbiarn",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "kunbiarn",
+      "fvn": "Gunnbjôrn",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "lit",
+      "span": {
+        "start": 11,
+        "end": 14
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "risa",
+      "span": {
+        "start": 17,
+        "end": 21
+      },
+      "normalised": "risa",
+      "fvn": "reisa",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisa",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "stin",
+      "span": {
+        "start": 24,
+        "end": 28
+      },
+      "normalised": "stin",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "at",
+      "span": {
+        "start": 29,
+        "end": 31
+      },
+      "normalised": "at",
+      "fvn": "at",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/at-10",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-5",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-6",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-7",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "át",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1t",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "át"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-8",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-9",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/eta-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eta",
+              "url": "https://en.wiktionary.org/wiki/eta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "[asif...",
+      "span": {
+        "start": 34,
+        "end": 42
+      },
+      "normalised": "asif...",
+      "fvn": "Ás",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "...u]n",
+      "span": {
+        "start": 47,
+        "end": 53
+      },
+      "normalised": "...un",
+      "fvn": "[s]on",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "in",
+      "span": {
+        "start": 56,
+        "end": 58
+      },
+      "normalised": "in",
+      "fvn": "en",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/en-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "en",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "en",
+              "url": "https://en.wiktionary.org/wiki/en",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "en"
+            }
+          ]
+        },
+        {
+          "entry": "non/en-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "en",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "en",
+              "url": "https://en.wiktionary.org/wiki/en",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "en"
+            }
+          ]
+        },
+        {
+          "entry": "non/en-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "en",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "en",
+              "url": "https://en.wiktionary.org/wiki/en",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "en"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "nefkiR",
+      "span": {
+        "start": 59,
+        "end": 65
+      },
+      "normalised": "nefkiR",
+      "fvn": "Nefgeirr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "at",
+      "span": {
+        "start": 68,
+        "end": 70
+      },
+      "normalised": "at",
+      "fvn": "at",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/at-10",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-5",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-6",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-7",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "át",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1t",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "át"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-8",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/at-9",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "at",
+              "url": "https://en.wiktionary.org/wiki/at",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "at"
+            }
+          ]
+        },
+        {
+          "entry": "non/eta-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "at",
+          "why": "not in verified word list (10 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eta",
+              "url": "https://en.wiktionary.org/wiki/eta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "broþur",
+      "span": {
+        "start": 73,
+        "end": 80
+      },
+      "normalised": "broþur",
+      "fvn": "bróður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/brodir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bróður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "bróðir",
+              "url": "https://en.wiktionary.org/wiki/br%C3%B3%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "bróðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 81,
+        "end": 84
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 950"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,8 +1,6 @@
 # Wurda Inscriptions Corpus
 
-The Wurda Inscriptions Corpus stores Scandinavian Elder Futhark (Proto-Norse
-period) runic inscription records and their links to stable Wurda lexicon
-entry IDs.
+The Wurda Inscriptions Corpus stores Scandinavian runic inscription records and their links to stable Wurda lexicon entry IDs. Signed releases include Proto-Norse `2026.12.20-1` (`Latest`), Viking Age `viking-age-2026.12.25-4` (`3,400` inscriptions), medieval `medieval-2026.12.25-4` (`2,462` inscriptions), and Gotland medieval `gotland-medieval-2026.12.25-4` (`302` inscriptions).
 
 This corpus is based on the Scandinavian Runic-text Database (Samnordisk
 runtextdatabas), Uppsala University:
@@ -49,6 +47,13 @@ Runic-text Database itself.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for
   `basis: "reviewed"` links.
 - `inscriptions/`: One JSON file per inscription (`<id>.json`).
+- `inscriptions-viking/`: Viking Age inscriptions, in the same form.
+- `inscriptions-medieval/`: Medieval and undated inscriptions from outside Gotland, in
+  the same form ([config/medieval.json](config/medieval.json)).
+- `inscriptions-gotland/`: Medieval and undated inscriptions from Gotland, in the same form
+  ([config/gotland-medieval.json](config/gotland-medieval.json)).
+- [data/gotland-words.tsv](data/gotland-words.tsv): Which Old Norse dictionary
+  word stands behind each normalised word on Gotland's inscriptions.
 - [photos/](photos/README.md): List of openly licensed photos of inscriptions,
   for all Wurda corpora.
 - `scripts/`: Deterministic validation, import, normalisation, and linking

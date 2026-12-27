@@ -1,0 +1,374 @@
+{
+  "format_version": 1,
+  "id": "dr-125",
+  "signum": "DR 125",
+  "rundata_signum": "DR 125 $",
+  "other_signa": [
+    "DK MJy 46"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Dalbyover",
+      "parish": "Dalbyover sn",
+      "district": "Gjerlev hd, Nørrejylland",
+      "municipality": "Randers",
+      "country": "DK"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V Jelling",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "tufi : kitu : sun : sati : ... ¶ ...i : filaka : sin : ¶ fustra : þurknus",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "tufi : kitu : sun : sati : ... ¶ ...i : filaka : sin : ¶ fustra : þurknus"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Tofi \"Geddu sun satti ... ..., felaga sin, fostra \"Þorgnys.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 125 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Tófi \"Geddu sonr setti ... ..., félaga sinn, fóstra \"Þorgnýs.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 125 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Tófi Gedda's son placed ... ..., his partner, Þorgnýr's foster-son.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 125 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "tufi",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "tufi",
+      "fvn": "Tófi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "kitu",
+      "span": {
+        "start": 7,
+        "end": 11
+      },
+      "normalised": "kitu",
+      "fvn": "Geddu",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "sun",
+      "span": {
+        "start": 14,
+        "end": 17
+      },
+      "normalised": "sun",
+      "fvn": "sonr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonr",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 125 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "sati",
+      "span": {
+        "start": 20,
+        "end": 24
+      },
+      "normalised": "sati",
+      "fvn": "setti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/setja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "setti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 125 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "setja",
+              "url": "https://en.wiktionary.org/wiki/setja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "setja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "...i",
+      "span": {
+        "start": 34,
+        "end": 38
+      },
+      "normalised": "...i",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "filaka",
+      "span": {
+        "start": 41,
+        "end": 47
+      },
+      "normalised": "filaka",
+      "fvn": "félaga",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/felagi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "félaga",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 125 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "félagi",
+              "url": "https://en.wiktionary.org/wiki/f%C3%A9lagi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "félagi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 50,
+        "end": 53
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 125 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "fustra",
+      "span": {
+        "start": 59,
+        "end": 65
+      },
+      "normalised": "fustra",
+      "fvn": "fóstra",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fostra-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "fóstra",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 125 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fóstra",
+              "url": "https://en.wiktionary.org/wiki/fóstra",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "fóstra"
+            }
+          ]
+        },
+        {
+          "entry": "non/fostra-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "fóstra",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 125 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fóstra",
+              "url": "https://en.wiktionary.org/wiki/fóstra",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "fóstra"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "þurknus",
+      "span": {
+        "start": 68,
+        "end": 76
+      },
+      "normalised": "þurknus",
+      "fvn": "Þorgnýs",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

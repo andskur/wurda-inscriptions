@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "id": "n-a328",
+  "signum": "N A328",
+  "rundata_signum": "N A328 M",
+  "other_signa": [
+    "N 841"
+  ],
+  "language": "non",
+  "object": {
+    "type": "pinne",
+    "object_type_sv": "pinne",
+    "object_type_en": "stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Folkebibliotekstomta, Trondheim",
+      "parish": "Trondheim",
+      "district": "Sør-Trøndelag fylke",
+      "municipality": "Trondheim",
+      "country": "NO"
+    },
+    "current_location": "Vitenskapsmuseet, NTNU (N-114423)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1200-t eller ngt äldre",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1299,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "kirstr hio",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "kirstr hio"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Kristr/\"Gestr hjó.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N A328 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Kristr/\"Gestr hjó.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N A328 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Christ/Gestr cut.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N A328 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "kirstr",
+      "span": {
+        "start": 0,
+        "end": 6
+      },
+      "normalised": "kirstr",
+      "fvn": "Kristr/\"Gestr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "hio",
+      "span": {
+        "start": 7,
+        "end": 10
+      },
+      "normalised": "hio",
+      "fvn": "hjó",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hoggva-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hjó",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A328 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hǫggva",
+              "url": "https://en.wiktionary.org/wiki/h%C7%ABggva",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hǫggva"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

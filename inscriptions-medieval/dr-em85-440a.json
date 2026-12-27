@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-440a",
+  "signum": "DR EM85;440A",
+  "rundata_signum": "DR EM85;440A M",
+  "other_signa": [
+    "DK SJy 55"
+  ],
+  "language": "non",
+  "object": {
+    "type": "träinskrift",
+    "object_type_sv": "träinskrift",
+    "object_type_en": "wood inscription",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Brøns kirke",
+      "parish": "Brøns sn",
+      "district": "Hviding hd, Sønderjylland",
+      "municipality": "Tønder",
+      "country": "DK"
+    },
+    "current_location": "I kyrkans takkonstruktion.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fuþorkhn ¶ ÷ þidrik",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþorkhn"
+          },
+          {
+            "index": 1,
+            "text": "÷ þidrik"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "<fuþorkhn[iast]> \"Þiuþrik",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;440A M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "<fuþorkhn[iast]> \"Þjóðrekr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;440A M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "<fuþorkhniast> Þjóðrekr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;440A M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "fuþorkhn",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "fuþorkhn",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "futhark_row"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "þidrik",
+      "span": {
+        "start": 16,
+        "end": 23
+      },
+      "normalised": "þidrik",
+      "fvn": "Þjóðrekr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

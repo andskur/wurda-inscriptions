@@ -1,0 +1,245 @@
+{
+  "format_version": 1,
+  "id": "u-1027",
+  "signum": "U 1027",
+  "rundata_signum": "U 1027",
+  "other_signa": [],
+  "object": {
+    "type": "fragment av runsten",
+    "object_type_sv": "fragment av runsten",
+    "object_type_en": "fragment of runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "blågrå granit",
+    "material_sv": "blågrå granit",
+    "material_en": "blue-grey granite",
+    "find_place": {
+      "place": "Lena kyrka",
+      "parish": "Lena sn",
+      "district": "Norunda hd",
+      "municipality": "Uppsala",
+      "country": "SE"
+    },
+    "current_location": "70 m S om bogårdsmurens SV hörn.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "...[(n) '] uk ' ihul ' uk ' gisl ' uitr ' li... ...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...[(n) '] uk ' ihul ' uk ' gisl ' uitr ' li... ..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr4"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"... ok \"Igull ok \"Gisl, \"Øyndr(?) le[tu] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 1027"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"... ok \"Ígull ok \"Gísl, \"Eyndr(?) lé[tu] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 1027"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... and Ígull and Gísl (and) Eyndr(?) had ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 1027"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "...[(n)",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "...n",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "uk",
+      "span": {
+        "start": 11,
+        "end": 13
+      },
+      "normalised": "uk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 1027"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "ihul",
+      "span": {
+        "start": 16,
+        "end": 20
+      },
+      "normalised": "ihul",
+      "fvn": "Ígull",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "uk",
+      "span": {
+        "start": 23,
+        "end": 25
+      },
+      "normalised": "uk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 1027"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "gisl",
+      "span": {
+        "start": 28,
+        "end": 32
+      },
+      "normalised": "gisl",
+      "fvn": "Gísl",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "uitr",
+      "span": {
+        "start": 35,
+        "end": 39
+      },
+      "normalised": "uitr",
+      "fvn": "Eyndr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "li...",
+      "span": {
+        "start": 42,
+        "end": 47
+      },
+      "normalised": "li...",
+      "fvn": "lé[tu]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

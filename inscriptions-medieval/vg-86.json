@@ -1,0 +1,190 @@
+{
+  "format_version": 1,
+  "id": "vg-86",
+  "signum": "Vg 86",
+  "rundata_signum": "Vg 86 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "sandsten",
+    "material_sv": "sandsten",
+    "material_en": "sandstone",
+    "find_place": {
+      "place": "Edåsa kyrka",
+      "parish": "Edåsa sn",
+      "district": "Gudhems hd",
+      "municipality": "Skövde",
+      "country": "SE"
+    },
+    "current_location": "Västergötlands museum, Skara.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "pætær · girþi mik",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "pætær · girþi mik"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Petr gærði mik.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Vg 86 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Pétr gerði mik.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Vg 86 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Pétr made me.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Vg 86 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "pætær",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "pætær",
+      "fvn": "Pétr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "girþi",
+      "span": {
+        "start": 11,
+        "end": 17
+      },
+      "normalised": "girþi",
+      "fvn": "gerði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gerði",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 86 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gera",
+              "url": "https://en.wiktionary.org/wiki/gera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "gera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "mik",
+      "span": {
+        "start": 18,
+        "end": 21
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Vg 86 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

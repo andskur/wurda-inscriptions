@@ -1,0 +1,779 @@
+{
+  "format_version": 1,
+  "id": "n-68",
+  "signum": "N 68",
+  "rundata_signum": "N 68",
+  "other_signa": [
+    "L 1455"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "röd ringerike-sandsten",
+    "material_sv": "röd ringerike-sandsten",
+    "material_en": "red Ringerike sandstone",
+    "find_place": {
+      "place": "Dynna",
+      "parish": "Gran/Tingelstad sn",
+      "district": "Oppland fylke",
+      "municipality": "Gran",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (nr. 9909)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V ca 1025-1050",
+    "period": "viking",
+    "year_from": 1025,
+    "year_to": 1050,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "× kunuur × kirþi × bru × þririks tutir × iftir osriþi × tutur × sina × su uas mar hanarst × o haþalanti",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "× kunuur × kirþi × bru × þririks tutir × iftir osriþi × tutur × sina × su uas mar hanarst × o haþalanti"
+          }
+        ]
+      }
+    ],
+    "rune_variant": [
+      "long-branch",
+      "short-twig"
+    ],
+    "rune_types_raw": "kortkvist/långkvist",
+    "style": "RAK?"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Gunnvôr gerði brú, \"Þrýðríks dóttir, eptir \"Ástríði, dóttur sína. Sú var mær hônnurst á \"Haðalandi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 68"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Gunnvôr gerði brú, \"Þrýðríks dóttir, eptir \"Ástríði, dóttur sína. Sú var mær hônnurst á \"Haðalandi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 68"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Gunnvôr, Þryðríkr's daughter, made the bridge in memory of her daughter Ástríðr. She was the handiest maiden in Haðaland.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 68"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "kunuur",
+      "span": {
+        "start": 3,
+        "end": 9
+      },
+      "normalised": "kunuur",
+      "fvn": "Gunnvôr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gunnvor-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Gunnvôr",
+          "why": "proper name not in verified word list (1 PROPN candidate(s))",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Gunnvǫr",
+              "url": "https://en.wiktionary.org/wiki/Gunnv%C7%ABr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Gunnvǫr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "kirþi",
+      "span": {
+        "start": 13,
+        "end": 19
+      },
+      "normalised": "kirþi",
+      "fvn": "gerði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gerði",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gera",
+              "url": "https://en.wiktionary.org/wiki/gera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "gera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "bru",
+      "span": {
+        "start": 23,
+        "end": 26
+      },
+      "normalised": "bru",
+      "fvn": "brú",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bru-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "brú",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "brú",
+              "url": "https://en.wiktionary.org/wiki/br%C3%BA",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "brú"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "þririks",
+      "span": {
+        "start": 30,
+        "end": 38
+      },
+      "normalised": "þririks",
+      "fvn": "Þrýðríks",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "tutir",
+      "span": {
+        "start": 39,
+        "end": 44
+      },
+      "normalised": "tutir",
+      "fvn": "dóttir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/dottir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "dóttir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "dóttir",
+              "url": "https://en.wiktionary.org/wiki/d%C3%B3ttir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "dóttir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "iftir",
+      "span": {
+        "start": 48,
+        "end": 53
+      },
+      "normalised": "iftir",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "osriþi",
+      "span": {
+        "start": 54,
+        "end": 61
+      },
+      "normalised": "osriþi",
+      "fvn": "Ástríði",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "tutur",
+      "span": {
+        "start": 65,
+        "end": 70
+      },
+      "normalised": "tutur",
+      "fvn": "dóttur",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/dottir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "dóttur",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "dóttir",
+              "url": "https://en.wiktionary.org/wiki/d%C3%B3ttir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "dóttir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "sina",
+      "span": {
+        "start": 74,
+        "end": 78
+      },
+      "normalised": "sina",
+      "fvn": "sína",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sína",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "su",
+      "span": {
+        "start": 82,
+        "end": 84
+      },
+      "normalised": "su",
+      "fvn": "Sú",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/su-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Sú",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sú",
+              "url": "https://en.wiktionary.org/wiki/s%C3%BA",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sú"
+            }
+          ]
+        },
+        {
+          "entry": "non/syr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "Sú",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sýr",
+              "url": "https://en.wiktionary.org/wiki/s%C3%BDr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sýr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "uas",
+      "span": {
+        "start": 85,
+        "end": 88
+      },
+      "normalised": "uas",
+      "fvn": "var",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "var",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vera",
+              "url": "https://en.wiktionary.org/wiki/vera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "vera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "mar",
+      "span": {
+        "start": 89,
+        "end": 92
+      },
+      "normalised": "mar",
+      "fvn": "mær",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/maer-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mær",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mær",
+              "url": "https://en.wiktionary.org/wiki/m%C3%A6r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "mær"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "hanarst",
+      "span": {
+        "start": 93,
+        "end": 100
+      },
+      "normalised": "hanarst",
+      "fvn": "hônnurst",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "o",
+      "span": {
+        "start": 104,
+        "end": 105
+      },
+      "normalised": "o",
+      "fvn": "á",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/a-10",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-11",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-7",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-8",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/a-9",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "á",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "á"
+            }
+          ]
+        },
+        {
+          "entry": "non/aer-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ær",
+              "url": "https://en.wiktionary.org/wiki/%C3%A6r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ær"
+            }
+          ]
+        },
+        {
+          "entry": "non/ai-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ái",
+              "url": "https://en.wiktionary.org/wiki/%C3%A1i",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ái"
+            }
+          ]
+        },
+        {
+          "entry": "non/o-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "á",
+          "why": "not in verified word list (8 candidate(s), 8 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 68"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ǫ́",
+              "url": "https://en.wiktionary.org/wiki/%C7%AB%CC%81",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ǫ́"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "haþalanti",
+      "span": {
+        "start": 106,
+        "end": 116
+      },
+      "normalised": "haþalanti",
+      "fvn": "Haðalandi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "format_version": 1,
+  "id": "dr-179",
+  "signum": "DR 179",
+  "rundata_signum": "DR 179 M",
+  "other_signa": [
+    "L 1960",
+    "DK Fyn 44"
+  ],
+  "language": "mixed",
+  "object": {
+    "type": "rökelsekar",
+    "object_type_sv": "rökelsekar",
+    "object_type_en": "censer",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "bronslegering",
+    "material_sv": "bronslegering",
+    "material_en": "bronze alloy",
+    "find_place": {
+      "place": "Ollerup",
+      "parish": "Ollerup sn",
+      "district": "Sunds hd, Fyn",
+      "municipality": "Svendborg",
+      "country": "DK"
+    },
+    "current_location": "Nationalmuseet",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1200-1250",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1250,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ magistær : iakobus : me fesit : toke : køptæ mik : mariia",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ magistær : iakobus : me fesit : toke : køptæ mik : mariia"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Magister \"Iacobus me fecit. \"Toke køptæ mik. \"Maria.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 179 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Magister \"Jacobus me fecit. \"Tóki keypti mik. \"María.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 179 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Master Jacobus made me. Tóki bought me. Mary.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 179 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "magistær",
+      "span": {
+        "start": 2,
+        "end": 11
+      },
+      "normalised": "magistær",
+      "fvn": "Magister",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "iakobus",
+      "span": {
+        "start": 14,
+        "end": 21
+      },
+      "normalised": "iakobus",
+      "fvn": "Jacobus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "me",
+      "span": {
+        "start": 24,
+        "end": 26
+      },
+      "normalised": "me",
+      "fvn": "me",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "fesit",
+      "span": {
+        "start": 27,
+        "end": 32
+      },
+      "normalised": "fesit",
+      "fvn": "fecit",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "toke",
+      "span": {
+        "start": 35,
+        "end": 39
+      },
+      "normalised": "toke",
+      "fvn": "Tóki",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "køptæ",
+      "span": {
+        "start": 42,
+        "end": 49
+      },
+      "normalised": "køptæ",
+      "fvn": "keypti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kaupa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "keypti",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 179 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kaupa",
+              "url": "https://en.wiktionary.org/wiki/kaupa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kaupa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "mik",
+      "span": {
+        "start": 50,
+        "end": 53
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 179 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "mariia",
+      "span": {
+        "start": 56,
+        "end": 62
+      },
+      "normalised": "mariia",
+      "fvn": "María",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

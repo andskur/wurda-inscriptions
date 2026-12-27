@@ -1,0 +1,430 @@
+{
+  "format_version": 1,
+  "id": "og-198",
+  "signum": "Ög 198",
+  "rundata_signum": "Ög 198 $",
+  "other_signa": [],
+  "object": {
+    "type": null,
+    "object_type_sv": null,
+    "object_type_en": null,
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Normlösa klockaregård",
+      "parish": "Normlösa sn",
+      "district": "Vifolka hd",
+      "municipality": "Mjölby",
+      "country": "SE"
+    },
+    "current_location": "Nu i vapenhuset.",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "uluf : auk : þa... ... ... ... (:) sin × iR buki × i × u-(a)uaþi",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "uluf : auk : þa... ... ... ... (:) sin × iR buki × i × u-(a)uaþi"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Olof ok \"... ... ... ... sinn, eR byggi i \"Øy[r]avaði.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Ög 198 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Ólôf ok \"... ... ... ... sinn, er bjó í \"Ey[r]avaði.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Ög 198 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ólôf and ... ... ... their ... He lived in Eyravað.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Ög 198 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "uluf",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "uluf",
+      "fvn": "Ólôf",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "auk",
+      "span": {
+        "start": 7,
+        "end": 10
+      },
+      "normalised": "auk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "þa...",
+      "span": {
+        "start": 13,
+        "end": 19
+      },
+      "normalised": "þa...",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "sin",
+      "span": {
+        "start": 36,
+        "end": 39
+      },
+      "normalised": "sin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "iR",
+      "span": {
+        "start": 43,
+        "end": 45
+      },
+      "normalised": "iR",
+      "fvn": "er",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/er-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/er-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/er-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/erja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "erja",
+              "url": "https://en.wiktionary.org/wiki/erja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "erja"
+            }
+          ]
+        },
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "not in verified word list (5 candidate(s), 5 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vera",
+              "url": "https://en.wiktionary.org/wiki/vera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "vera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "buki",
+      "span": {
+        "start": 46,
+        "end": 50
+      },
+      "normalised": "buki",
+      "fvn": "bjó",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bua-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bjó",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "búa",
+              "url": "https://en.wiktionary.org/wiki/b%C3%BAa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "búa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "i",
+      "span": {
+        "start": 54,
+        "end": 55
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Ög 198 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "í",
+              "url": "https://en.wiktionary.org/wiki/%C3%AD",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "í"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "u-(a)uaþi",
+      "span": {
+        "start": 59,
+        "end": 69
+      },
+      "normalised": "u-auaþi",
+      "fvn": "Ey[r]avaði",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

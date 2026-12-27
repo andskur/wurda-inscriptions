@@ -1,0 +1,218 @@
+{
+  "format_version": 1,
+  "id": "g-69",
+  "signum": "G 69",
+  "rundata_signum": "G 69 M",
+  "other_signa": [],
+  "object": {
+    "type": "svagt trapetsoid gravhäll",
+    "object_type_sv": "svagt trapetsoid gravhäll",
+    "object_type_en": "slightly trapezoid grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "sandsten",
+    "material_sv": "sandsten",
+    "material_en": "sandstone",
+    "find_place": {
+      "place": "Sproge kyrka",
+      "parish": "Sproge sn",
+      "district": "Hablinge ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Gotlands museum (C 46)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1200",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1200,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "sihraifr : giarþi : iohan : lit : gi(a)(r)(a)",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sihraifr : giarþi : iohan : lit : gi(a)(r)(a)"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"SigræifR gærði. \"Iohan let gæra.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 69 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Sigreifr gerði. \"Jóhan lét gera.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 69 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Sigreifr made. Jóhan had (it) made. Sigreifr made. Jóhan had (it) made.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 69 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "sihraifr",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "sihraifr",
+      "fvn": "Sigreifr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "giarþi",
+      "span": {
+        "start": 11,
+        "end": 18
+      },
+      "normalised": "giarþi",
+      "fvn": "gerði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gerði",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 69 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "iohan",
+      "span": {
+        "start": 21,
+        "end": 26
+      },
+      "normalised": "iohan",
+      "fvn": "Jóhan",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "lit",
+      "span": {
+        "start": 29,
+        "end": 32
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 69 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "gi(a)(r)(a)",
+      "span": {
+        "start": 35,
+        "end": 46
+      },
+      "normalised": "giara",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 69 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

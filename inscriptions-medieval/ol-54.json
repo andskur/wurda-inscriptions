@@ -1,0 +1,445 @@
+{
+  "format_version": 1,
+  "id": "ol-54",
+  "signum": "Öl 54",
+  "rundata_signum": "Öl 54 †$M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "målad eller ristad",
+    "object_type_sv": "målad eller ristad",
+    "object_type_en": "painted or carved",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Löts kyrka",
+      "parish": "Löts sn",
+      "district": "Slättbo hd",
+      "municipality": "Borgholm",
+      "country": "SE"
+    },
+    "current_location": "På pelare i högkoret.",
+    "lost": true
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[hævðen : þe ÷ mera ÷ mik ÷ givit : þt ÷ u^æret ÷ bætar ÷ skivit]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[hævðen : þe ÷ mera ÷ mik ÷ givit : þt ÷ u^æret ÷ bætar ÷ skivit]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Hafðin þæiR mæiRa mik gefit, þa veRit betr skrifit.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Öl 54 †$M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Hafði þeir meira mik gefit, þá verit betr skrifat.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Öl 54 †$M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Had they given me more, then (this) would be better written.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Öl 54 †$M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "[hævðen",
+      "span": {
+        "start": 0,
+        "end": 9
+      },
+      "normalised": "hævðen",
+      "fvn": "Hafði",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "þe",
+      "span": {
+        "start": 12,
+        "end": 15
+      },
+      "normalised": "þe",
+      "fvn": "þeir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/their-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þeir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þeir",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEeir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þeir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "mera",
+      "span": {
+        "start": 19,
+        "end": 23
+      },
+      "normalised": "mera",
+      "fvn": "meira",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "mik",
+      "span": {
+        "start": 27,
+        "end": 30
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "givit",
+      "span": {
+        "start": 34,
+        "end": 39
+      },
+      "normalised": "givit",
+      "fvn": "gefit",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "þt",
+      "span": {
+        "start": 42,
+        "end": 45
+      },
+      "normalised": "þt",
+      "fvn": "þá",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/tha-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "þá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þá",
+              "url": "https://en.wiktionary.org/wiki/%C3%BE%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þá"
+            }
+          ]
+        },
+        {
+          "entry": "non/tha-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "þá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þá",
+              "url": "https://en.wiktionary.org/wiki/%C3%BE%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þá"
+            }
+          ]
+        },
+        {
+          "entry": "non/tha-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "þá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þá",
+              "url": "https://en.wiktionary.org/wiki/%C3%BE%C3%A1",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þá"
+            }
+          ]
+        },
+        {
+          "entry": "non/tha-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "þá",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þá",
+              "url": "https://en.wiktionary.org/wiki/þá",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þá"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "u^æret",
+      "span": {
+        "start": 49,
+        "end": 56
+      },
+      "normalised": "uæret",
+      "fvn": "verit",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ver-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "verit",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ver",
+              "url": "https://en.wiktionary.org/wiki/ver",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ver"
+            }
+          ]
+        },
+        {
+          "entry": "non/ver-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "verit",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ver",
+              "url": "https://en.wiktionary.org/wiki/ver",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ver"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "bætar",
+      "span": {
+        "start": 60,
+        "end": 66
+      },
+      "normalised": "bætar",
+      "fvn": "betr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/betr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "betr",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Öl 54 †$M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "betr",
+              "url": "https://en.wiktionary.org/wiki/betr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "betr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "skivit]",
+      "span": {
+        "start": 70,
+        "end": 77
+      },
+      "normalised": "skivit",
+      "fvn": "skrifat",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

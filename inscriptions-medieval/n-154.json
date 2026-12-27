@@ -1,0 +1,783 @@
+{
+  "format_version": 1,
+  "id": "n-154",
+  "signum": "N 154",
+  "rundata_signum": "N 154 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "dörrbeslag",
+    "object_type_sv": "dörrbeslag",
+    "object_type_en": "door fitting",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "metall",
+    "material_sv": "metall",
+    "material_en": null,
+    "find_place": {
+      "place": "Tuddal kirke?",
+      "parish": "Tuddal sn",
+      "district": "Telemark fylke",
+      "municipality": "Hjartdal",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (nr. 11309)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "... ...aþr ræist runar þesar er hæitir kætil suæisun i aby + þormo^þr hilt mer meþan han mæirkti mik · kætil smiþr",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... ...aþr ræist runar þesar er hæitir kætil suæisun i aby + þormo^þr hilt mer meþan han mæirkti mik · kætil smiþr"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "[Sá(?) m]aðr reist rúnar þessar er heitir \"Ketill \"Sveinssonr í \"Ábý. \"Þormóðr helt mér, meðan hann merkti mik. \"Kætill \"Smiðr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 154 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "[Sá(?) m]aðr reist rúnar þessar er heitir \"Ketill \"Sveinssonr í \"Ábý. \"Þormóðr helt mér, meðan hann merkti mik. \"Kætill \"Smiðr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 154 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "That man carved these runes who is called Ketill Sveinn's son of Ábýr. Þormóðr held me while he marked me. Ketill the smith.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 154 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "...aþr",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "...aþr",
+      "fvn": "m]aðr",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "ræist",
+      "span": {
+        "start": 12,
+        "end": 18
+      },
+      "normalised": "ræist",
+      "fvn": "reist",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/risa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "reist",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rísa",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADsa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rísa"
+            }
+          ]
+        },
+        {
+          "entry": "non/rista-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "reist",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rísta",
+              "url": "https://en.wiktionary.org/wiki/r%C3%ADsta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rísta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "runar",
+      "span": {
+        "start": 19,
+        "end": 24
+      },
+      "normalised": "runar",
+      "fvn": "rúnar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/run-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rúnar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "rún",
+              "url": "https://en.wiktionary.org/wiki/r%C3%BAn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "rún"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "þesar",
+      "span": {
+        "start": 25,
+        "end": 31
+      },
+      "normalised": "þesar",
+      "fvn": "þessar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þessar",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "er",
+      "span": {
+        "start": 32,
+        "end": 34
+      },
+      "normalised": "er",
+      "fvn": "er",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/er-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/er-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/er-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "er",
+              "url": "https://en.wiktionary.org/wiki/er",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "er"
+            }
+          ]
+        },
+        {
+          "entry": "non/erja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "erja",
+              "url": "https://en.wiktionary.org/wiki/erja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "erja"
+            }
+          ]
+        },
+        {
+          "entry": "non/vera-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "er",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "vera",
+              "url": "https://en.wiktionary.org/wiki/vera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "vera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "hæitir",
+      "span": {
+        "start": 35,
+        "end": 42
+      },
+      "normalised": "hæitir",
+      "fvn": "heitir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/heita-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "heitir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "heita",
+              "url": "https://en.wiktionary.org/wiki/heita",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "heita"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "kætil",
+      "span": {
+        "start": 43,
+        "end": 49
+      },
+      "normalised": "kætil",
+      "fvn": "Ketill",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "suæisun",
+      "span": {
+        "start": 50,
+        "end": 58
+      },
+      "normalised": "suæisun",
+      "fvn": "Sveinssonr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "i",
+      "span": {
+        "start": 59,
+        "end": 60
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "í",
+              "url": "https://en.wiktionary.org/wiki/%C3%AD",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "í"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "aby",
+      "span": {
+        "start": 61,
+        "end": 64
+      },
+      "normalised": "aby",
+      "fvn": "Ábý",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "þormo^þr",
+      "span": {
+        "start": 67,
+        "end": 77
+      },
+      "normalised": "þormoþr",
+      "fvn": "Þormóðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "hilt",
+      "span": {
+        "start": 78,
+        "end": 82
+      },
+      "normalised": "hilt",
+      "fvn": "helt",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/halda-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "helt",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "halda",
+              "url": "https://en.wiktionary.org/wiki/halda",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "halda"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§A",
+      "raw": "mer",
+      "span": {
+        "start": 83,
+        "end": 86
+      },
+      "normalised": "mer",
+      "fvn": "mér",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mér",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "§A",
+      "raw": "meþan",
+      "span": {
+        "start": 87,
+        "end": 93
+      },
+      "normalised": "meþan",
+      "fvn": "meðan",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/medan-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "meðan",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "meðan",
+              "url": "https://en.wiktionary.org/wiki/me%C3%B0an",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "meðan"
+            }
+          ]
+        },
+        {
+          "entry": "non/medan-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "meðan",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "meðan",
+              "url": "https://en.wiktionary.org/wiki/meðan",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "meðan"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "§A",
+      "raw": "han",
+      "span": {
+        "start": 94,
+        "end": 97
+      },
+      "normalised": "han",
+      "fvn": "hann",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hann",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hann",
+              "url": "https://en.wiktionary.org/wiki/hann",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hann"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "§A",
+      "raw": "mæirkti",
+      "span": {
+        "start": 98,
+        "end": 106
+      },
+      "normalised": "mæirkti",
+      "fvn": "merkti",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 16,
+      "section": "§A",
+      "raw": "mik",
+      "span": {
+        "start": 107,
+        "end": 110
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 154 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 17,
+      "section": "§A",
+      "raw": "kætil",
+      "span": {
+        "start": 114,
+        "end": 120
+      },
+      "normalised": "kætil",
+      "fvn": "Kætill",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 18,
+      "section": "§A",
+      "raw": "smiþr",
+      "span": {
+        "start": 121,
+        "end": 127
+      },
+      "normalised": "smiþr",
+      "fvn": "Smiðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

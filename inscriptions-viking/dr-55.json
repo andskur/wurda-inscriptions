@@ -1,0 +1,558 @@
+{
+  "format_version": 1,
+  "id": "dr-55",
+  "signum": "DR 55",
+  "rundata_signum": "DR 55",
+  "other_signa": [
+    "DK MJy 98"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Sønder Vissing 1",
+      "parish": "Sønder Vissing sn",
+      "district": "Tyrsting hd, Nørrejylland",
+      "municipality": "Horsens",
+      "country": "DK"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V Jelling, 2. hälften av 900-t",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "tufa ' lRt ' kaurua ' kubl ¶ mistiuis ' tutiR ' uft ' muþur ¶ sina ' ¶ kuna ¶ harats ' hins ' kuþa ' kurms ¶ sunaR",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "tufa ' lRt ' kaurua ' kubl ¶ mistiuis ' tutiR ' uft ' muþur ¶ sina ' ¶ kuna ¶ harats ' hins ' kuþa ' kurms ¶ sunaR"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "RAK"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Tofa let gørwa kumbl, \"Mistiwis dottiR, æft moþur sina, kona \"Haralds hins \"Goþa, \"Gorms sonaR.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 55"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Tófa lét gera kuml, \"Mistivis dóttir, ept móður sína, kona \"Haralds hins \"Góða, \"Gorms sonar.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 55"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Tófa, Mistivir's daughter, wife of Haraldr the good, Gormr's son, had the monument made in memory of her mother.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 55"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "tufa",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "tufa",
+      "fvn": "Tófa",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "lRt",
+      "span": {
+        "start": 7,
+        "end": 10
+      },
+      "normalised": "lRt",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "kaurua",
+      "span": {
+        "start": 13,
+        "end": 19
+      },
+      "normalised": "kaurua",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gera",
+              "url": "https://en.wiktionary.org/wiki/gera",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "gera"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "kubl",
+      "span": {
+        "start": 22,
+        "end": 26
+      },
+      "normalised": "kubl",
+      "fvn": "kuml",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kumbl-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kuml",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kumbl",
+              "url": "https://en.wiktionary.org/wiki/kumbl",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kumbl"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "mistiuis",
+      "span": {
+        "start": 30,
+        "end": 38
+      },
+      "normalised": "mistiuis",
+      "fvn": "Mistivis",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "tutiR",
+      "span": {
+        "start": 41,
+        "end": 46
+      },
+      "normalised": "tutiR",
+      "fvn": "dóttir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/dottir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "dóttir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "dóttir",
+              "url": "https://en.wiktionary.org/wiki/d%C3%B3ttir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "dóttir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "uft",
+      "span": {
+        "start": 49,
+        "end": 52
+      },
+      "normalised": "uft",
+      "fvn": "ept",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ept-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ept",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ept",
+              "url": "https://en.wiktionary.org/wiki/ept",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ept"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "muþur",
+      "span": {
+        "start": 55,
+        "end": 61
+      },
+      "normalised": "muþur",
+      "fvn": "móður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/modir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "móður",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "móðir",
+              "url": "https://en.wiktionary.org/wiki/m%C3%B3%C3%B0ir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "móðir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "sina",
+      "span": {
+        "start": 65,
+        "end": 69
+      },
+      "normalised": "sina",
+      "fvn": "sína",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sína",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "kuna",
+      "span": {
+        "start": 75,
+        "end": 79
+      },
+      "normalised": "kuna",
+      "fvn": "kona",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kona-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "kona",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kona",
+              "url": "https://en.wiktionary.org/wiki/kona",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kona"
+            }
+          ]
+        },
+        {
+          "entry": "non/konr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "kona",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "konr",
+              "url": "https://en.wiktionary.org/wiki/konr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "konr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "harats",
+      "span": {
+        "start": 83,
+        "end": 89
+      },
+      "normalised": "harats",
+      "fvn": "Haralds",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "hins",
+      "span": {
+        "start": 92,
+        "end": 96
+      },
+      "normalised": "hins",
+      "fvn": "hins",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "kuþa",
+      "span": {
+        "start": 99,
+        "end": 104
+      },
+      "normalised": "kuþa",
+      "fvn": "Góða",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "kurms",
+      "span": {
+        "start": 107,
+        "end": 112
+      },
+      "normalised": "kurms",
+      "fvn": "Gorms",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "sunaR",
+      "span": {
+        "start": 116,
+        "end": 121
+      },
+      "normalised": "sunaR",
+      "fvn": "sonar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sonar",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 55"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

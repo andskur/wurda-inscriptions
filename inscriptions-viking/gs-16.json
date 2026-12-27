@@ -1,0 +1,245 @@
+{
+  "format_version": 1,
+  "id": "gs-16",
+  "signum": "Gs 16",
+  "rundata_signum": "Gs 16",
+  "other_signa": [],
+  "object": {
+    "type": "fragment av runsten",
+    "object_type_sv": "fragment av runsten",
+    "object_type_en": "fragment of runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "rödgrå gävlesandsten",
+    "material_sv": "rödgrå gävlesandsten",
+    "material_en": null,
+    "find_place": {
+      "place": "Ovansjö prästgård",
+      "parish": "Ovansjö sn",
+      "district": "Gästriklands västra tingslag",
+      "municipality": "Sandviken",
+      "country": "SE"
+    },
+    "current_location": "I Ovansjö kyrkas sakristia",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A ... (e)ftiR ÷ sihbi... ... ...s^ta lit ÷ biu-... ... §B [...- þana ÷ ...]",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... (e)ftiR ÷ sihbi... ... ...s^ta lit ÷ biu-... ..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[...- þana ÷ ...]"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "RAK?"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A ... æftiR \"Sigbi[orn] ... [ri]sta let \"Bio[rn] ... §B ... þenna ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Gs 16"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A ... eptir \"Sigbj[ôrn] ... [ri]sta lét \"Bjô[rn] ... §B ... þenna ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Gs 16"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A ... in memory of Sigbjôrn ... Bjôrn had carved ... §B ... this ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Gs 16"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "(e)ftiR",
+      "span": {
+        "start": 8,
+        "end": 15
+      },
+      "normalised": "eftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "sihbi...",
+      "span": {
+        "start": 19,
+        "end": 27
+      },
+      "normalised": "sihbi...",
+      "fvn": "Sigbj[ôrn]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "...s^ta",
+      "span": {
+        "start": 32,
+        "end": 39
+      },
+      "normalised": "...sta",
+      "fvn": "[ri]sta",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "lit",
+      "span": {
+        "start": 40,
+        "end": 43
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Gs 16"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "láta",
+              "url": "https://en.wiktionary.org/wiki/l%C3%A1ta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "láta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "biu-...",
+      "span": {
+        "start": 47,
+        "end": 54
+      },
+      "normalised": "biu-...",
+      "fvn": "Bjô[rn]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "[...-",
+      "span": {
+        "start": 63,
+        "end": 68
+      },
+      "normalised": "...-",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "þana",
+      "span": {
+        "start": 69,
+        "end": 74
+      },
+      "normalised": "þana",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "...]",
+      "span": {
+        "start": 78,
+        "end": 82
+      },
+      "normalised": "...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

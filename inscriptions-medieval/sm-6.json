@@ -1,0 +1,392 @@
+{
+  "format_version": 1,
+  "id": "sm-6",
+  "signum": "Sm 6",
+  "rundata_signum": "Sm 6 $M",
+  "other_signa": [
+    "L 1908"
+  ],
+  "language": "non",
+  "object": {
+    "type": "mursten",
+    "object_type_sv": "mursten",
+    "object_type_en": "wall stone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "finkornig rödaktig gnejs",
+    "material_sv": "finkornig rödaktig gnejs",
+    "material_en": "fine-grained reddish gneiss",
+    "find_place": {
+      "place": "Skatelövs gamla kyrka",
+      "parish": "Skatelövs sn",
+      "district": "Allbo hd",
+      "municipality": "Alvesta",
+      "country": "SE"
+    },
+    "current_location": "Skatelövs nya kyrka",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "bosi : tlhi ¶ kirki ¶ bosi : ta^lh`þ´i sten ¶ til skatma ¶ kirkiu",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "bosi : tlhi"
+          },
+          {
+            "index": 1,
+            "text": "kirki"
+          },
+          {
+            "index": 2,
+            "text": "bosi : ta^lh`þ´i sten"
+          },
+          {
+            "index": 3,
+            "text": "til skatma"
+          },
+          {
+            "index": 4,
+            "text": "kirkiu"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Bosi tælgði kirkiu. \"Bosi tælgði stæin til skatamanna/skathæima kirkiu.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Sm 6 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Bósi telgði kirkju. \"Bósi telgði stein til skatamanna/skatheima kirkju.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Sm 6 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Bósi shaped the church. Bósi shaped the stone for the church of the inhabitants of Skatelöv.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Sm 6 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "bosi",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "bosi",
+      "fvn": "Bósi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "tlhi",
+      "span": {
+        "start": 7,
+        "end": 11
+      },
+      "normalised": "tlhi",
+      "fvn": "telgði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/telgja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "telgði",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm 6 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "telgja",
+              "url": "https://en.wiktionary.org/wiki/telgja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "telgja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "kirki",
+      "span": {
+        "start": 15,
+        "end": 20
+      },
+      "normalised": "kirki",
+      "fvn": "kirkju",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kirkja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kirkju",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm 6 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kirkja",
+              "url": "https://en.wiktionary.org/wiki/kirkja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kirkja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "bosi",
+      "span": {
+        "start": 24,
+        "end": 28
+      },
+      "normalised": "bosi",
+      "fvn": "Bósi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "ta^lh`þ´i",
+      "span": {
+        "start": 31,
+        "end": 42
+      },
+      "normalised": "talh`þ´i",
+      "fvn": "telgði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/telgja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "telgði",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm 6 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "telgja",
+              "url": "https://en.wiktionary.org/wiki/telgja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "telgja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "sten",
+      "span": {
+        "start": 43,
+        "end": 47
+      },
+      "normalised": "sten",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm 6 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "til",
+      "span": {
+        "start": 51,
+        "end": 54
+      },
+      "normalised": "til",
+      "fvn": "til",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/til-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "til",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm 6 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "til",
+              "url": "https://en.wiktionary.org/wiki/til",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "til"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "skatma",
+      "span": {
+        "start": 55,
+        "end": 61
+      },
+      "normalised": "skatma",
+      "fvn": "skatamanna/skatheima",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "kirkiu",
+      "span": {
+        "start": 65,
+        "end": 71
+      },
+      "normalised": "kirkiu",
+      "fvn": "kirkju",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kirkja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kirkju",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm 6 $M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "kirkja",
+              "url": "https://en.wiktionary.org/wiki/kirkja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "kirkja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

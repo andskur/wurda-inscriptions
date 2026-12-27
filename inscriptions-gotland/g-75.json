@@ -1,0 +1,273 @@
+{
+  "format_version": 1,
+  "id": "g-75",
+  "signum": "G 75",
+  "rundata_signum": "G 75 M",
+  "other_signa": [
+    "L 1769"
+  ],
+  "object": {
+    "type": "2 fragment av gravhäll",
+    "object_type_sv": "2 fragment av gravhäll",
+    "object_type_en": "2 fragments of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Levide kyrka",
+      "parish": "Levide sn",
+      "district": "Fardhems ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Ett fragment i en nisch bakom altaret, ett i taket i torntrappan.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A ...-tr · lit · yfiR · botiauþu · k... §B ...- moþur · ofaihr · kierþ... ...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...-tr · lit · yfiR · botiauþu · k..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...- moþur · ofaihr · kierþ... ..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A \"... let yfiR \"Botþiuðu ... §B ... moður. \"OfæigR gærð[i] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 75 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"... lét yfir \"Bótþjóðu ... §B ... móður. \"Ófeigr gerð[i] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 75 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A ... had (made) over Bótþjóð ... §B ... mother. Ófeigr made ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 75 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "...-tr",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "...-tr",
+      "fvn": null,
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "lit",
+      "span": {
+        "start": 14,
+        "end": 17
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 75 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "yfiR",
+      "span": {
+        "start": 21,
+        "end": 25
+      },
+      "normalised": "yfiR",
+      "fvn": "yfir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/yfir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "yfir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 75 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "botiauþu",
+      "span": {
+        "start": 29,
+        "end": 38
+      },
+      "normalised": "botiauþu",
+      "fvn": "Bótþjóðu",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "k...",
+      "span": {
+        "start": 42,
+        "end": 46
+      },
+      "normalised": "k...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "moþur",
+      "span": {
+        "start": 56,
+        "end": 62
+      },
+      "normalised": "moþur",
+      "fvn": "móður",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/modir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "móður",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 75 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "ofaihr",
+      "span": {
+        "start": 66,
+        "end": 72
+      },
+      "normalised": "ofaihr",
+      "fvn": "Ófeigr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "kierþ...",
+      "span": {
+        "start": 76,
+        "end": 85
+      },
+      "normalised": "kierþ...",
+      "fvn": "gerð[i]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

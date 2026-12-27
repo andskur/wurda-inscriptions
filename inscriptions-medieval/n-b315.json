@@ -1,0 +1,151 @@
+{
+  "format_version": 1,
+  "id": "n-b315",
+  "signum": "N B315",
+  "rundata_signum": "N B315 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "läder",
+    "object_type_sv": "läder",
+    "object_type_en": "leather",
+    "material_type": "övrigt",
+    "material_type_sv": "övrigt",
+    "material_type_en": "other",
+    "material": "läder",
+    "material_sv": "läder",
+    "material_en": "leather",
+    "find_place": {
+      "place": "Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 0/30913",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "falt of(g)ama^l",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "falt of(g)ama^l"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Fald ofgamal.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B315 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Fald ofgamal.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B315 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "[Norska] Eldgammelt sammenfoldet stykke.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B315 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "falt",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "falt",
+      "fvn": "Fald",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/falda-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "fald",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B315 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "falda",
+              "url": "https://en.wiktionary.org/wiki/falda",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "falda"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "of(g)ama^l",
+      "span": {
+        "start": 5,
+        "end": 15
+      },
+      "normalised": "ofgamal",
+      "fvn": "ofgamal",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

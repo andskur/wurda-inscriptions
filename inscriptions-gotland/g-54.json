@@ -1,0 +1,318 @@
+{
+  "format_version": 1,
+  "id": "g-54",
+  "signum": "G 54",
+  "rundata_signum": "G 54 $M",
+  "other_signa": [],
+  "object": {
+    "type": "putsinskrifter",
+    "object_type_sv": "putsinskrifter",
+    "object_type_en": "plaster inscriptions",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Rone kyrka",
+      "parish": "Rone sn",
+      "district": "Hemse ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I koret och tornrummet.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1400-t(?) (B)",
+    "period": "medieval",
+    "year_from": 1400,
+    "year_to": 1499,
+    "basis": "B"
+  },
+  "inscription": {
+    "transliteration": "§A [...] §B [raþ runar -pti- (h)armbraþhum] §C · k(s) · statr hoar : kuz nri §D maria iuan-",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[...]"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[raþ runar -pti- (h)armbraþhum]"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "· k(s) · statr hoar : kuz nri"
+          }
+        ]
+      },
+      {
+        "label": "§D",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "maria iuan-"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A ... §B Rað runaR [æ]fti[R] harmbragðum §C ... ... ... ... ... §D \"Maria \"Iohann[es](?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 54 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A ... §B Ráð rúnar [e]pti[r] harmbrôgðum §C ... ... ... ... ... §D \"María, \"Jóhann[es](?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 54 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A ... §B Interpret the rune according to the grief-rows / in memory of the grieved (one) §C ... ... ... §D Mary, John(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 54 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§B",
+      "raw": "[raþ",
+      "span": {
+        "start": 14,
+        "end": 19
+      },
+      "normalised": "raþ",
+      "fvn": "Ráð",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/rada-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Ráð",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 54 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§B",
+      "raw": "runar",
+      "span": {
+        "start": 20,
+        "end": 25
+      },
+      "normalised": "runar",
+      "fvn": "rúnar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/run-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "rúnar",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 54 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "-pti-",
+      "span": {
+        "start": 26,
+        "end": 31
+      },
+      "normalised": "-pti-",
+      "fvn": "[e]pti[r]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "(h)armbraþhum]",
+      "span": {
+        "start": 32,
+        "end": 47
+      },
+      "normalised": "harmbraþhum",
+      "fvn": "harmbrôgðum",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 4,
+      "section": "§C",
+      "raw": "k(s)",
+      "span": {
+        "start": 55,
+        "end": 59
+      },
+      "normalised": "ks",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "§C",
+      "raw": "statr",
+      "span": {
+        "start": 63,
+        "end": 68
+      },
+      "normalised": "statr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 6,
+      "section": "§C",
+      "raw": "hoar",
+      "span": {
+        "start": 69,
+        "end": 73
+      },
+      "normalised": "hoar",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§C",
+      "raw": "kuz",
+      "span": {
+        "start": 76,
+        "end": 79
+      },
+      "normalised": "kuz",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§C",
+      "raw": "nri",
+      "span": {
+        "start": 80,
+        "end": 83
+      },
+      "normalised": "nri",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 9,
+      "section": "§D",
+      "raw": "maria",
+      "span": {
+        "start": 88,
+        "end": 93
+      },
+      "normalised": "maria",
+      "fvn": "María",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "§D",
+      "raw": "iuan-",
+      "span": {
+        "start": 94,
+        "end": 99
+      },
+      "normalised": "iuan-",
+      "fvn": "Jóhann[es](?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

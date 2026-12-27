@@ -1,0 +1,636 @@
+{
+  "format_version": 1,
+  "id": "n-a33",
+  "signum": "N A33",
+  "rundata_signum": "N A33 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "pinne",
+    "object_type_sv": "pinne",
+    "object_type_en": "stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "björk",
+    "material_sv": "björk",
+    "material_en": "birch",
+    "find_place": {
+      "place": "\"Mindets tomt\" Gamlebyen, Oslo",
+      "parish": "Oslo",
+      "district": null,
+      "municipality": "Oslo",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (C33448, G4076)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A uak(a)t : hæfi ek ala not · ok æ-h- -... §B ængi st^riþa nu sem ia^rlsins m(i)n(n) -...",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "uak(a)t : hæfi ek ala not · ok æ-h- -..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "ængi st^riþa nu sem ia^rlsins m(i)n(n) -..."
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A Vakat hefi ek alla nótt, ok e[i]g[i] ... §B ... stríða nú, sem jarlsins menn ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N A33 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Vakat hefi ek alla nótt, ok e[i]g[i] ... §B ... stríða nú, sem jarlsins menn ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N A33 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A I have kept vigil all night, and not ... §B battle now, as the earls men ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N A33 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "uak(a)t",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "uakat",
+      "fvn": "Vakat",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "hæfi",
+      "span": {
+        "start": 14,
+        "end": 19
+      },
+      "normalised": "hæfi",
+      "fvn": "hefi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hafa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hefi",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hafa",
+              "url": "https://en.wiktionary.org/wiki/hafa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hafa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "ek",
+      "span": {
+        "start": 20,
+        "end": 22
+      },
+      "normalised": "ek",
+      "fvn": "ek",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ek",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "ala",
+      "span": {
+        "start": 23,
+        "end": 26
+      },
+      "normalised": "ala",
+      "fvn": "alla",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/allr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "alla",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "allr",
+              "url": "https://en.wiktionary.org/wiki/allr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "allr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "not",
+      "span": {
+        "start": 27,
+        "end": 30
+      },
+      "normalised": "not",
+      "fvn": "nótt",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nott-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "nótt",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "nótt",
+              "url": "https://en.wiktionary.org/wiki/n%C3%B3tt",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "nótt"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "ok",
+      "span": {
+        "start": 34,
+        "end": 36
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "æ-h-",
+      "span": {
+        "start": 37,
+        "end": 42
+      },
+      "normalised": "æ-h-",
+      "fvn": "e[i]g[i]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "ængi",
+      "span": {
+        "start": 52,
+        "end": 57
+      },
+      "normalised": "ængi",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§B",
+      "raw": "st^riþa",
+      "span": {
+        "start": 58,
+        "end": 66
+      },
+      "normalised": "striþa",
+      "fvn": "stríða",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/strid-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stríða",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stríð",
+              "url": "https://en.wiktionary.org/wiki/str%C3%AD%C3%B0",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stríð"
+            }
+          ]
+        },
+        {
+          "entry": "non/strida-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stríða",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stríða",
+              "url": "https://en.wiktionary.org/wiki/Reconstruction:Old_Norse/str%C3%AD%C3%B0a",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stríða"
+            }
+          ]
+        },
+        {
+          "entry": "non/strida-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stríða",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stríða",
+              "url": "https://en.wiktionary.org/wiki/str%C3%AD%C3%B0a",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stríða"
+            }
+          ]
+        },
+        {
+          "entry": "non/strida-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stríða",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stríða",
+              "url": "https://en.wiktionary.org/wiki/str%C3%AD%C3%B0a",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stríða"
+            }
+          ]
+        },
+        {
+          "entry": "non/strida-4",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stríða",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stríða",
+              "url": "https://en.wiktionary.org/wiki/stríða",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stríða"
+            }
+          ]
+        },
+        {
+          "entry": "non/stridr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stríða",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stríðr",
+              "url": "https://en.wiktionary.org/wiki/str%C3%AD%C3%B0r",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stríðr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§B",
+      "raw": "nu",
+      "span": {
+        "start": 67,
+        "end": 69
+      },
+      "normalised": "nu",
+      "fvn": "nú",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/nu-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "nú",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "nú",
+              "url": "https://en.wiktionary.org/wiki/n%C3%BA",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "nú"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "§B",
+      "raw": "sem",
+      "span": {
+        "start": 70,
+        "end": 73
+      },
+      "normalised": "sem",
+      "fvn": "sem",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sem-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sem",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sem",
+              "url": "https://en.wiktionary.org/wiki/sem",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sem"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "§B",
+      "raw": "ia^rlsins",
+      "span": {
+        "start": 74,
+        "end": 83
+      },
+      "normalised": "iarlsins",
+      "fvn": "jarlsins",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/jarl-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "jarlsins",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N A33 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "jarl",
+              "url": "https://en.wiktionary.org/wiki/jarl",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "jarl"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§B",
+      "raw": "m(i)n(n)",
+      "span": {
+        "start": 84,
+        "end": 92
+      },
+      "normalised": "minn",
+      "fvn": "menn",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

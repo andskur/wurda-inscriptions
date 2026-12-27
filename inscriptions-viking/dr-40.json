@@ -1,0 +1,729 @@
+{
+  "format_version": 1,
+  "id": "dr-40",
+  "signum": "DR 40",
+  "rundata_signum": "DR 40",
+  "other_signa": [
+    "DK SJy 14"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Randbøl",
+      "parish": "Randbøl sn",
+      "district": "Tørrild hd, Nørrejylland",
+      "municipality": "Vejle",
+      "country": "DK"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V Jelling",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "tufi ÷ bruti ÷ risþi ÷ stin ÷ þansi ÷ aft ÷ lika ÷ ¶ brutia ÷ þiR ÷ stafaR ÷ munu ÷ ¶ þurkuni ÷ miuk ÷ liki ÷ lifa ÷",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "tufi ÷ bruti ÷ risþi ÷ stin ÷ þansi ÷ aft ÷ lika ÷ ¶ brutia ÷ þiR ÷ stafaR ÷ munu ÷ ¶ þurkuni ÷ miuk ÷ liki ÷ lifa ÷"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "RAK"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Tofi \"Bryti resþi sten þænsi æft lika brytia. ÞeR stafaR munu \"Þorgunni miok længi lifa.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR 40"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Tófi \"Bryti reisti stein þenna ept líka brytja. Þeir stafar munu \"Þorgunni mjôk lengi lifa.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR 40"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Tófi Steward raised this stone in memory of the steward's helpmate. Very long will these staves live for Þorgunnr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR 40"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "tufi",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "tufi",
+      "fvn": "Tófi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "bruti",
+      "span": {
+        "start": 8,
+        "end": 13
+      },
+      "normalised": "bruti",
+      "fvn": "Bryti",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "risþi",
+      "span": {
+        "start": 17,
+        "end": 23
+      },
+      "normalised": "risþi",
+      "fvn": "reisti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisti",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "stin",
+      "span": {
+        "start": 27,
+        "end": 31
+      },
+      "normalised": "stin",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "þansi",
+      "span": {
+        "start": 35,
+        "end": 41
+      },
+      "normalised": "þansi",
+      "fvn": "þenna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þenna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þessi",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEessi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þessi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "aft",
+      "span": {
+        "start": 45,
+        "end": 48
+      },
+      "normalised": "aft",
+      "fvn": "ept",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ept-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ept",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ept",
+              "url": "https://en.wiktionary.org/wiki/ept",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ept"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "lika",
+      "span": {
+        "start": 52,
+        "end": 56
+      },
+      "normalised": "lika",
+      "fvn": "líka",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lik-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líka",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lík",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADk",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lík"
+            }
+          ]
+        },
+        {
+          "entry": "non/lika-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líka",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líka",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADka",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "líka"
+            }
+          ]
+        },
+        {
+          "entry": "non/lika-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líka",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líka",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADka",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "líka"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "brutia",
+      "span": {
+        "start": 63,
+        "end": 69
+      },
+      "normalised": "brutia",
+      "fvn": "brytja",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bryti-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "brytja",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "bryti",
+              "url": "https://en.wiktionary.org/wiki/bryti",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "bryti"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "þiR",
+      "span": {
+        "start": 73,
+        "end": 77
+      },
+      "normalised": "þiR",
+      "fvn": "Þeir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/their-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Þeir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þeir",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEeir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þeir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "stafaR",
+      "span": {
+        "start": 81,
+        "end": 87
+      },
+      "normalised": "stafaR",
+      "fvn": "stafar",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/stafa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stafar",
+          "why": "not in verified word list (2 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stafa",
+              "url": "https://en.wiktionary.org/wiki/stafa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stafa"
+            }
+          ]
+        },
+        {
+          "entry": "non/stafr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stafar",
+          "why": "not in verified word list (2 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stafr",
+              "url": "https://en.wiktionary.org/wiki/stafr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stafr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "munu",
+      "span": {
+        "start": 91,
+        "end": 95
+      },
+      "normalised": "munu",
+      "fvn": "munu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/muna-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "munu",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "muna",
+              "url": "https://en.wiktionary.org/wiki/muna",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "muna"
+            }
+          ]
+        },
+        {
+          "entry": "non/munu-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "munu",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "munu",
+              "url": "https://en.wiktionary.org/wiki/munu",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "munu"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "þurkuni",
+      "span": {
+        "start": 102,
+        "end": 110
+      },
+      "normalised": "þurkuni",
+      "fvn": "Þorgunni",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "miuk",
+      "span": {
+        "start": 114,
+        "end": 118
+      },
+      "normalised": "miuk",
+      "fvn": "mjôk",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/mjok-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mjôk",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "mjǫk",
+              "url": "https://en.wiktionary.org/wiki/mj%C7%ABk",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "mjǫk"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "liki",
+      "span": {
+        "start": 122,
+        "end": 126
+      },
+      "normalised": "liki",
+      "fvn": "lengi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lengi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lengi",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lengi",
+              "url": "https://en.wiktionary.org/wiki/lengi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lengi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "lifa",
+      "span": {
+        "start": 130,
+        "end": 134
+      },
+      "normalised": "lifa",
+      "fvn": "lifa",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lif-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lifa",
+          "why": "not in verified word list (2 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líf",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADf",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "líf"
+            }
+          ]
+        },
+        {
+          "entry": "non/lifa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "lifa",
+          "why": "not in verified word list (2 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR 40"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lifa",
+              "url": "https://en.wiktionary.org/wiki/lifa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lifa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "format_version": 1,
+  "id": "n-b32",
+  "signum": "N B32",
+  "rundata_signum": "N B32 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "fyrkantig pinne",
+    "object_type_sv": "fyrkantig pinne",
+    "object_type_en": "four-sided stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 0/12838",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "(r)-- · (æ)ihi · -a--s · (a^f) · þæri · hirþ ilom · þoa · ek · som --",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(r)-- · (æ)ihi · -a--s · (a^f) · þæri · hirþ ilom · þoa · ek · som --"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... eigi ... af þeirri hirð ... þoat ek sem ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B32 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... eigi ... af þeirri hirð ... þoat ek sem ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B32 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... not ... from the retinue ... even if I who ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B32 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "(r)--",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "r--",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "(æ)ihi",
+      "span": {
+        "start": 9,
+        "end": 16
+      },
+      "normalised": "æihi",
+      "fvn": "eigi",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "-a--s",
+      "span": {
+        "start": 20,
+        "end": 25
+      },
+      "normalised": "-a--s",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "(a^f)",
+      "span": {
+        "start": 29,
+        "end": 34
+      },
+      "normalised": "af",
+      "fvn": "af",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "þæri",
+      "span": {
+        "start": 38,
+        "end": 44
+      },
+      "normalised": "þæri",
+      "fvn": "þeirri",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "hirþ",
+      "span": {
+        "start": 48,
+        "end": 53
+      },
+      "normalised": "hirþ",
+      "fvn": "hirð",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hird-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "hirð",
+          "why": "lexicon match not yet verified in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B32 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hirð",
+              "url": "https://en.wiktionary.org/wiki/hirð",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hirð"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "ilom",
+      "span": {
+        "start": 54,
+        "end": 58
+      },
+      "normalised": "ilom",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "þoa",
+      "span": {
+        "start": 62,
+        "end": 66
+      },
+      "normalised": "þoa",
+      "fvn": "þoat",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "ek",
+      "span": {
+        "start": 70,
+        "end": 72
+      },
+      "normalised": "ek",
+      "fvn": "ek",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ek",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B32 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ek",
+              "url": "https://en.wiktionary.org/wiki/ek",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ek"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "som",
+      "span": {
+        "start": 76,
+        "end": 79
+      },
+      "normalised": "som",
+      "fvn": "sem",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sem-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sem",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B32 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sem",
+              "url": "https://en.wiktionary.org/wiki/sem",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sem"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

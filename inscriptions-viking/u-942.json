@@ -1,0 +1,653 @@
+{
+  "format_version": 1,
+  "id": "u-942",
+  "signum": "U 942",
+  "rundata_signum": "U 942",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Bredgränden, Uppsala",
+      "parish": "Uppsala",
+      "district": null,
+      "municipality": "Uppsala",
+      "country": "SE"
+    },
+    "current_location": "I Upplandsmuseet (UM28601, UM28602, UM28603, UM28633, UM28634)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ iurunt... ...t : risa : stin : eftiR : (k)-rþaR : sun ¤ ... ...- -uþ : sikni : ys : kumna · ualtiR hailakR : turuin",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ iurunt... ...t : risa : stin : eftiR : (k)-rþaR : sun ¤ ... ...- -uþ : sikni : ys : kumna · ualtiR hailakR : turuin"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr1 - Pr2"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Iorund[r le]t ræisa stæin æftiR \"G[æ]rðar, sun [sinn] ... \"[G]uð signi oss, gumna valdr, hæilagR drottinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U 942"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Jôrund[r lé]t reisa stein eptir \"G[e]rðar, son [sinn] ... \"[G]uð signi oss, gumna valdr, heilagr dróttinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U 942"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Jôrundr had the stone raised in memory of Gerðarr, his son ... May God bless us, the ruler of men, holy Lord.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U 942"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "iurunt...",
+      "span": {
+        "start": 2,
+        "end": 11
+      },
+      "normalised": "iurunt...",
+      "fvn": "Jôrund[r",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "...t",
+      "span": {
+        "start": 12,
+        "end": 16
+      },
+      "normalised": "...t",
+      "fvn": "lé]t",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "risa",
+      "span": {
+        "start": 19,
+        "end": 23
+      },
+      "normalised": "risa",
+      "fvn": "reisa",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/reisa-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "reisa",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "reisa",
+              "url": "https://en.wiktionary.org/wiki/reisa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "reisa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "stin",
+      "span": {
+        "start": 26,
+        "end": 30
+      },
+      "normalised": "stin",
+      "fvn": "stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "stein",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "steinn",
+              "url": "https://en.wiktionary.org/wiki/steinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "steinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "eftiR",
+      "span": {
+        "start": 33,
+        "end": 38
+      },
+      "normalised": "eftiR",
+      "fvn": "eptir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eptir-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "eptir",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eptir",
+              "url": "https://en.wiktionary.org/wiki/eptir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eptir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "(k)-rþaR",
+      "span": {
+        "start": 41,
+        "end": 50
+      },
+      "normalised": "k-rþaR",
+      "fvn": "G[e]rðar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "sun",
+      "span": {
+        "start": 53,
+        "end": 56
+      },
+      "normalised": "sun",
+      "fvn": "son",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "son",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sonr",
+              "url": "https://en.wiktionary.org/wiki/sonr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sonr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "...-",
+      "span": {
+        "start": 64,
+        "end": 68
+      },
+      "normalised": "...-",
+      "fvn": "[sinn]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "-uþ",
+      "span": {
+        "start": 69,
+        "end": 73
+      },
+      "normalised": "-uþ",
+      "fvn": "[G]uð",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "sikni",
+      "span": {
+        "start": 76,
+        "end": 81
+      },
+      "normalised": "sikni",
+      "fvn": "signi",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/signa-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "signi",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "signa",
+              "url": "https://en.wiktionary.org/wiki/signa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "signa"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "ys",
+      "span": {
+        "start": 84,
+        "end": 86
+      },
+      "normalised": "ys",
+      "fvn": "oss",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/oss-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "oss",
+          "why": "not in verified word list (2 candidate(s), 0 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "óss",
+              "url": "https://en.wiktionary.org/wiki/%C3%B3ss",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "óss"
+            }
+          ]
+        },
+        {
+          "entry": "non/oss-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "oss",
+          "why": "not in verified word list (2 candidate(s), 0 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ǫ́ss",
+              "url": "https://en.wiktionary.org/wiki/%C7%AB%CC%81ss",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ǫ́ss"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "kumna",
+      "span": {
+        "start": 89,
+        "end": 94
+      },
+      "normalised": "kumna",
+      "fvn": "gumna",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gumi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gumna",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "gumi",
+              "url": "https://en.wiktionary.org/wiki/gumi",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "gumi"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "ualtiR",
+      "span": {
+        "start": 98,
+        "end": 104
+      },
+      "normalised": "ualtiR",
+      "fvn": "valdr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/valdr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "valdr",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "valdr",
+              "url": "https://en.wiktionary.org/wiki/valdr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "valdr"
+            }
+          ]
+        },
+        {
+          "entry": "non/valdr-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "valdr",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "valdr",
+              "url": "https://en.wiktionary.org/wiki/valdr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "valdr"
+            }
+          ]
+        },
+        {
+          "entry": "non/velja-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "valdr",
+          "why": "not in verified word list (3 candidate(s), 3 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "velja",
+              "url": "https://en.wiktionary.org/wiki/velja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "velja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "hailakR",
+      "span": {
+        "start": 105,
+        "end": 112
+      },
+      "normalised": "hailakR",
+      "fvn": "heilagr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/heilagr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "heilagr",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "heilagr",
+              "url": "https://en.wiktionary.org/wiki/heilagr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "heilagr"
+            }
+          ]
+        },
+        {
+          "entry": "non/heilagr-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "heilagr",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "heilagr",
+              "url": "https://en.wiktionary.org/wiki/heilagr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "heilagr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "turuin",
+      "span": {
+        "start": 115,
+        "end": 121
+      },
+      "normalised": "turuin",
+      "fvn": "dróttinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/drottinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "dróttinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "U 942"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "dróttinn",
+              "url": "https://en.wiktionary.org/wiki/dr%C3%B3ttinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "dróttinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-427",
+  "signum": "DR EM85;427",
+  "rundata_signum": "DR EM85;427 †M",
+  "other_signa": [
+    "DK Sk 137"
+  ],
+  "language": "latin",
+  "object": {
+    "type": "målad vägginskrift",
+    "object_type_sv": "målad vägginskrift",
+    "object_type_en": "painted wall inscription",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Norra Åkarps kyrka",
+      "parish": "Norra Åkarps sn",
+      "district": "Västra Göinge hd, Skåne",
+      "municipality": "Hässleholm",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§P [iesus nasarenus] §Q [+ isu-------]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§P",
+        "variant_group": "P",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[iesus nasarenus]"
+          }
+        ]
+      },
+      {
+        "label": "§Q",
+        "variant_group": "Q",
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[+ isu-------]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§P \"Iesus \"Nazarenus §Q ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;427 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§P \"Jesus \"Nazarenus §Q ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;427 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§P Jesus of Nazareth §Q ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;427 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§P",
+      "raw": "[iesus",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "iesus",
+      "fvn": "Jesus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 1,
+      "section": "§P",
+      "raw": "nasarenus]",
+      "span": {
+        "start": 11,
+        "end": 21
+      },
+      "normalised": "nasarenus",
+      "fvn": "Nazarenus",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    },
+    {
+      "index": 2,
+      "section": "§Q",
+      "raw": "isu-------]",
+      "span": {
+        "start": 29,
+        "end": 40
+      },
+      "normalised": "isu-------",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "latin_text"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

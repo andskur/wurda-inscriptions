@@ -1,0 +1,190 @@
+{
+  "format_version": 1,
+  "id": "n-9",
+  "signum": "N 9",
+  "rundata_signum": "N 9 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "häll",
+    "object_type_sv": "häll",
+    "object_type_en": "slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "röd granit",
+    "material_sv": "röd granit",
+    "material_en": "red granite",
+    "find_place": {
+      "place": "Bjørnestad",
+      "parish": "Skjeberg sn",
+      "district": "Østfold fylke",
+      "municipality": "Sarpsborg",
+      "country": "NO"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "M slutet av 1100-t",
+    "period": "medieval",
+    "year_from": 1167,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ stina^r lahþe osm",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ stina^r lahþe osm"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Steinarr lagði \"Ásm[undarsonr].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 9 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Steinarr lagði \"Ásm[undarsonr].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 9 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Steinarr Ásmundr's son laid (the fence).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 9 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "stina^r",
+      "span": {
+        "start": 2,
+        "end": 9
+      },
+      "normalised": "stinar",
+      "fvn": "Steinarr",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/steinarr-1",
+          "kind": "direct",
+          "basis": "fvn_name_unmatched",
+          "status": "proposed",
+          "matched_form": "Steinarr",
+          "why": "proper-name candidate; verify manually against translation",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "Steinarr",
+              "url": "https://en.wiktionary.org/wiki/Steinarr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "Steinarr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "lahþe",
+      "span": {
+        "start": 10,
+        "end": 16
+      },
+      "normalised": "lahþe",
+      "fvn": "lagði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/leggja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lagði",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 9 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "leggja",
+              "url": "https://en.wiktionary.org/wiki/leggja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "leggja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "osm",
+      "span": {
+        "start": 17,
+        "end": 20
+      },
+      "normalised": "osm",
+      "fvn": "Ásm[undarsonr]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

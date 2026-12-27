@@ -1,0 +1,460 @@
+{
+  "format_version": 1,
+  "id": "g-80",
+  "signum": "G 80",
+  "rundata_signum": "G 80 $",
+  "other_signa": [
+    "L 1573"
+  ],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Linde kyrka",
+      "parish": "Linde sn",
+      "district": "Fardhems ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Gotlands museum (C 195)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V 1000-1150",
+    "period": "viking",
+    "year_from": 1000,
+    "year_to": 1150,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "s(t)ain lit × bot[ul](f) × stafa × [merki × i]... ... [hi-iR] × a(t) × unua(l)(t) × unit ...(l)(i) k(u)m[l · þi]... ... sialu hans",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "s(t)ain lit × bot[ul](f) × stafa × [merki × i]... ... [hi-iR] × a(t) × unua(l)(t) × unit ...(l)(i) k(u)m[l · þi]... ... sialu hans"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": "Pr3"
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Stæin let \"BotulfR stafa mærki ... ... ha[f]iR at \"Unvald(?) unnit(?) ... kumbl þe[tta](?) ... sialu hans.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 80 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Stein lét \"Bótulfr stafa merki ... ... he[f]r at \"Unvald(?) unnit(?) ... kuml þe[tta](?) ... sálu hans.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 80 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Bótulfr ... had the stone ... has produced(?) this(?) monument to Unnvaldr(?) ... his soul.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 80 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "s(t)ain",
+      "span": {
+        "start": 0,
+        "end": 7
+      },
+      "normalised": "stain",
+      "fvn": "Stein",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/steinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Stein",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 80 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "lit",
+      "span": {
+        "start": 8,
+        "end": 11
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 80 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "bot[ul](f)",
+      "span": {
+        "start": 15,
+        "end": 25
+      },
+      "normalised": "botulf",
+      "fvn": "Bótulfr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "stafa",
+      "span": {
+        "start": 29,
+        "end": 34
+      },
+      "normalised": "stafa",
+      "fvn": "stafa",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/stafa-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stafa",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 80 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stafa",
+              "url": "https://en.wiktionary.org/wiki/stafa",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stafa"
+            }
+          ]
+        },
+        {
+          "entry": "non/stafr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "stafa",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 80 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "stafr",
+              "url": "https://en.wiktionary.org/wiki/stafr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "stafr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "[merki",
+      "span": {
+        "start": 38,
+        "end": 44
+      },
+      "normalised": "merki",
+      "fvn": "merki",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/merki-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "merki",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 80 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "i]...",
+      "span": {
+        "start": 48,
+        "end": 53
+      },
+      "normalised": "i...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "[hi-iR]",
+      "span": {
+        "start": 58,
+        "end": 65
+      },
+      "normalised": "hi-iR",
+      "fvn": "he[f]r",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "a(t)",
+      "span": {
+        "start": 69,
+        "end": 73
+      },
+      "normalised": "at",
+      "fvn": "at",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "unua(l)(t)",
+      "span": {
+        "start": 77,
+        "end": 87
+      },
+      "normalised": "unualt",
+      "fvn": "Unvald(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "unit",
+      "span": {
+        "start": 91,
+        "end": 95
+      },
+      "normalised": "unit",
+      "fvn": "unnit(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "...(l)(i)",
+      "span": {
+        "start": 96,
+        "end": 105
+      },
+      "normalised": "...li",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "k(u)m[l",
+      "span": {
+        "start": 106,
+        "end": 113
+      },
+      "normalised": "kuml",
+      "fvn": "kuml",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kumbl-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kuml",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 80 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "þi]...",
+      "span": {
+        "start": 117,
+        "end": 124
+      },
+      "normalised": "þi...",
+      "fvn": "þe[tta](?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "sialu",
+      "span": {
+        "start": 129,
+        "end": 134
+      },
+      "normalised": "sialu",
+      "fvn": "sálu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sala-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sálu",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 80 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "hans",
+      "span": {
+        "start": 135,
+        "end": 139
+      },
+      "normalised": "hans",
+      "fvn": "hans",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hans",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 80 $"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

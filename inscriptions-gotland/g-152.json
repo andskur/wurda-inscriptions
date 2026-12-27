@@ -1,0 +1,561 @@
+{
+  "format_version": 1,
+  "id": "g-152",
+  "signum": "G 152",
+  "rundata_signum": "G 152 M",
+  "other_signa": [],
+  "object": {
+    "type": "putsinskrifter",
+    "object_type_sv": "putsinskrifter",
+    "object_type_en": "plaster inscriptions",
+    "material_type": "puts",
+    "material_type_sv": "puts",
+    "material_type_en": "plaster",
+    "material": "kalkputs",
+    "material_sv": "kalkputs",
+    "material_en": "lime plaster",
+    "find_place": {
+      "place": "Norrlanda kyrka",
+      "parish": "Norrlanda sn",
+      "district": "Lina ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I koret.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M s 1400-t - ev. 1500-t",
+    "period": "medieval",
+    "year_from": 1467,
+    "year_to": 1499,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A butuiþer i akebu §B biþin : firir : allum : krist^num : sialum §C herra ÷ iua^n ÷ lundi : han atti : mik : um : tiu : aar",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "butuiþer i akebu"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "biþin : firir : allum : krist^num : sialum"
+          }
+        ]
+      },
+      {
+        "label": "§C",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "herra ÷ iua^n ÷ lundi : han atti : mik : um : tiu : aar"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "§A \"Botviðr i \"Æikiby/\"Ekebys. §B Biðin fyriR allum kristnum sialum. §C Hærra \"Iohan \"Lundi/\"Lunde, hann atti mik um tio ar.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 152 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Bótviðr í \"Eikibý/\"Ekebys. §B Biðið fyrir ôllum kristnum sálum. §C Herra \"Jóhan \"Lundi/\"Lunde, hann átti mik um tíu ár.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 152 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Bótviðr in Eikibýr/Ekebys. §B Pray for all Christian souls. §C Sire Jóhan Lundi/Lunde, he owned me for ten years.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 152 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "butuiþer",
+      "span": {
+        "start": 4,
+        "end": 13
+      },
+      "normalised": "butuiþer",
+      "fvn": "Bótviðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "i",
+      "span": {
+        "start": 14,
+        "end": 15
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "akebu",
+      "span": {
+        "start": 16,
+        "end": 21
+      },
+      "normalised": "akebu",
+      "fvn": "Eikibý/\"Ekebys",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "biþin",
+      "span": {
+        "start": 26,
+        "end": 32
+      },
+      "normalised": "biþin",
+      "fvn": "Biðið",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bidja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Biðið",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "firir",
+      "span": {
+        "start": 35,
+        "end": 40
+      },
+      "normalised": "firir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "allum",
+      "span": {
+        "start": 43,
+        "end": 48
+      },
+      "normalised": "allum",
+      "fvn": "ôllum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/allr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ôllum",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "krist^num",
+      "span": {
+        "start": 51,
+        "end": 60
+      },
+      "normalised": "kristnum",
+      "fvn": "kristnum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/kristinn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "kristnum",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§B",
+      "raw": "sialum",
+      "span": {
+        "start": 63,
+        "end": 69
+      },
+      "normalised": "sialum",
+      "fvn": "sálum",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "§C",
+      "raw": "herra",
+      "span": {
+        "start": 74,
+        "end": 79
+      },
+      "normalised": "herra",
+      "fvn": "Herra",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/herra-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Herra",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§C",
+      "raw": "iua^n",
+      "span": {
+        "start": 83,
+        "end": 88
+      },
+      "normalised": "iuan",
+      "fvn": "Jóhan",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 10,
+      "section": "§C",
+      "raw": "lundi",
+      "span": {
+        "start": 92,
+        "end": 97
+      },
+      "normalised": "lundi",
+      "fvn": "Lundi/\"Lunde",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§C",
+      "raw": "han",
+      "span": {
+        "start": 100,
+        "end": 103
+      },
+      "normalised": "han",
+      "fvn": "hann",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hann-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hann",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "§C",
+      "raw": "atti",
+      "span": {
+        "start": 104,
+        "end": 108
+      },
+      "normalised": "atti",
+      "fvn": "átti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eiga-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "átti",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "§C",
+      "raw": "mik",
+      "span": {
+        "start": 111,
+        "end": 114
+      },
+      "normalised": "mik",
+      "fvn": "mik",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ek-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "mik",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 14,
+      "section": "§C",
+      "raw": "um",
+      "span": {
+        "start": 117,
+        "end": 119
+      },
+      "normalised": "um",
+      "fvn": "um",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/um-3",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "um",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "§C",
+      "raw": "tiu",
+      "span": {
+        "start": 122,
+        "end": 125
+      },
+      "normalised": "tiu",
+      "fvn": "tíu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/tiu-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "tíu",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "§C",
+      "raw": "aar",
+      "span": {
+        "start": 128,
+        "end": 131
+      },
+      "normalised": "aar",
+      "fvn": "ár",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ar-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ár",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 152 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

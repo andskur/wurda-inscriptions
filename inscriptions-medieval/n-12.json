@@ -1,0 +1,405 @@
+{
+  "format_version": 1,
+  "id": "n-12",
+  "signum": "N 12",
+  "rundata_signum": "N 12 M",
+  "other_signa": [
+    "L 1922"
+  ],
+  "language": "non",
+  "object": {
+    "type": "sten",
+    "object_type_sv": "sten",
+    "object_type_en": "stone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granit",
+    "material_sv": "granit",
+    "material_en": "granite",
+    "find_place": {
+      "place": "Holm (Torsnes) kirke",
+      "parish": "Holm sn",
+      "district": "Østfold fylke",
+      "municipality": "Fredrikstad",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (nr. 2445)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A + øuk : atla : til : aflas : §B s¶¶ynta ¶ øuk §A siol¶¶fum ser : øuk ølu : kristn folke",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ øuk : atla : til : aflas :"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "s"
+          },
+          {
+            "index": 1,
+            "text": "ynta"
+          },
+          {
+            "index": 2,
+            "text": "øuk"
+          }
+        ]
+      },
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "siol"
+          },
+          {
+            "index": 1,
+            "text": "fum ser : øuk ølu : kristn folke"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A ok \"Atla til afláts §B synda, ok §A sjôlfum sér ok ôllu kristnu folki.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N 12 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A ok \"Atla til afláts §B synda, ok §A sjôlfum sér ok ôllu kristnu folki.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N 12 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A ... and (for) Atli for pardon of §B his sins and §A for himself and for all Christian folk.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N 12 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "øuk",
+      "span": {
+        "start": 6,
+        "end": 10
+      },
+      "normalised": "øuk",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 12 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "atla",
+      "span": {
+        "start": 13,
+        "end": 17
+      },
+      "normalised": "atla",
+      "fvn": "Atla",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "til",
+      "span": {
+        "start": 20,
+        "end": 23
+      },
+      "normalised": "til",
+      "fvn": "til",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/til-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "til",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 12 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "til",
+              "url": "https://en.wiktionary.org/wiki/til",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "til"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "aflas",
+      "span": {
+        "start": 26,
+        "end": 31
+      },
+      "normalised": "aflas",
+      "fvn": "afláts",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/aflat-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "afláts",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N 12 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "aflát",
+              "url": "https://en.wiktionary.org/wiki/afl%C3%A1t",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "aflát"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "s",
+      "span": {
+        "start": 38,
+        "end": 39
+      },
+      "normalised": "s",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "ynta",
+      "span": {
+        "start": 43,
+        "end": 47
+      },
+      "normalised": "ynta",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "øuk",
+      "span": {
+        "start": 51,
+        "end": 55
+      },
+      "normalised": "øuk",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "siol",
+      "span": {
+        "start": 60,
+        "end": 64
+      },
+      "normalised": "siol",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "fum",
+      "span": {
+        "start": 68,
+        "end": 71
+      },
+      "normalised": "fum",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "ser",
+      "span": {
+        "start": 72,
+        "end": 75
+      },
+      "normalised": "ser",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 10,
+      "section": "§A",
+      "raw": "øuk",
+      "span": {
+        "start": 78,
+        "end": 82
+      },
+      "normalised": "øuk",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 11,
+      "section": "§A",
+      "raw": "ølu",
+      "span": {
+        "start": 83,
+        "end": 87
+      },
+      "normalised": "ølu",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 12,
+      "section": "§A",
+      "raw": "kristn",
+      "span": {
+        "start": 90,
+        "end": 96
+      },
+      "normalised": "kristn",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 13,
+      "section": "§A",
+      "raw": "folke",
+      "span": {
+        "start": 97,
+        "end": 102
+      },
+      "normalised": "folke",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

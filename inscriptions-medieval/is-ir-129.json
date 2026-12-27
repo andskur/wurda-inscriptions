@@ -1,0 +1,390 @@
+{
+  "format_version": 1,
+  "id": "is-ir-129",
+  "signum": "IS IR;129",
+  "rundata_signum": "IS IR;129 †M",
+  "other_signa": [
+    "L 1845"
+  ],
+  "language": "non",
+  "object": {
+    "type": "sexkantigt prisma",
+    "object_type_sv": "sexkantigt prisma",
+    "object_type_en": "six-sided prism",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "basalt",
+    "material_sv": "basalt",
+    "material_en": "basalt",
+    "find_place": {
+      "place": "Hallbjarnareyri",
+      "parish": "Hallbjarnareyri sn",
+      "district": "Snæfellsnes sýsla",
+      "municipality": null,
+      "country": "IS"
+    },
+    "current_location": null,
+    "lost": true
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "[her huiler unndir uatgerdur gunnars dollir og bidid firir mer]",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "[her huiler unndir uatgerdur gunnars dollir og bidid firir mer]"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "Hér hvílir undir \"Valgerðr \"Gunnars dóttir, ok biðið fyrir mér.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IS IR;129 †M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "Hér hvílir undir \"Valgerðr \"Gunnars dóttir, ok biðið fyrir mér.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IS IR;129 †M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Hereunder rests Valgerðr Gunnarr's daughter, and pray for me.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IS IR;129 †M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "[her",
+      "span": {
+        "start": 0,
+        "end": 4
+      },
+      "normalised": "her",
+      "fvn": "Hér",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "huiler",
+      "span": {
+        "start": 5,
+        "end": 11
+      },
+      "normalised": "huiler",
+      "fvn": "hvílir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hvila-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hvílir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;129 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "hvíla",
+              "url": "https://en.wiktionary.org/wiki/hv%C3%ADla",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "hvíla"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "unndir",
+      "span": {
+        "start": 12,
+        "end": 18
+      },
+      "normalised": "unndir",
+      "fvn": "undir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/undir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "undir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;129 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "undir",
+              "url": "https://en.wiktionary.org/wiki/undir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "undir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "uatgerdur",
+      "span": {
+        "start": 19,
+        "end": 28
+      },
+      "normalised": "uatgerdur",
+      "fvn": "Valgerðr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "gunnars",
+      "span": {
+        "start": 29,
+        "end": 36
+      },
+      "normalised": "gunnars",
+      "fvn": "Gunnars",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 5,
+      "section": "§A",
+      "raw": "dollir",
+      "span": {
+        "start": 37,
+        "end": 43
+      },
+      "normalised": "dollir",
+      "fvn": "dóttir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/dottir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "dóttir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;129 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "dóttir",
+              "url": "https://en.wiktionary.org/wiki/d%C3%B3ttir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "dóttir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§A",
+      "raw": "og",
+      "span": {
+        "start": 44,
+        "end": 46
+      },
+      "normalised": "og",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;129 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "ok",
+              "url": "https://en.wiktionary.org/wiki/ok",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "ok"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "§A",
+      "raw": "bidid",
+      "span": {
+        "start": 47,
+        "end": 52
+      },
+      "normalised": "bidid",
+      "fvn": "biðið",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bidja-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "biðið",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;129 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "biðja",
+              "url": "https://en.wiktionary.org/wiki/bi%C3%B0ja",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "biðja"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "§A",
+      "raw": "firir",
+      "span": {
+        "start": 53,
+        "end": 58
+      },
+      "normalised": "firir",
+      "fvn": "fyrir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fyrir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "fyrir",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IS IR;129 †M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "fyrir",
+              "url": "https://en.wiktionary.org/wiki/fyrir",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "fyrir"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "§A",
+      "raw": "mer]",
+      "span": {
+        "start": 59,
+        "end": 63
+      },
+      "normalised": "mer",
+      "fvn": "mér",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

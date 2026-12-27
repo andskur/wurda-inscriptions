@@ -1,0 +1,197 @@
+{
+  "format_version": 1,
+  "id": "n-b660",
+  "signum": "N B660",
+  "rundata_signum": "N B660 M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "kvist",
+    "object_type_sv": "kvist",
+    "object_type_en": "twig",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Dreggsallmenningen 24-26, Bryggen, Bergen",
+      "parish": "Bergen",
+      "district": null,
+      "municipality": "Bergen",
+      "country": "NO"
+    },
+    "current_location": "BRM 237/12219",
+    "lost": false
+  },
+  "dating": {
+    "text": "M ca 1200",
+    "period": "medieval",
+    "year_from": 1200,
+    "year_to": 1200,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "aspiørg ÷ hit pæsta parn ÷ ¶ -urat^a(r)...ranæ",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "aspiørg ÷ hit pæsta parn ÷"
+          },
+          {
+            "index": 1,
+            "text": "-urat^a(r)...ranæ"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Ásbjôrg hit bezta barn. ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N B660 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Ásbjôrg hit bezta barn. ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N B660 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Ásbjôrg the best child. ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N B660 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "aspiørg",
+      "span": {
+        "start": 0,
+        "end": 8
+      },
+      "normalised": "aspiørg",
+      "fvn": "Ásbjôrg",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "hit",
+      "span": {
+        "start": 12,
+        "end": 15
+      },
+      "normalised": "hit",
+      "fvn": "hit",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "pæsta",
+      "span": {
+        "start": 16,
+        "end": 22
+      },
+      "normalised": "pæsta",
+      "fvn": "bezta",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "parn",
+      "span": {
+        "start": 23,
+        "end": 27
+      },
+      "normalised": "parn",
+      "fvn": "barn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/barn-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "barn",
+          "why": "verified against Rundata English translation in data/medieval-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "N B660 M"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "barn",
+              "url": "https://en.wiktionary.org/wiki/barn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "barn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§A",
+      "raw": "-urat^a(r)...ranæ",
+      "span": {
+        "start": 34,
+        "end": 52
+      },
+      "normalised": "-uratar...ranæ",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

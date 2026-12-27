@@ -1,0 +1,505 @@
+{
+  "format_version": 1,
+  "id": "g-192",
+  "signum": "G 192",
+  "rundata_signum": "G 192 M",
+  "other_signa": [],
+  "object": {
+    "type": "fragment av gravhäll",
+    "object_type_sv": "fragment av gravhäll",
+    "object_type_en": "fragment of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "kalksten",
+    "material_sv": "kalksten",
+    "material_en": "limestone",
+    "find_place": {
+      "place": "Västergarns kyrka",
+      "parish": "Västergarns sn",
+      "district": "Banda ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "I norra bogårdsmurens insida.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1300-1400",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1400,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "... ...rin · þ-ir · bigu i -...-yil ... sunudager ok - · prim · ... ...(i)m(a)fr-y · miþ sinum · guþi · ok · þingat · kumin · aLlir · þa... ...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... ...rin · þ-ir · bigu i -...-yil ... sunudager ok - · prim · ... ...(i)m(a)fr-y · miþ sinum · guþi · ok · þingat · kumin · aLlir · þa... ..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "... \"[Kat]rin(?). Þ[æ]iR byggu i \"[Frø]yil/\"Fröjel(?) ... sunnudagR ok ... prim ... [h]imnafr[ø]ygð(?) með sinum \"Guði. Ok þingat komin alliR þæ[iR] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 192 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... \"[Kat]rín(?). Þ[e]ir bjuggu í \"[Fre]yjil/\"Fröjel(?) ... sunnudagr ok ... prím ... [h]imnafrygð(?) með sínum \"Guði. Ok þingat komið allir þe[ir] ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 192 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... Katrin(?). They live in Freyjil/Fröjel(?) ... Sunday[-stave] and ... prime-stave ... heavenly peace with his God. And thither all their ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 192 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "...rin",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "...rin",
+      "fvn": "[Kat]rín(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "þ-ir",
+      "span": {
+        "start": 14,
+        "end": 19
+      },
+      "normalised": "þ-ir",
+      "fvn": "Þ[e]ir",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "bigu",
+      "span": {
+        "start": 23,
+        "end": 27
+      },
+      "normalised": "bigu",
+      "fvn": "bjuggu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/bua-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "bjuggu",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "i",
+      "span": {
+        "start": 28,
+        "end": 29
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "-...-yil",
+      "span": {
+        "start": 30,
+        "end": 38
+      },
+      "normalised": "-...-yil",
+      "fvn": "[Fre]yjil/\"Fröjel(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "sunudager",
+      "span": {
+        "start": 43,
+        "end": 52
+      },
+      "normalised": "sunudager",
+      "fvn": "sunnudagr",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sunnudagr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sunnudagr",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "ok",
+      "span": {
+        "start": 53,
+        "end": 55
+      },
+      "normalised": "ok",
+      "fvn": "ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "ok",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "prim",
+      "span": {
+        "start": 61,
+        "end": 65
+      },
+      "normalised": "prim",
+      "fvn": "prím",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "...(i)m(a)fr-y",
+      "span": {
+        "start": 73,
+        "end": 87
+      },
+      "normalised": "...imafr-y",
+      "fvn": "[h]imnafrygð(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "miþ",
+      "span": {
+        "start": 91,
+        "end": 95
+      },
+      "normalised": "miþ",
+      "fvn": "með",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/med-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "með",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "sinum",
+      "span": {
+        "start": 96,
+        "end": 101
+      },
+      "normalised": "sinum",
+      "fvn": "sínum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sínum",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "guþi",
+      "span": {
+        "start": 105,
+        "end": 110
+      },
+      "normalised": "guþi",
+      "fvn": "Guði",
+      "is_name": true,
+      "links": [
+        {
+          "entry": "non/gud-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Guði",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "ok",
+      "span": {
+        "start": 114,
+        "end": 116
+      },
+      "normalised": "ok",
+      "fvn": "Ok",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/ok-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "Ok",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "þingat",
+      "span": {
+        "start": 120,
+        "end": 127
+      },
+      "normalised": "þingat",
+      "fvn": "þingat",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 14,
+      "section": "A",
+      "raw": "kumin",
+      "span": {
+        "start": 131,
+        "end": 136
+      },
+      "normalised": "kumin",
+      "fvn": "komið",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/koma-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "komið",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 15,
+      "section": "A",
+      "raw": "aLlir",
+      "span": {
+        "start": 140,
+        "end": 145
+      },
+      "normalised": "aLlir",
+      "fvn": "allir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/allr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "allir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 192 M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 16,
+      "section": "A",
+      "raw": "þa...",
+      "span": {
+        "start": 149,
+        "end": 155
+      },
+      "normalised": "þa...",
+      "fvn": "þe[ir]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

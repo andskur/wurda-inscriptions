@@ -1,0 +1,166 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-392",
+  "signum": "DR EM85;392",
+  "rundata_signum": "DR EM85;392 $",
+  "other_signa": [
+    "DK SkL 32"
+  ],
+  "object": {
+    "type": "platta slagen med myntprov",
+    "object_type_sv": "platta slagen med myntprov",
+    "object_type_en": "plate struck with a coin test",
+    "material_type": "metall",
+    "material_type_sv": "metall",
+    "material_type_en": "metal",
+    "material": "bly",
+    "material_sv": "bly",
+    "material_en": "lead",
+    "find_place": {
+      "place": "Lund, kv. Svartbröder",
+      "parish": "Lund",
+      "district": "Skåne",
+      "municipality": "Lund",
+      "country": "SE"
+    },
+    "current_location": "Lunds kulturhistoriska museum (62892:2797)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V b 1070-t",
+    "period": "viking",
+    "year_from": 1070,
+    "year_to": 1073,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ fadi : i lynti ÷",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ fadi : i lynti ÷"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "\"Fati i \"Lundi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;392 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"Fati í \"Lundi.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;392 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Fati in Lund.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;392 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "fadi",
+      "span": {
+        "start": 2,
+        "end": 6
+      },
+      "normalised": "fadi",
+      "fvn": "Fati",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "i",
+      "span": {
+        "start": 9,
+        "end": 10
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR EM85;392 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "í",
+              "url": "https://en.wiktionary.org/wiki/%C3%AD",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "í"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "lynti",
+      "span": {
+        "start": 11,
+        "end": 16
+      },
+      "normalised": "lynti",
+      "fvn": "Lundi",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

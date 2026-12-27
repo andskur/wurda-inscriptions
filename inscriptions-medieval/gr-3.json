@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "id": "gr-3",
+  "signum": "GR 3",
+  "rundata_signum": "GR 3 $M",
+  "other_signa": [],
+  "language": "non",
+  "object": {
+    "type": "gravsten",
+    "object_type_sv": "gravsten",
+    "object_type_en": "gravestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "granatamfibolit",
+    "material_sv": "granatamfibolit",
+    "material_en": null,
+    "find_place": {
+      "place": "Napasut (M 6a)",
+      "parish": null,
+      "district": "Mellembygd (Grönland)",
+      "municipality": "Sermersooq",
+      "country": "GL"
+    },
+    "current_location": "Nationalmuseet, København (D9130)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "... ...r øssur : asbiæ?na^r s^on(·)",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... ...r øssur : asbiæ?na^r s^on(·)"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... [hvíli]r/[epti]r \"Ôssur \"Ásbjarnar sonr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "GR 3 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... [hvíli]r/[epti]r \"Ôssur \"Ásbjarnar sonr.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "GR 3 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... rests/in memory(?) of Ôssurr Ásbjôrn's son.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "GR 3 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "...r",
+      "span": {
+        "start": 4,
+        "end": 8
+      },
+      "normalised": "...r",
+      "fvn": "[hvíli]r/[epti]r",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "øssur",
+      "span": {
+        "start": 9,
+        "end": 15
+      },
+      "normalised": "øssur",
+      "fvn": "Ôssur",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "asbiæ?na^r",
+      "span": {
+        "start": 18,
+        "end": 29
+      },
+      "normalised": "asbiæ?nar",
+      "fvn": "Ásbjarnar",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§A",
+      "raw": "s^on(",
+      "span": {
+        "start": 30,
+        "end": 35
+      },
+      "normalised": "son",
+      "fvn": "sonr",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "format_version": 1,
+  "id": "sm-nor2001-25",
+  "signum": "Sm NOR2001;25",
+  "rundata_signum": "Sm NOR2001;25 $",
+  "other_signa": [],
+  "object": {
+    "type": "runsten",
+    "object_type_sv": "runsten",
+    "object_type_en": "runestone",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "mörkgrå till grön kvartsitisk sandsten",
+    "material_sv": "mörkgrå till grön kvartsitisk sandsten",
+    "material_en": null,
+    "find_place": {
+      "place": "Tunnerstad",
+      "parish": "Visingsö sn",
+      "district": "Vista hd",
+      "municipality": "Jönköping",
+      "country": "SE"
+    },
+    "current_location": null,
+    "lost": false
+  },
+  "dating": {
+    "text": "V 800-t - 900-t",
+    "period": "viking",
+    "year_from": 800,
+    "year_to": 999,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A hana uilik §B (i) sakum þat liki hal...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "hana uilik"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "(i) sakum þat liki hal..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A Hana/\"Hana veli'k/villi'k. §B I sakum þat liki hal[i](?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "Sm NOR2001;25 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Hana/\"Hana véli'k/villi'k. §B Í sôkum þat líki hal[i](?).",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "Sm NOR2001;25 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A I betray/deceive her/Hani. §B It may suit the man in the legal disputes.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "Sm NOR2001;25 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "hana",
+      "span": {
+        "start": 4,
+        "end": 8
+      },
+      "normalised": "hana",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "uilik",
+      "span": {
+        "start": 9,
+        "end": 14
+      },
+      "normalised": "uilik",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "(i)",
+      "span": {
+        "start": 19,
+        "end": 22
+      },
+      "normalised": "i",
+      "fvn": "Í",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "sakum",
+      "span": {
+        "start": 23,
+        "end": 28
+      },
+      "normalised": "sakum",
+      "fvn": "sôkum",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/saka-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sôkum",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm NOR2001;25 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "saka",
+              "url": "https://en.wiktionary.org/wiki/saka",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "saka"
+            }
+          ]
+        },
+        {
+          "entry": "non/sok-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "sôkum",
+          "why": "not in verified word list (2 candidate(s), 2 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm NOR2001;25 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sǫk",
+              "url": "https://en.wiktionary.org/wiki/s%C7%ABk",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sǫk"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "þat",
+      "span": {
+        "start": 29,
+        "end": 33
+      },
+      "normalised": "þat",
+      "fvn": "þat",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/that-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þat",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm NOR2001;25 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "þat",
+              "url": "https://en.wiktionary.org/wiki/%C3%BEat",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "þat"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "liki",
+      "span": {
+        "start": 34,
+        "end": 38
+      },
+      "normalised": "liki",
+      "fvn": "líki",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lik-3",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líki",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm NOR2001;25 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "lík",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADk",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "lík"
+            }
+          ]
+        },
+        {
+          "entry": "non/lika-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líki",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm NOR2001;25 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líka",
+              "url": "https://en.wiktionary.org/wiki/l%C3%ADka",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "líka"
+            }
+          ]
+        },
+        {
+          "entry": "non/liki-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líki",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm NOR2001;25 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líki",
+              "url": "https://en.wiktionary.org/wiki/líki",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "líki"
+            }
+          ]
+        },
+        {
+          "entry": "non/liki-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "líki",
+          "why": "not in verified word list (4 candidate(s), 4 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "Sm NOR2001;25 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "líki",
+              "url": "https://en.wiktionary.org/wiki/líki",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "líki"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "§B",
+      "raw": "hal...",
+      "span": {
+        "start": 39,
+        "end": 45
+      },
+      "normalised": "hal...",
+      "fvn": "hal[i](?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "id": "n-a62",
+  "signum": "N A62",
+  "rundata_signum": "N A62 M",
+  "other_signa": [],
+  "language": "unknown",
+  "object": {
+    "type": "pinne",
+    "object_type_sv": "pinne",
+    "object_type_en": "stick",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "furu",
+    "material_sv": "furu",
+    "material_en": "pine",
+    "find_place": {
+      "place": "\"Mindets tomt\" Gamlebyen, Oslo",
+      "parish": "Oslo",
+      "district": null,
+      "municipality": "Oslo",
+      "country": "NO"
+    },
+    "current_location": "Oldsaksamlingen (C34011?, G9211)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M",
+    "period": "medieval",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A f...-...(r)(k)(h)...(s)(t)b(m)my §B fuþ(o)---(h)...--(s)(t)-my ÷",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "f...-...(r)(k)(h)...(s)(t)b(m)my"
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuþ(o)---(h)...--(s)(t)-my ÷"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A <f[uþo]rkh[nia]stblmy> §B <fuþo[rk]h[nia]st[bl]my>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "N A62 M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A <f[uþo]rkh[nia]stblmy> §B <fuþo[rk]h[nia]st[bl]my>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "N A62 M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A <fuþorkhniastblmy> §B <fuþorkhniastblmy>",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "N A62 M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "f...-...(r)(k)(h)...(s)(t)b(m)my",
+      "span": {
+        "start": 4,
+        "end": 36
+      },
+      "normalised": "f...-...rkh...stbmmy",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§B",
+      "raw": "fuþ(o)---(h)...--(s)(t)-my",
+      "span": {
+        "start": 41,
+        "end": 68
+      },
+      "normalised": "fuþo---h...--st-my",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "futhark_row"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

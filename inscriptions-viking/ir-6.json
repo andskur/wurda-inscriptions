@@ -1,0 +1,192 @@
+{
+  "format_version": 1,
+  "id": "ir-6",
+  "signum": "IR 6",
+  "rundata_signum": "IR 6",
+  "other_signa": [],
+  "object": {
+    "type": "hyvel",
+    "object_type_sv": "hyvel",
+    "object_type_en": "plane",
+    "material_type": "trä",
+    "material_type_sv": "trä",
+    "material_type_en": "wood",
+    "material": "trä",
+    "material_sv": "trä",
+    "material_en": "wood",
+    "find_place": {
+      "place": "Christ Church Place",
+      "parish": "Dublin",
+      "district": null,
+      "municipality": null,
+      "country": "IE"
+    },
+    "current_location": "National Museum of Ireland (E122:13655)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V",
+    "period": "viking",
+    "year_from": null,
+    "year_to": null,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A so[þ]r miþ [f]ris... §B ...u(m)-oþ · sis : is-m--...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "so[þ]r miþ [f]ris..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...u(m)-oþ · sis : is-m--..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A Saðr(?) með(?) frís[um](?). §B ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IR 6"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A Saðr(?) með(?) frís[um](?). §B ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IR 6"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A A truthful man among the Frisians. §B ... ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IR 6"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "so[þ]r",
+      "span": {
+        "start": 4,
+        "end": 11
+      },
+      "normalised": "soþr",
+      "fvn": "Saðr(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "miþ",
+      "span": {
+        "start": 12,
+        "end": 16
+      },
+      "normalised": "miþ",
+      "fvn": "með(?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "§A",
+      "raw": "[f]ris...",
+      "span": {
+        "start": 17,
+        "end": 26
+      },
+      "normalised": "fris...",
+      "fvn": "frís[um](?)",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 3,
+      "section": "§B",
+      "raw": "...u(m)-oþ",
+      "span": {
+        "start": 31,
+        "end": 42
+      },
+      "normalised": "...um-oþ",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 4,
+      "section": "§B",
+      "raw": "sis",
+      "span": {
+        "start": 46,
+        "end": 49
+      },
+      "normalised": "sis",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 5,
+      "section": "§B",
+      "raw": "is-m--...",
+      "span": {
+        "start": 52,
+        "end": 61
+      },
+      "normalised": "is-m--...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

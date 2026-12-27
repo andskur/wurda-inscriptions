@@ -1,0 +1,349 @@
+{
+  "format_version": 1,
+  "id": "im-mm138",
+  "signum": "IM MM138",
+  "rundata_signum": "IM MM138 $",
+  "other_signa": [
+    "Br Olsen",
+    "191A"
+  ],
+  "object": {
+    "type": "stenkors",
+    "object_type_sv": "stenkors",
+    "object_type_en": "stone cross",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": null,
+    "material_sv": null,
+    "material_en": null,
+    "find_place": {
+      "place": "Braddan (II)",
+      "parish": "Braddan",
+      "district": "Isle of Man",
+      "municipality": null,
+      "country": "IM"
+    },
+    "current_location": "I kyrkan, (MM 138).",
+    "lost": false
+  },
+  "dating": {
+    "text": "V 950-1000",
+    "period": "viking",
+    "year_from": 950,
+    "year_to": 1000,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "... ...(n) roskitil : uilti : i : triku : aiþsoara : siin",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... ...(n) roskitil : uilti : i : triku : aiþsoara : siin"
+          }
+        ]
+      }
+    ],
+    "rune_variant": [
+      "short-twig"
+    ],
+    "rune_types_raw": "kortkvist",
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "... [e]n \"Hrossketill vélti í tryggu eiðsvara sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "IM MM138 $"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... [e]n \"Hrossketill vélti í tryggu eiðsvara sinn.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "IM MM138 $"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... but Hrosketill betrayed the faith of his sworn confederate.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "IM MM138 $"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "...(n)",
+      "span": {
+        "start": 4,
+        "end": 10
+      },
+      "normalised": "...n",
+      "fvn": "[e]n",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "roskitil",
+      "span": {
+        "start": 11,
+        "end": 19
+      },
+      "normalised": "roskitil",
+      "fvn": "Hrossketill",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "name_unmatched"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "uilti",
+      "span": {
+        "start": 22,
+        "end": 27
+      },
+      "normalised": "uilti",
+      "fvn": "vélti",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/velta-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "vélti",
+          "why": "not in verified word list (2 candidate(s), 0 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM138 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "velta",
+              "url": "https://en.wiktionary.org/wiki/velta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "velta"
+            }
+          ]
+        },
+        {
+          "entry": "non/velta-2",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "vélti",
+          "why": "not in verified word list (2 candidate(s), 0 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM138 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "velta",
+              "url": "https://en.wiktionary.org/wiki/velta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "velta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "i",
+      "span": {
+        "start": 30,
+        "end": 31
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM138 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "í",
+              "url": "https://en.wiktionary.org/wiki/%C3%AD",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "í"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "triku",
+      "span": {
+        "start": 34,
+        "end": 39
+      },
+      "normalised": "triku",
+      "fvn": "tryggu",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/tryggr-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "tryggu",
+          "why": "not in verified word list (1 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM138 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "tryggr",
+              "url": "https://en.wiktionary.org/wiki/tryggr",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "tryggr"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "aiþsoara",
+      "span": {
+        "start": 42,
+        "end": 51
+      },
+      "normalised": "aiþsoara",
+      "fvn": "eiðsvara",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/eidsvari-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "eiðsvara",
+          "why": "not in verified word list (1 candidate(s), 0 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM138 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "eiðsvari",
+              "url": "https://en.wiktionary.org/wiki/eiðsvari",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "eiðsvari"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "siin",
+      "span": {
+        "start": 54,
+        "end": 58
+      },
+      "normalised": "siin",
+      "fvn": "sinn",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sinn",
+          "why": "verified against Rundata English translation in data/viking-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "IM MM138 $"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "sinn",
+              "url": "https://en.wiktionary.org/wiki/sinn",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "sinn"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

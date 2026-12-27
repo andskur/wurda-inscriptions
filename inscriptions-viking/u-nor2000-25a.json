@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "id": "u-nor2000-25a",
+  "signum": "U NOR2000;25A",
+  "rundata_signum": "U NOR2000;25A",
+  "other_signa": [],
+  "object": {
+    "type": "runben, revben",
+    "object_type_sv": "runben, revben",
+    "object_type_en": "rune-bone, rib",
+    "material_type": "ben/horn",
+    "material_type_sv": "ben/horn",
+    "material_type_en": "bone/horn",
+    "material": "ben",
+    "material_sv": "ben",
+    "material_en": "bone",
+    "find_place": {
+      "place": "Sigtuna, kv. Professorn 1",
+      "parish": "Sigtuna",
+      "district": null,
+      "municipality": "Sigtuna",
+      "country": "SE"
+    },
+    "current_location": "Sigtuna museum",
+    "lost": false
+  },
+  "dating": {
+    "text": "V 1070-1090",
+    "period": "viking",
+    "year_from": 1070,
+    "year_to": 1090,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "§A sihurþr × b... §B ... ...-fasta",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sihurþr × b..."
+          }
+        ]
+      },
+      {
+        "label": "§B",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "... ...-fasta"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "§A \"Sigurðr ... §B ... \"...fasta(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "U NOR2000;25A"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "§A \"Sigurðr ... §B ... \"...fasta(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "U NOR2000;25A"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "§A Sigurðr ... §B ... ...-fasti(?)/...-fasta(?)",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "U NOR2000;25A"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "sihurþr",
+      "span": {
+        "start": 4,
+        "end": 12
+      },
+      "normalised": "sihurþr",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "b...",
+      "span": {
+        "start": 16,
+        "end": 20
+      },
+      "normalised": "b...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "§B",
+      "raw": "...-fasta",
+      "span": {
+        "start": 29,
+        "end": 38
+      },
+      "normalised": "...-fasta",
+      "fvn": "fasta(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "lacuna"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

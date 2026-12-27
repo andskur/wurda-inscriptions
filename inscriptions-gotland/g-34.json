@@ -1,0 +1,319 @@
+{
+  "format_version": 1,
+  "id": "g-34",
+  "signum": "G 34",
+  "rundata_signum": "G 34 $M",
+  "other_signa": [],
+  "object": {
+    "type": "fragment av gravhäll",
+    "object_type_sv": "fragment av gravhäll",
+    "object_type_en": "fragment of grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "rödaktig kalksten",
+    "material_sv": "rödaktig kalksten",
+    "material_en": "reddish limestone",
+    "find_place": {
+      "place": "Näs kyrka",
+      "parish": "Näs sn",
+      "district": "Grötlinge ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Nu på korgolvet.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1300-t",
+    "period": "medieval",
+    "year_from": 1300,
+    "year_to": 1399,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "+ -ik-(i)(þ)(r) : kr-k(u)-(r)fi h-- lit gera hua-... ...þiauþu : sina : husfruy... ... synir : ... : (k)---uiþi... +",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "+ -ik-(i)(þ)(r) : kr-k(u)-(r)fi h-- lit gera hua-... ...þiauþu : sina : husfruy... ... synir : ... : (k)---uiþi... +"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "\"[L]ik[nv]iðr(?) \"Kr[a]ku[a]rfi(?) h[ann] let gæra hva[lf] \"...þiuð, sina husfrøyiu ... syniR ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 34 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "\"[L]ík[nv]iðr(?) \"Kr[á]ku[a]rfi(?) h[ann] lét gera hva[lf] \"...þjóð, sína húsfreyju ... synir ... ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 34 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "Líknviðr(?) Krákuarfi(?)/Kråkarve(?), he had the vault made ... ...-þjóð, his wife ... sons ...",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 34 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "-ik-(i)(þ)(r)",
+      "span": {
+        "start": 2,
+        "end": 16
+      },
+      "normalised": "-ik-iþr",
+      "fvn": "[L]ík[nv]iðr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "kr-k(u)-(r)fi",
+      "span": {
+        "start": 19,
+        "end": 32
+      },
+      "normalised": "kr-ku-rfi",
+      "fvn": "Kr[á]ku[a]rfi(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "h--",
+      "span": {
+        "start": 33,
+        "end": 36
+      },
+      "normalised": "h--",
+      "fvn": "h[ann]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "lit",
+      "span": {
+        "start": 37,
+        "end": 40
+      },
+      "normalised": "lit",
+      "fvn": "lét",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/lata-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "lét",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 34 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "gera",
+      "span": {
+        "start": 41,
+        "end": 45
+      },
+      "normalised": "gera",
+      "fvn": "gera",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gera",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 34 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "hua-...",
+      "span": {
+        "start": 46,
+        "end": 53
+      },
+      "normalised": "hua-...",
+      "fvn": "hva[lf]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "...þiauþu",
+      "span": {
+        "start": 54,
+        "end": 65
+      },
+      "normalised": "...þiauþu",
+      "fvn": "þjóð",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "sina",
+      "span": {
+        "start": 68,
+        "end": 72
+      },
+      "normalised": "sina",
+      "fvn": "sína",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sinn-4",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sína",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 34 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "husfruy...",
+      "span": {
+        "start": 75,
+        "end": 85
+      },
+      "normalised": "husfruy...",
+      "fvn": "húsfreyju",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "synir",
+      "span": {
+        "start": 90,
+        "end": 95
+      },
+      "normalised": "synir",
+      "fvn": "synir",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sonr-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "synir",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 34 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "(k)---uiþi...",
+      "span": {
+        "start": 104,
+        "end": 118
+      },
+      "normalised": "k---uiþi...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

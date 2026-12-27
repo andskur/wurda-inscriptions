@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "id": "dr-aud1995-281",
+  "signum": "DR AUD1995;281",
+  "rundata_signum": "DR AUD1995;281",
+  "other_signa": [
+    "DK Sj 23"
+  ],
+  "object": {
+    "type": "fragment av nål",
+    "object_type_sv": "fragment av nål",
+    "object_type_en": "fragment of a needle",
+    "material_type": "ben/horn",
+    "material_type_sv": "ben/horn",
+    "material_type_en": "bone/horn",
+    "material": "ben",
+    "material_sv": "ben",
+    "material_en": "bone",
+    "find_place": {
+      "place": "Højbro Plads",
+      "parish": "København",
+      "district": "København, Sjælland",
+      "municipality": "København",
+      "country": "DK"
+    },
+    "current_location": "Københavns Bymuseum (Museumsnr. KBM 1213, ZKx589.) Nationalmuseet (D 23/1996)",
+    "lost": false
+  },
+  "dating": {
+    "text": "V 1050-1100 (arkeologisk datering)",
+    "period": "viking",
+    "year_from": 1050,
+    "year_to": 1100,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "sbyta",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "viking",
+        "lines": [
+          {
+            "index": 0,
+            "text": "sbyta"
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "spyta",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR AUD1995;281"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "spýta",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR AUD1995;281"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "stick/pin",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR AUD1995;281"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "sbyta",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "sbyta",
+      "fvn": "spýta",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/spyta-1",
+          "kind": "direct",
+          "basis": "fvn_analyse_ambiguous",
+          "status": "proposed",
+          "matched_form": "spýta",
+          "why": "not in verified word list (1 candidate(s), 1 diacritic-exact)",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "DR AUD1995;281"
+            },
+            {
+              "kind": "wiktionary",
+              "page": "spýta",
+              "url": "https://en.wiktionary.org/wiki/sp%C3%BDta",
+              "dump_date": "2026-10-01",
+              "lexicon_pack": "2026.12.25-4",
+              "term": "spýta"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "id": "dr-em85-466b",
+  "signum": "DR EM85;466B",
+  "rundata_signum": "DR EM85;466B $M",
+  "other_signa": [
+    "DK SkL 44"
+  ],
+  "language": "non",
+  "object": {
+    "type": "kam [4]",
+    "object_type_sv": "kam [4]",
+    "object_type_en": "comb [4]",
+    "material_type": "ben/horn",
+    "material_type_sv": "ben/horn",
+    "material_type_en": "bone/horn",
+    "material": "hjorthorn",
+    "material_sv": "hjorthorn",
+    "material_en": "deer antler",
+    "find_place": {
+      "place": "Lund, kv. Apotekaren 4",
+      "parish": "Lund",
+      "district": "Skåne",
+      "municipality": "Lund",
+      "country": "SE"
+    },
+    "current_location": "Lunds kulturhistoriska museum (KM 70361:759)",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1100-1150",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1150,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "fuorkhniastbmlR þork(æ)l/þork(e)-/þork-- ·",
+    "ornamental": false,
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null,
+    "sections": [
+      {
+        "label": "§A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "fuorkhniastbmlR þork(æ)l/þork(e)-/þork-- ·"
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Swedish / Old Danish / Old Norse",
+      "text": "<fu[þ]orkhniastbmlR> \"Þork[æll]/\"Þorg[nyR]",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "DR EM85;466B $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "<fu[þ]orkhniastbmlR> \"Þork[ell]/\"Þorg[nýr]",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "DR EM85;466B $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "<fuþorkhniastblmR> Þorkell/Þorgnýr",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "DR EM85;466B $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "§A",
+      "raw": "fuorkhniastbmlR",
+      "span": {
+        "start": 0,
+        "end": 15
+      },
+      "normalised": "fuorkhniastbmlR",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 1,
+      "section": "§A",
+      "raw": "þork(æ)l/þork(e)-/þork--",
+      "span": {
+        "start": 16,
+        "end": 44
+      },
+      "normalised": "þorkæl/þorke-/þork--",
+      "fvn": "Þork[ell]/\"Þorg[nýr]",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-19",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}

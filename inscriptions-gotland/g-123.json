@@ -1,0 +1,414 @@
+{
+  "format_version": 1,
+  "id": "g-123",
+  "signum": "G 123",
+  "rundata_signum": "G 123 $M",
+  "other_signa": [
+    "L 1738"
+  ],
+  "object": {
+    "type": "gravhäll",
+    "object_type_sv": "gravhäll",
+    "object_type_en": "grave slab",
+    "material_type": "sten",
+    "material_type_sv": "sten",
+    "material_type_en": "stone",
+    "material": "ljus kalksten",
+    "material_sv": "ljus kalksten",
+    "material_en": "light limestone",
+    "find_place": {
+      "place": "Vänge kyrka",
+      "parish": "Vänge sn",
+      "district": "Halla ting",
+      "municipality": "Gotland",
+      "country": "SE"
+    },
+    "current_location": "Som altarbord.",
+    "lost": false
+  },
+  "dating": {
+    "text": "M 1100-t",
+    "period": "medieval",
+    "year_from": 1100,
+    "year_to": 1199,
+    "basis": null
+  },
+  "inscription": {
+    "transliteration": "...[n :] rouar : ---a-uiu... siat : pegia feiga : auþuatr : gerþi · þita hualf : gaiRualr : i ueskini : ris...",
+    "ornamental": false,
+    "sections": [
+      {
+        "label": "A",
+        "variant_group": null,
+        "period": "medieval",
+        "lines": [
+          {
+            "index": 0,
+            "text": "...[n :] rouar : ---a-uiu... siat : pegia feiga : auþuatr : gerþi · þita hualf : gaiRualr : i ueskini : ris..."
+          }
+        ]
+      }
+    ],
+    "rune_variant": null,
+    "rune_types_raw": null,
+    "style": null
+  },
+  "readings": [
+    {
+      "kind": "fornspr",
+      "language_label": "Old Gutnish (Rundata)",
+      "text": "... \"Hroarr(?) ... sial, bæggia fæðrga. \"Auðhvatr/\"Auðvaldr gærði þetta hvalf. \"GæiRvaldr i \"Vestkindi/\"Väskinde ris[ti].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FORNSPR",
+        "signum": "G 123 $M"
+      }
+    },
+    {
+      "kind": "fvn",
+      "language_label": "Old West Norse (FVN)",
+      "text": "... \"Hróarr(?) ... sál, beggja feðga. \"Auðhvatr/\"Auðvaldr gerði þetta hvalf. \"Geirvaldr í \"Vestkindi/\"Väskinde ris[ti].",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "FVN",
+        "signum": "G 123 $M"
+      }
+    },
+    {
+      "kind": "english",
+      "language_label": "English translation (Rundata)",
+      "text": "... Hróarr(?) ... soul, both father and son. Auðhvatr/Auðvaldr made this vault. Geirvaldr in Vestkindr/Väskinde carved.",
+      "source": {
+        "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+        "file": "ENGLISH",
+        "signum": "G 123 $M"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "section": "A",
+      "raw": "...[n",
+      "span": {
+        "start": 0,
+        "end": 5
+      },
+      "normalised": "...n",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 1,
+      "section": "A",
+      "raw": "rouar",
+      "span": {
+        "start": 9,
+        "end": 14
+      },
+      "normalised": "rouar",
+      "fvn": "Hróarr(?)",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 2,
+      "section": "A",
+      "raw": "---a-uiu...",
+      "span": {
+        "start": 17,
+        "end": 28
+      },
+      "normalised": "---a-uiu...",
+      "fvn": null,
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    },
+    {
+      "index": 3,
+      "section": "A",
+      "raw": "siat",
+      "span": {
+        "start": 29,
+        "end": 33
+      },
+      "normalised": "siat",
+      "fvn": "sál",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/sal-2",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "sál",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 123 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 4,
+      "section": "A",
+      "raw": "pegia",
+      "span": {
+        "start": 36,
+        "end": 41
+      },
+      "normalised": "pegia",
+      "fvn": "beggja",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/badir-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "beggja",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 123 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 5,
+      "section": "A",
+      "raw": "feiga",
+      "span": {
+        "start": 42,
+        "end": 47
+      },
+      "normalised": "feiga",
+      "fvn": "feðga",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/fedgar-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "feðga",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 123 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 6,
+      "section": "A",
+      "raw": "auþuatr",
+      "span": {
+        "start": 50,
+        "end": 58
+      },
+      "normalised": "auþuatr",
+      "fvn": "Auðhvatr/\"Auðvaldr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 7,
+      "section": "A",
+      "raw": "gerþi",
+      "span": {
+        "start": 61,
+        "end": 67
+      },
+      "normalised": "gerþi",
+      "fvn": "gerði",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/gera-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "gerði",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 123 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 8,
+      "section": "A",
+      "raw": "þita",
+      "span": {
+        "start": 71,
+        "end": 76
+      },
+      "normalised": "þita",
+      "fvn": "þetta",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/thessi-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "þetta",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 123 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 9,
+      "section": "A",
+      "raw": "hualf",
+      "span": {
+        "start": 77,
+        "end": 82
+      },
+      "normalised": "hualf",
+      "fvn": "hvalf",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/hvalf-1",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "hvalf",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 123 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 10,
+      "section": "A",
+      "raw": "gaiRualr",
+      "span": {
+        "start": 85,
+        "end": 93
+      },
+      "normalised": "gaiRualr",
+      "fvn": "Geirvaldr",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "no_entry"
+    },
+    {
+      "index": 11,
+      "section": "A",
+      "raw": "i",
+      "span": {
+        "start": 96,
+        "end": 97
+      },
+      "normalised": "i",
+      "fvn": "í",
+      "is_name": false,
+      "links": [
+        {
+          "entry": "non/i-6",
+          "kind": "direct",
+          "basis": "translated_word_list",
+          "status": "accepted",
+          "matched_form": "í",
+          "why": "verified against Rundata English translation in data/gotland-words.tsv",
+          "sources": [
+            {
+              "kind": "rundata",
+              "database": "Rundata 3.1",
+              "file": "FVN",
+              "signum": "G 123 $M"
+            }
+          ]
+        }
+      ],
+      "unlinked_reason": null
+    },
+    {
+      "index": 12,
+      "section": "A",
+      "raw": "ueskini",
+      "span": {
+        "start": 98,
+        "end": 105
+      },
+      "normalised": "ueskini",
+      "fvn": "Vestkindi/\"Väskinde",
+      "is_name": true,
+      "links": [],
+      "unlinked_reason": "unmatched_pending"
+    },
+    {
+      "index": 13,
+      "section": "A",
+      "raw": "ris...",
+      "span": {
+        "start": 108,
+        "end": 114
+      },
+      "normalised": "ris...",
+      "fvn": "ris[ti]",
+      "is_name": false,
+      "links": [],
+      "unlinked_reason": "uncertain_reading"
+    }
+  ],
+  "source": {
+    "database": "Samnordisk runtextdatabas (Scandinavian Runic-text Database), Uppsala University",
+    "version": "Rundata 3.1",
+    "archive": "srd2014.zip",
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "downloaded": "2026-12-25",
+    "url": "https://www.uu.se/institution/nordiska-sprak/forskning/projekt/samnordisk-runtextdatabas",
+    "licence": "ODbL-1.0 AND DbCL-1.0"
+  }
+}
