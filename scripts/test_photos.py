@@ -107,6 +107,24 @@ class ValidateTests(PhotoCase):
     def test_wrong_signum_is_refused(self) -> None:
         self.assertIn("in the corpus", self.errors(_photo(self.data, signum="DR 208")))
 
+    def test_signa_are_checked_across_all_corpora(self) -> None:
+        for folder, ins_id, signum, wrong in (
+            ("inscriptions-viking", "dr-42", "DR 42", "DR 43"),
+            ("inscriptions-medieval", "n-216", "N 216", "N 217"),
+            ("inscriptions-gotland", "g-1", "G 1", "G 2"),
+        ):
+            corpus_dir = self.root / folder
+            corpus_dir.mkdir(exist_ok=True)
+            (corpus_dir / f"{ins_id}.json").write_text(
+                json.dumps({"id": ins_id, "signum": signum}),
+                encoding="utf-8",
+            )
+            with self.subTest(folder=folder):
+                self.assertEqual(self.errors(_photo(self.data, inscription=ins_id, signum=signum)), "")
+                self.assertIn("in the corpus", self.errors(_photo(self.data, inscription=ins_id, signum=wrong)))
+                link = {"inscription": ins_id, "signum": wrong, "label": "RuneS", "url": "https://example.org/"}
+                self.assertIn("in the corpus", self.errors(links=[link]))
+
     def test_source_address_must_match_source(self) -> None:
         self.assertIn("not a raa address", self.errors(_photo(self.data, source="raa")))
 

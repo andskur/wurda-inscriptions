@@ -14,6 +14,13 @@ from jsonschema import Draft202012Validator
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
+CORPUS_DIRS = (
+    "inscriptions",
+    "inscriptions-viking",
+    "inscriptions-medieval",
+    "inscriptions-gotland",
+)
+
 LICENCES: dict[str, tuple[str, str]] = {
     "PDM-1.0": ("Public Domain Mark 1.0", "https://creativecommons.org/publicdomain/mark/1.0/"),
     "PD": ("Public domain", "https://creativecommons.org/publicdomain/mark/1.0/"),
@@ -79,10 +86,14 @@ def validate_photos(root: pathlib.Path = ROOT) -> list[str]:
     if errors:
         return errors
 
-    signa = {}
-    for path in (root / "inscriptions").glob("*.json"):
-        record = json.loads(path.read_text(encoding="utf-8"))
-        signa[record["id"]] = record["signum"]
+    signa: dict[str, str] = {}
+    for folder in CORPUS_DIRS:
+        corpus_dir = root / folder
+        if not corpus_dir.is_dir():
+            continue
+        for path in corpus_dir.glob("*.json"):
+            record = json.loads(path.read_text(encoding="utf-8"))
+            signa[record["id"]] = record["signum"]
 
     keys = [(row["inscription"], row["order"]) for row in photos]
     if keys != sorted(keys):
