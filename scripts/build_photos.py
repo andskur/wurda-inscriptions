@@ -5,7 +5,8 @@
 Downloads each source image once into a cache folder, checks its SHA-256,
 applies the listed crop, resizes it and writes a WebP file. The output folder
 gets the images, the index `photos.json` that the apps read, `CREDITS.md` and
-`SHA256SUMS`. Needs Pillow; see photos/README.md.
+`SHA256SUMS`. The folder `thumbs` holds one small square picture per inscription
+for lists. Needs Pillow; see photos/README.md.
 """
 
 from __future__ import annotations
@@ -36,6 +37,10 @@ WIKIMEDIA_PAUSE = 15
 _wikimedia = threading.Lock()
 MAX_SIDE = 1000
 WEBP_QUALITY = 75
+# A list row shows the picture at up to 66 points, so this is sharp on most screens.
+THUMB_FOLDER = "thumbs"
+THUMB_SIDE = 160
+THUMB_QUALITY = 70
 VERSION_RE = re.compile(r"^\d{4}\.\d{2}\.\d{2}-\d+$")
 Image.MAX_IMAGE_PIXELS = 400_000_000
 
@@ -118,6 +123,28 @@ def render(data: bytes, crop: list[int] | None) -> tuple[bytes, int, int]:
     return out.getvalue(), image.width, image.height
 
 
+def render_thumb(picture: bytes) -> bytes:
+    """Return a small square WebP with the middle of a finished picture."""
+    with Image.open(io.BytesIO(picture)) as opened:
+        image = ImageOps.fit(
+            opened.convert("RGB"), (THUMB_SIDE, THUMB_SIDE), Image.Resampling.LANCZOS
+        )
+    out = io.BytesIO()
+    image.save(out, "WEBP", quality=THUMB_QUALITY, method=6)
+    return out.getvalue()
+
+
+def make_thumb(entry_id: str, photos: list[dict[str, Any]], out: pathlib.Path) -> dict[str, Any] | None:
+    """Write the list picture of one inscription, made from its first copied photo."""
+    first = next((photo["file"] for photo in photos if photo["file"]), None)
+    if first is None:
+        return None
+    thumb = render_thumb((out / first).read_bytes())
+    name = f"{THUMB_FOLDER}/{entry_id}.webp"
+    (out / name).write_bytes(thumb)
+    return {"file": name, "bytes": len(thumb), "sha256": hashlib.sha256(thumb).hexdigest()}
+
+
 def changes(row: dict[str, Any]) -> str:
     """Say what was changed; the CC BY licences ask for this."""
     if "remote" in row:
@@ -176,7 +203,8 @@ def credits_text(index: dict[str, Any]) -> str:
         "# Photo credits",
         "",
         "Every picture keeps the licence of its source. The pictures were resized, and some were",
-        "cropped, as noted on each line. No picture is covered by the licence of the inscription data.",
+        "cropped, as noted on each line. The small pictures in `thumbs` show the middle of the first",
+        "photo of an inscription and keep its credit and licence. No picture is covered by the licence of the inscription data.",
         "",
     ]
     for entry in index["inscriptions"].values():
@@ -207,13 +235,18 @@ def build(root: pathlib.Path, out: pathlib.Path, cache: pathlib.Path, version: s
     with concurrent.futures.ThreadPoolExecutor(jobs) as pool:
         for row, photo in zip(rows, pool.map(lambda r: build_one(r, cache, out), rows)):
             entry = inscriptions.setdefault(
-                row["inscription"], {"signum": row["signum"], "photos": [], "link": None}
+                row["inscription"], {"signum": row["signum"], "photos": [], "thumb": None, "link": None}
             )
             entry["photos"].append(photo)
+        (out / THUMB_FOLDER).mkdir()
+        thumbs = pool.map(lambda item: make_thumb(item[0], item[1]["photos"], out), inscriptions.items())
+        for entry, thumb in zip(list(inscriptions.values()), thumbs):
+            entry["thumb"] = thumb
     for row in links:
         inscriptions[row["inscription"]] = {
             "signum": row["signum"],
             "photos": [],
+            "thumb": None,
             "link": {"label": row["label"], "url": row["url"]},
         }
     index = {
@@ -231,8 +264,9 @@ def build(root: pathlib.Path, out: pathlib.Path, cache: pathlib.Path, version: s
     )
     (out / "CREDITS.md").write_text(credits_text(index), encoding="utf-8")
     sums = [
-        f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.name}"
-        for path in sorted(out.iterdir())
+        f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.relative_to(out).as_posix()}"
+        for path in sorted(out.rglob("*"))
+        if path.is_file()
     ]
     (out / "SHA256SUMS").write_text("\n".join(sums) + "\n", encoding="utf-8")
     return index
@@ -253,7 +287,9 @@ def main() -> int:
     total = sum(p["bytes"] for e in index["inscriptions"].values() for p in e["photos"])
     remote = sum(p["file"] is None for e in index["inscriptions"].values() for p in e["photos"])
     copied = index["counts"]["photos"] - remote
+    thumbs = [e["thumb"]["bytes"] for e in index["inscriptions"].values() if e["thumb"]]
     print(f"Wrote {copied} photo(s), {total / 1e6:.1f} MB, to {args.out}; {remote} more load from Wikimedia")
+    print(f"Wrote {len(thumbs)} list picture(s), {sum(thumbs) / 1e6:.1f} MB")
     return 0
 
 

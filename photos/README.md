@@ -4,6 +4,8 @@ This folder lists openly licensed photos of inscriptions. It holds text only. `s
 
 The list covers every Wurda corpus, not only the Scandinavian one, because inscription IDs are unique across the corpora.
 
+How many photos there are depends on the country. Most early and Viking Age finds have one. For the medieval finds and Gotland, the Swedish and Danish archives are open, so most finds from Sweden, Gotland, Denmark and Greenland have a photo or an old drawing, and so do most of the Maeshowe inscriptions in Orkney. Most medieval finds from Norway have only a link, because their museums do not publish photos that we may copy.
+
 ## Files
 
 - `photos.jsonl`: one line per photo, sorted by inscription and then by `order`. The fields are described in `schemas/photo.schema.json`.
@@ -14,7 +16,7 @@ The list covers every Wurda corpus, not only the Scandinavian one, because inscr
 - The source itself must state one of these licences for that picture: public domain, CC0, CC BY or CC BY-SA. Licences with NC or ND, "all rights reserved" and "no known rights" are not accepted.
 - Each line names the creator and the institution as the source writes them, and links to the page of that picture.
 - `matched_by` says why we think the picture shows this inscription:
-  - `source_record_link`: the source links the picture to the Rundata record.
+  - `source_record_link`: the source links the picture to the Rundata record, or names its signum in a field made for it, as the Swedish History Museum ("Runsignum") and the Swedish National Heritage Board do.
   - `museum_number`: the museum number of the object is the one in the corpus.
   - `title_and_place`: the title or description names the object and the find place, or gives the signum.
   - `commons_category`: the picture is in the Wikimedia Commons category of this inscription.
@@ -40,6 +42,8 @@ python3 scripts/build_photos.py --out OUT --cache CACHE --version 2026.12.25-1
 ```
 
 The first command checks both lists. The second needs Pillow. It checks the SHA-256 of every download, crops, scales the longer side to at most 1,000 pixels, and writes WebP files, `photos.json`, `CREDITS.md` and `SHA256SUMS`.
+
+It also writes `thumbs/<inscription>.webp`, a square of 160 x 160 pixels for the rows of a list. It shows the middle of the first copied photo of the inscription. In `photos.json`, `thumb` gives its file, size and SHA-256, or is null when no picture is copied. It keeps the credit and licence of the photo it was made from.
 
 ## Licence of the list
 
