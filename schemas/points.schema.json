@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/andskur/wurda-inscriptions/schemas/points.schema.json",
+  "title": "Wurda Inscriptions Find-Place Points",
+  "description": "Find-place coordinates for Scandinavian inscriptions derived from Rundata 3.1, supplemented from rundata-net and ten parish or village placements.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format_version",
+    "version",
+    "licence",
+    "sources",
+    "points"
+  ],
+  "properties": {
+    "format_version": {
+      "const": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d{4}\\.\\d{2}\\.\\d{2}-\\d+$"
+    },
+    "licence": {
+      "type": "string",
+      "const": "ODbL-1.0 AND DbCL-1.0"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "origin",
+          "name",
+          "url",
+          "licence"
+        ],
+        "properties": {
+          "origin": {
+            "type": "integer",
+            "enum": [0, 1, 2]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://"
+          },
+          "licence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "archive": {
+            "type": "string",
+            "minLength": 1
+          },
+          "commit": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "points": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          {
+            "type": "integer",
+            "enum": [0, 1, 2]
+          }
+        ],
+        "minItems": 3,
+        "maxItems": 3,
+        "items": false
+      }
+    }
+  }
+}

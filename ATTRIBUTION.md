@@ -36,9 +36,33 @@ Additional terms stated on the official Uppsala University project page:
    (`www.nordiska.uu.se/forskn/samnord.htm`, which redirects to the current
    official page above).
 
-No modified third-party copy of Rundata (such as `rundata-net` or
-`rundata.info`) is imported here. All inscription records come strictly from
-the pinned official `srd2014.zip` archive.
+All inscription records come strictly from the pinned official `srd2014.zip`
+archive. No third-party copy of Rundata (such as `rundata-net` or
+`rundata.info`) is used for inscription texts, readings, or metadata.
+
+## Find-place coordinates (`points.json`)
+
+Map coordinates published in `points-*` pre-releases (`points.json`, licensed
+under ODbL 1.0 and DbCL 1.0) combine three sources:
+
+1. `origin: 0` (official): original find-place coordinates from the column
+   "Koordinater" in `RUNDATA.xls` inside the pinned `srd2014.zip` archive.
+   Swedish RT90 2.5 gon V values are converted to WGS 84. The column
+   "Nuv. koord." (present location) is never used.
+2. `origin: 1` ([rundata-net](https://github.com/Snorresk/rundata-net)):
+   original find-place coordinates (`latitude` and `longitude`) read from
+   `rundatanet/static/runes/runes.sqlite3` only for finds that have no
+   coordinates in `srd2014.zip` (mostly in Norway). Each point is checked
+   against the country and, where known, the province or district of the find;
+   points that do not fit are left out.
+3. `origin: 2` (placed by hand): ten approximate village or parish positions
+   where the source archives have no coordinates or place the find far from
+   the named parish.
+
+The official archive leaves out coordinates for most Norwegian, Greenlandic,
+Icelandic, and Faroese finds in `srd2014.zip`. Reading only those missing
+find-place points from `rundata-net` lets the map show them without altering
+any inscription record.
 
 ## Cross-linking source: English Wiktionary via Wiktextract
 
