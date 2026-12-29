@@ -42,6 +42,8 @@ Runic-text Database itself.
   archive metadata, SHA-256 checksum, download date, and attribution wording.
 - [schemas/inscription.schema.json](schemas/inscription.schema.json): Draft
   2020-12 JSON Schema for inscription records.
+- [schemas/points.schema.json](schemas/points.schema.json): Draft 2020-12 JSON
+  Schema for `points.json`.
 - [schemas/reviewers.schema.json](schemas/reviewers.schema.json): Draft
   2020-12 JSON Schema for `reviewers.yaml`.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for
@@ -54,10 +56,12 @@ Runic-text Database itself.
   ([config/gotland-medieval.json](config/gotland-medieval.json)).
 - [data/gotland-words.tsv](data/gotland-words.tsv): Which Old Norse dictionary
   word stands behind each normalised word on Gotland's inscriptions.
+- [data/wikidata-places.csv](data/wikidata-places.csv): Verified Wikidata
+  (CC0) town or site coordinates (`origin: 3`) for the largest missing sites.
 - [photos/](photos/README.md): List of openly licensed photos of inscriptions,
   for all Wurda corpora.
-- `scripts/`: Deterministic validation, import, normalisation, and linking
-  scripts (MPL-2.0).
+- `scripts/`: Deterministic validation, import, normalisation, points building,
+  and linking scripts (MPL-2.0).
 - `reports/`: Import and linking reports (created by the importer and linker).
 
 ## Validation

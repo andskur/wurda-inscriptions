@@ -36,9 +36,31 @@ Additional terms stated on the official Uppsala University project page:
    (`www.nordiska.uu.se/forskn/samnord.htm`, which redirects to the current
    official page above).
 
-No modified third-party copy of Rundata (such as `rundata-net` or
-`rundata.info`) is imported here. All inscription records come strictly from
-the pinned official `srd2014.zip` archive.
+All inscription records come strictly from the pinned official `srd2014.zip`
+archive. No third-party copy of Rundata (such as `rundata-net` or
+`rundata.info`) is used for inscription texts, readings, or metadata.
+
+## Find-place coordinates (`points.json`)
+
+Nothing is imported from `rundata-net` or any other third-party copy of Rundata
+(neither inscription records nor coordinates).
+
+Map coordinates published in `points-*` pre-releases (`points.json`) combine
+three sources:
+
+1. `origin: 0` (official, ODbL 1.0 and DbCL 1.0): original find-place
+   coordinates from the column "Koordinater" in `RUNDATA.xls` inside the pinned
+   `srd2014.zip` archive. Swedish RT90 2.5 gon V values are converted to
+   WGS 84. The column "Nuv. koord." (present location) is never used.
+2. `origin: 2` (placed by hand, ODbL 1.0 and DbCL 1.0): ten approximate village
+   or parish positions used where source coordinates are missing or lie far from
+   the named parish.
+3. `origin: 3` ([Wikidata](https://www.wikidata.org/), CC0 1.0): town or site
+   coordinates listed in `data/wikidata-places.csv` for the largest sites that
+   lack coordinates in `srd2014.zip`. Each `origin: 3` point shows the town or
+   site, not the exact find spot.
+
+Coins (`DR M...`) without a find place in Rundata receive no point.
 
 ## Cross-linking source: English Wiktionary via Wiktextract
 
