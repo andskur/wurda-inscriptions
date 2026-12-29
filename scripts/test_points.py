@@ -171,8 +171,8 @@ class BuildTests(unittest.TestCase):
 
         csv_path = REPO_ROOT / "data" / "wikidata-places.csv"
         wd_map, wd_rows = bp.read_wikidata_places(csv_path)
-        self.assertEqual(len(wd_rows), 36)
-        self.assertGreaterEqual(len(wd_map), 860)
+        self.assertGreaterEqual(len(wd_rows), 300)
+        self.assertGreaterEqual(len(wd_map), 1200)
         for sig, (lat, lon, qid) in wd_map.items():
             rec = by_signum.get(sig) or by_bare.get(sig)
             self.assertIsNotNone(rec, f"Wikidata signum missing in corpus: {sig} ({qid})")
