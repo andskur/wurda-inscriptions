@@ -42,27 +42,25 @@ archive. No third-party copy of Rundata (such as `rundata-net` or
 
 ## Find-place coordinates (`points.json`)
 
-Map coordinates published in `points-*` pre-releases (`points.json`, licensed
-under ODbL 1.0 and DbCL 1.0) combine three sources:
+Nothing is imported from `rundata-net` or any other third-party copy of Rundata
+(neither inscription records nor coordinates).
 
-1. `origin: 0` (official): original find-place coordinates from the column
-   "Koordinater" in `RUNDATA.xls` inside the pinned `srd2014.zip` archive.
-   Swedish RT90 2.5 gon V values are converted to WGS 84. The column
-   "Nuv. koord." (present location) is never used.
-2. `origin: 1` ([rundata-net](https://github.com/Snorresk/rundata-net)):
-   original find-place coordinates (`latitude` and `longitude`) read from
-   `rundatanet/static/runes/runes.sqlite3` only for finds that have no
-   coordinates in `srd2014.zip` (mostly in Norway). Each point is checked
-   against the country and, where known, the province or district of the find;
-   points that do not fit are left out.
-3. `origin: 2` (placed by hand): ten approximate village or parish positions
-   where the source archives have no coordinates or place the find far from
+Map coordinates published in `points-*` pre-releases (`points.json`) combine
+three sources:
+
+1. `origin: 0` (official, ODbL 1.0 and DbCL 1.0): original find-place
+   coordinates from the column "Koordinater" in `RUNDATA.xls` inside the pinned
+   `srd2014.zip` archive. Swedish RT90 2.5 gon V values are converted to
+   WGS 84. The column "Nuv. koord." (present location) is never used.
+2. `origin: 2` (placed by hand, ODbL 1.0 and DbCL 1.0): ten approximate village
+   or parish positions used where source coordinates are missing or lie far from
    the named parish.
+3. `origin: 3` ([Wikidata](https://www.wikidata.org/), CC0 1.0): town or site
+   coordinates listed in `data/wikidata-places.csv` for the largest sites that
+   lack coordinates in `srd2014.zip`. Each `origin: 3` point shows the town or
+   site, not the exact find spot.
 
-The official archive leaves out coordinates for most Norwegian, Greenlandic,
-Icelandic, and Faroese finds in `srd2014.zip`. Reading only those missing
-find-place points from `rundata-net` lets the map show them without altering
-any inscription record.
+Coins (`DR M...`) without a find place in Rundata receive no point.
 
 ## Cross-linking source: English Wiktionary via Wiktextract
 

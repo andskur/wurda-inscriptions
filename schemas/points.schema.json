@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/andskur/wurda-inscriptions/schemas/points.schema.json",
   "title": "Wurda Inscriptions Find-Place Points",
-  "description": "Find-place coordinates for Scandinavian inscriptions derived from Rundata 3.1, supplemented from rundata-net and ten parish or village placements.",
+  "description": "Find-place coordinates for Scandinavian inscriptions derived from Rundata 3.1, ten village or parish placements, and Wikidata (CC0) town or site coordinates.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -39,7 +39,7 @@
         "properties": {
           "origin": {
             "type": "integer",
-            "enum": [0, 1, 2]
+            "enum": [0, 2, 3]
           },
           "name": {
             "type": "string",
@@ -56,10 +56,6 @@
           "archive": {
             "type": "string",
             "minLength": 1
-          },
-          "commit": {
-            "type": "string",
-            "pattern": "^[0-9a-f]{40}$"
           },
           "sha256": {
             "type": "string",
@@ -92,7 +88,7 @@
           },
           {
             "type": "integer",
-            "enum": [0, 1, 2]
+            "enum": [0, 2, 3]
           }
         ],
         "minItems": 3,

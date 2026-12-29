@@ -4,29 +4,32 @@
 
 Reads official find-place coordinates from the pinned Rundata 3.1 archive
 (`srd2014.zip`, `RUNDATA.xls`, column "Koordinater"; never "Nuv. koord."),
-supplements missing finds from the SQLite database shipped by rundata-net
-(`latitude` / `longitude`; never `present_latitude` / `present_longitude`),
-and overrides ten records with village or parish placements.
+overrides ten records with village or parish placements, and supplements the
+largest missing sites from verified Wikidata (CC0) entries in
+`data/wikidata-places.csv`.
 
 Origin codes in `points.json`:
   0 = official Rundata archive (`srd2014.zip`)
-  1 = rundata-net (`rundatanet/static/runes/runes.sqlite3`)
   2 = placed by hand (village or parish)
+  3 = placed by town or site (Wikidata, CC0)
 
-Each rundata-net point is checked against the find's country and, where known,
-its province or district. Points that do not fit are omitted and reported.
+Nothing is imported from rundata-net or any third-party copy of Rundata.
+Coins (`DR M...`) without a find place in Rundata receive no point.
+Every Wikidata point is checked against the find's country and, where known,
+its province or district.
 """
 
 from __future__ import annotations
 
 import argparse
 import collections
+import csv
 import hashlib
+import io
 import json
 import math
 import pathlib
 import re
-import sqlite3
 import sys
 import zipfile
 from typing import Any
@@ -37,9 +40,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 FORMAT_VERSION = 1
 LICENCE = "ODbL-1.0 AND DbCL-1.0"
 VERSION_RE = re.compile(r"^\d{4}\.\d{2}\.\d{2}-\d+$")
+QID_RE = re.compile(r"^Q[1-9]\d*$")
 ORIGIN_OFFICIAL = 0
-ORIGIN_RUNDATA_NET = 1
 ORIGIN_PLACED = 2
+ORIGIN_WIKIDATA = 3
 
 CORPUS_DIRS = (
     "inscriptions",
@@ -48,10 +52,10 @@ CORPUS_DIRS = (
     "inscriptions-gotland",
 )
 
-# Ten village or parish placements (origin 2), overriding both archives.
+# Ten village or parish placements (origin 2), overriding all other sources.
 PLACED: dict[str, tuple[float, float]] = {
-    "N KJ91": (60.3016, 6.1691),     # Torvikbygd, Jondal; rundata-net lies far north
-    "N KJ78": (58.3454, 6.2946),     # Sokndal; rundata-net lies north of this parish
+    "N KJ91": (60.3016, 6.1691),     # Torvikbygd, Jondal
+    "N KJ78": (58.3454, 6.2946),     # Sokndal
     "N KJ40": (59.7783, 5.2347),     # island of Bomlo
     "N KJ29B": (58.6655, 5.6379),    # Naerbo
     "N KJ39": (60.3920, 10.5118),    # Tingelstad
@@ -150,13 +154,6 @@ DR_DISTRICT_BOX: dict[str, tuple[float, float, float, float]] = {
     "sønderjylland": (54.7, 55.5, 8.3, 10.1),
 }
 
-# Verified rundata-net homonym/oblast errors that pass the coarse bounding boxes above.
-KNOWN_BAD_RUNDATA_NET: dict[str, str] = {
-    "dr-111": "Gjesing in Norddjurs (56.459, 10.430) instead of Gesing/Gjesing in Esbjerg (Skast hd)",
-    "n-61": "Jotunheimen/Lom area (61.815, 8.508) instead of Alstad in Ostre Toten, Oppland",
-    "ru-melnikova2001-196": "Novgorod Oblast point (57.983, 30.030) instead of Staraja Ladoga, Leningrad Oblast",
-}
-
 
 def bare_signum(sig: str) -> str:
     """Strip trailing Rundata period/status flags such as U, $, †, M, V, ~, °, #."""
@@ -248,18 +245,25 @@ def _in_box(lat: float, lon: float, box: tuple[float, float, float, float]) -> b
     return lat_min <= lat <= lat_max and lon_min <= lon <= lon_max
 
 
-def validate_rundata_net_point(
+def is_unplaced_coin_or_unknown(record: dict[str, Any]) -> bool:
+    """Return True for finds that must not receive a point."""
+    find_place = record["object"]["find_place"]
+    if find_place.get("unknown_provenance"):
+        return True
+    place = (find_place.get("place") or "").strip()
+    if record["signum"].startswith("DR M") and not place:
+        return True
+    return False
+
+
+def validate_point_in_region(
     record: dict[str, Any],
     lat: float,
     lon: float,
 ) -> str | None:
-    """Return a rejection reason if a rundata-net point does not fit the record."""
+    """Return a rejection reason if a point does not fit the record's country or district."""
     if not (-90.0 <= lat <= 90.0 and -180.0 <= lon <= 180.0) or (lat == 0.0 and lon == 0.0):
         return "invalid or zero coordinates"
-
-    rec_id = record["id"]
-    if rec_id in KNOWN_BAD_RUNDATA_NET:
-        return KNOWN_BAD_RUNDATA_NET[rec_id]
 
     find_place = record["object"]["find_place"]
     country = find_place.get("country")
@@ -270,8 +274,10 @@ def validate_rundata_net_point(
         if not _in_box(lat, lon, COUNTRY_BOX[country]):
             return f"outside country {country} ({lat:.5f}, {lon:.5f})"
     elif prefix in PREFIX_BOX:
-        if not _in_box(lat, lon, PREFIX_BOX[prefix]):
-            return f"outside expected region for prefix {prefix} ({lat:.5f}, {lon:.5f})"
+        # Coin finds with explicit foreign find places (e.g. Daugmale, Latvia) may not match DR prefix.
+        if not (record["signum"].startswith("DR M") and (find_place.get("place") or "").strip()):
+            if not _in_box(lat, lon, PREFIX_BOX[prefix]):
+                return f"outside expected region for prefix {prefix} ({lat:.5f}, {lon:.5f})"
 
     if country == "NO" or prefix == "N":
         for fylke, box in NO_FYLKE_BOX.items():
@@ -320,7 +326,7 @@ def read_official_coordinates(archive_bytes: bytes) -> dict[str, tuple[float, fl
 
     exact: dict[str, str] = {}
     bare_map: dict[str, list[str]] = collections.defaultdict(list)
-    with zipfile.ZipFile(io_bytes := _bytes_io(archive_bytes)) as zf:
+    with zipfile.ZipFile(io.BytesIO(archive_bytes)) as zf:
         wb = xlrd.open_workbook(file_contents=zf.read("RUNDATA.xls"))
         sh = wb.sheet_by_index(0)
         headers = [str(sh.cell_value(0, c)).strip() for c in range(sh.ncols)]
@@ -334,7 +340,7 @@ def read_official_coordinates(archive_bytes: bytes) -> dict[str, tuple[float, fl
                 continue
             exact[sig] = raw
             bare_map[bare_signum(sig)].append(raw)
-    io_bytes.close()
+
     parsed: dict[str, tuple[float, float]] = {}
     for sig, raw in exact.items():
         pt = parse_official_coordinate(raw)
@@ -351,54 +357,58 @@ def read_official_coordinates(archive_bytes: bytes) -> dict[str, tuple[float, fl
     return parsed
 
 
-def _bytes_io(data: bytes) -> Any:
-    import io
+def read_wikidata_places(
+    csv_path: pathlib.Path,
+) -> tuple[dict[str, tuple[float, float, str]], list[dict[str, Any]]]:
+    """Read verified Wikidata town or site coordinates from data/wikidata-places.csv.
 
-    return io.BytesIO(data)
-
-
-def read_rundata_net_coordinates(db_path: pathlib.Path) -> tuple[dict[str, tuple[float, float]], dict[str, tuple[float, float]]]:
-    """Read find-place latitude/longitude from rundata-net's runes.sqlite3.
-
-    Never reads present_latitude / present_longitude.
+    Expected columns: place, wikidata_id, lat, lon, signums (pipe-separated).
     """
-    conn = sqlite3.connect(str(db_path))
-    try:
-        rows = conn.execute(
-            "SELECT s.signature_text, m.latitude, m.longitude "
-            "FROM meta_information m JOIN signatures s ON s.id = m.signature_id"
-        ).fetchall()
-    finally:
-        conn.close()
-
-    exact: dict[str, tuple[float, float]] = {}
-    bare_map: dict[str, tuple[float, float]] = {}
-    for sig, lat, lon in rows:
-        if lat is None or lon is None:
-            continue
-        try:
-            lat_f, lon_f = float(lat), float(lon)
-        except (TypeError, ValueError):
-            continue
-        if lat_f == 0.0 and lon_f == 0.0:
-            continue
-        norm_sig = " ".join(str(sig).split())
-        exact[norm_sig] = (lat_f, lon_f)
-        bare_map.setdefault(bare_signum(norm_sig), (lat_f, lon_f))
-    return exact, bare_map
+    by_signum: dict[str, tuple[float, float, str]] = {}
+    rows: list[dict[str, Any]] = []
+    with csv_path.open("r", encoding="utf-8", newline="") as fh:
+        reader = csv.DictReader(fh)
+        expected = ["place", "wikidata_id", "lat", "lon", "signums"]
+        if reader.fieldnames != expected:
+            raise ValueError(f"Expected CSV columns {expected}, got {reader.fieldnames}")
+        for line_no, raw in enumerate(reader, start=2):
+            place = (raw["place"] or "").strip()
+            qid = (raw["wikidata_id"] or "").strip()
+            if not place:
+                raise ValueError(f"{csv_path}:{line_no}: empty place")
+            if not QID_RE.match(qid):
+                raise ValueError(f"{csv_path}:{line_no}: invalid Wikidata id {qid!r}")
+            lat = float(raw["lat"])
+            lon = float(raw["lon"])
+            if not (-90.0 <= lat <= 90.0 and -180.0 <= lon <= 180.0) or (lat == 0.0 and lon == 0.0):
+                raise ValueError(f"{csv_path}:{line_no}: out-of-range coordinates ({lat}, {lon})")
+            signums = [" ".join(s.split()) for s in raw["signums"].split("|") if s.strip()]
+            if not signums:
+                raise ValueError(f"{csv_path}:{line_no}: empty signums list")
+            for sig in signums:
+                if sig in by_signum:
+                    raise ValueError(f"{csv_path}:{line_no}: duplicate signum {sig!r}")
+                by_signum[sig] = (lat, lon, qid)
+            rows.append(
+                {
+                    "place": place,
+                    "wikidata_id": qid,
+                    "lat": lat,
+                    "lon": lon,
+                    "signums": signums,
+                }
+            )
+    return by_signum, rows
 
 
 def lookup_coord(
     record: dict[str, Any],
     exact: dict[str, tuple[float, float]],
-    bare_map: dict[str, tuple[float, float]] | None = None,
 ) -> tuple[float, float] | None:
     rsig = " ".join(record["rundata_signum"].split())
     if rsig in exact:
         return exact[rsig]
     bsig = bare_signum(rsig)
-    if bare_map is not None and bsig in bare_map:
-        return bare_map[bsig]
     if bsig in exact:
         return exact[bsig]
     return None
@@ -407,28 +417,33 @@ def lookup_coord(
 def build_points_data(
     records: dict[str, dict[str, Any]],
     official_exact: dict[str, tuple[float, float]],
-    rn_exact: dict[str, tuple[float, float]],
-    rn_bare: dict[str, tuple[float, float]],
+    wikidata_by_signum: dict[str, tuple[float, float, str]],
     *,
     version: str,
     srd_sha256: str,
-    rundata_net_commit: str,
-    rundata_net_sha256: str,
+    wikidata_sha256: str,
     placed: dict[str, tuple[float, float]] = PLACED,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
-    """Combine coordinate sources into a validated points document and report dict."""
+    """Combine coordinate sources into a validated points document and report dict.
+
+    Precedence: placed by hand (2) > official Rundata (0) > Wikidata (3).
+    """
     if not VERSION_RE.match(version):
         raise ValueError(f"version must match YYYY.MM.DD-N, got {version!r}")
 
     points: dict[str, list[float | int]] = {}
     counts: collections.Counter[str] = collections.Counter()
-    excluded: list[dict[str, Any]] = []
     missing: list[str] = []
 
     for rec_id in sorted(records):
         record = records[rec_id]
-        signum = record["signum"]
+        signum = " ".join(record["signum"].split())
         bsig = bare_signum(record["rundata_signum"])
+
+        if is_unplaced_coin_or_unknown(record):
+            counts["unplaced_coin_or_unknown"] += 1
+            missing.append(rec_id)
+            continue
 
         placed_pt = placed.get(signum) or placed.get(bsig)
         if placed_pt is not None:
@@ -442,26 +457,14 @@ def build_points_data(
             counts["official"] += 1
             continue
 
-        rn_pt = lookup_coord(record, rn_exact, rn_bare)
-        if rn_pt is not None:
-            reason = validate_rundata_net_point(record, rn_pt[0], rn_pt[1])
+        wd_entry = wikidata_by_signum.get(signum) or wikidata_by_signum.get(bsig)
+        if wd_entry is not None:
+            lat, lon, qid = wd_entry
+            reason = validate_point_in_region(record, lat, lon)
             if reason is not None:
-                excluded.append(
-                    {
-                        "id": rec_id,
-                        "signum": signum,
-                        "lat": round(rn_pt[0], 5),
-                        "lon": round(rn_pt[1], 5),
-                        "country": record["object"]["find_place"].get("country"),
-                        "place": record["object"]["find_place"].get("place"),
-                        "district": record["object"]["find_place"].get("district"),
-                        "reason": reason,
-                    }
-                )
-                counts["excluded_rundata_net"] += 1
-                continue
-            points[rec_id] = round_point(rn_pt[0], rn_pt[1], ORIGIN_RUNDATA_NET)
-            counts["rundata_net"] += 1
+                raise ValueError(f"Wikidata point {qid} for {signum} ({rec_id}) failed check: {reason}")
+            points[rec_id] = round_point(lat, lon, ORIGIN_WIKIDATA)
+            counts["wikidata"] += 1
             continue
 
         missing.append(rec_id)
@@ -475,16 +478,7 @@ def build_points_data(
             "licence": "ODbL-1.0 AND DbCL-1.0",
             "archive": "srd2014.zip",
             "sha256": srd_sha256,
-            "note": "Column Koordinater (original find place). RT90 2.5 gon V converted to WGS 84.",
-        },
-        {
-            "origin": ORIGIN_RUNDATA_NET,
-            "name": "rundata-net",
-            "url": "https://github.com/Snorresk/rundata-net",
-            "licence": "ODbL-1.0 AND DbCL-1.0",
-            "commit": rundata_net_commit,
-            "sha256": rundata_net_sha256,
-            "note": "rundatanet/static/runes/runes.sqlite3 (find-place latitude and longitude) for finds without coordinates in srd2014.zip, checked against country and province.",
+            "note": "Column Koordinater (original find place). RT90 2.5 gon V converted to WGS 84. Nuv. koord. is never used.",
         },
         {
             "origin": ORIGIN_PLACED,
@@ -492,6 +486,14 @@ def build_points_data(
             "url": "https://github.com/andskur/wurda-inscriptions",
             "licence": "ODbL-1.0 AND DbCL-1.0",
             "note": "Ten approximate village or parish positions used where source coordinates are missing or lie far from the named parish.",
+        },
+        {
+            "origin": ORIGIN_WIKIDATA,
+            "name": "Wikidata",
+            "url": "https://www.wikidata.org/",
+            "licence": "CC0-1.0",
+            "sha256": wikidata_sha256,
+            "note": "Town or site coordinates from Wikidata (CC0) listed in data/wikidata-places.csv. Shows the town or site, not the exact find spot.",
         },
     ]
 
@@ -507,10 +509,10 @@ def build_points_data(
         "total_records": len(records),
         "total_points": len(points),
         "official": counts["official"],
-        "rundata_net": counts["rundata_net"],
         "placed": counts["placed"],
-        "excluded_rundata_net": excluded,
-        "missing_count": counts["missing"],
+        "wikidata": counts["wikidata"],
+        "unplaced_coin_or_unknown": counts["unplaced_coin_or_unknown"],
+        "missing_count": counts["missing"] + counts["unplaced_coin_or_unknown"],
     }
     return document, report
 
@@ -542,11 +544,14 @@ def write_points_output(document: dict[str, Any], out_dir: pathlib.Path) -> tupl
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive", required=True, type=pathlib.Path, help="Path to srd2014.zip")
-    parser.add_argument("--rundata-net", required=True, type=pathlib.Path, help="Path to runes.sqlite3")
-    parser.add_argument("--rundata-net-commit", required=True, help="40-character git commit SHA of rundata-net")
     parser.add_argument("--version", required=True, help="Points release version (YYYY.MM.DD-N)")
     parser.add_argument("--out", required=True, type=pathlib.Path, help="Output directory")
     parser.add_argument("--root", type=pathlib.Path, default=ROOT, help="Repository root")
+    parser.add_argument(
+        "--wikidata-csv",
+        type=pathlib.Path,
+        help="Path to wikidata-places.csv (defaults to <root>/data/wikidata-places.csv)",
+    )
     parser.add_argument("--report", type=pathlib.Path, help="Optional JSON report path")
     args = parser.parse_args(argv)
 
@@ -557,22 +562,20 @@ def main(argv: list[str] | None = None) -> int:
     if actual_sha != expected_sha:
         raise ValueError(f"srd2014.zip SHA-256 mismatch: got {actual_sha}, expected {expected_sha}")
 
-    rn_bytes = args.rundata_net.read_bytes()
-    rn_sha = hashlib.sha256(rn_bytes).hexdigest()
+    wikidata_csv = args.wikidata_csv or (args.root / "data" / "wikidata-places.csv")
+    wikidata_sha = hashlib.sha256(wikidata_csv.read_bytes()).hexdigest()
 
     records = load_corpus_records(args.root)
     official_exact = read_official_coordinates(archive_bytes)
-    rn_exact, rn_bare = read_rundata_net_coordinates(args.rundata_net)
+    wikidata_by_signum, _ = read_wikidata_places(wikidata_csv)
 
     document, report = build_points_data(
         records,
         official_exact,
-        rn_exact,
-        rn_bare,
+        wikidata_by_signum,
         version=args.version,
         srd_sha256=actual_sha,
-        rundata_net_commit=args.rundata_net_commit,
-        rundata_net_sha256=rn_sha,
+        wikidata_sha256=wikidata_sha,
     )
 
     errors = validate_points_document(document, args.root)
@@ -597,9 +600,9 @@ def main(argv: list[str] | None = None) -> int:
                 "total_records": report["total_records"],
                 "total_points": report["total_points"],
                 "official": report["official"],
-                "rundata_net": report["rundata_net"],
                 "placed": report["placed"],
-                "excluded_rundata_net": len(report["excluded_rundata_net"]),
+                "wikidata": report["wikidata"],
+                "unplaced_coin_or_unknown": report["unplaced_coin_or_unknown"],
                 "missing_count": report["missing_count"],
             },
             indent=2,
