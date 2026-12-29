@@ -55,10 +55,10 @@ three sources:
 2. `origin: 2` (placed by hand, ODbL 1.0 and DbCL 1.0): ten approximate village
    or parish positions used where source coordinates are missing or lie far from
    the named parish.
-3. `origin: 3` ([Wikidata](https://www.wikidata.org/), CC0 1.0): town or site
-   coordinates listed in `data/wikidata-places.csv` for the largest sites that
-   lack coordinates in `srd2014.zip`. Each `origin: 3` point shows the town or
-   site, not the exact find spot.
+3. `origin: 3` ([Wikidata](https://www.wikidata.org/), CC0 1.0): town, village,
+   parish, church, or site coordinates listed in `data/wikidata-places.csv` for
+   finds that lack coordinates in `srd2014.zip`. Each `origin: 3` point shows
+   the town, parish, church, or site, not the exact find spot.
 
 Coins (`DR M...`) without a find place in Rundata receive no point.
 

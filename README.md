@@ -57,7 +57,8 @@ Runic-text Database itself.
 - [data/gotland-words.tsv](data/gotland-words.tsv): Which Old Norse dictionary
   word stands behind each normalised word on Gotland's inscriptions.
 - [data/wikidata-places.csv](data/wikidata-places.csv): Verified Wikidata
-  (CC0) town or site coordinates (`origin: 3`) for the largest missing sites.
+  (CC0) town, village, parish, church, or site coordinates (`origin: 3`) for
+  finds missing coordinates in `srd2014.zip`.
 - [photos/](photos/README.md): List of openly licensed photos of inscriptions,
   for all Wurda corpora.
 - `scripts/`: Deterministic validation, import, normalisation, points building,
