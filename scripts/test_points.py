@@ -171,14 +171,58 @@ class BuildTests(unittest.TestCase):
 
         csv_path = REPO_ROOT / "data" / "wikidata-places.csv"
         wd_map, wd_rows = bp.read_wikidata_places(csv_path)
-        self.assertGreaterEqual(len(wd_rows), 300)
-        self.assertGreaterEqual(len(wd_map), 1200)
+        self.assertEqual(len(wd_rows), 359)
+        self.assertEqual(len(wd_map), 1274)
         for sig, (lat, lon, qid) in wd_map.items():
             rec = by_signum.get(sig) or by_bare.get(sig)
             self.assertIsNotNone(rec, f"Wikidata signum missing in corpus: {sig} ({qid})")
             assert rec is not None
             self.assertFalse(bp.is_unplaced_coin_or_unknown(rec), f"Unplaced coin in Wikidata table: {sig}")
             self.assertIsNone(bp.validate_point_in_region(rec, lat, lon), f"{sig} ({qid})")
+
+    def test_wikidata_rows_do_not_mix_districts_or_countries(self) -> None:
+        records = bp.load_corpus_records(REPO_ROOT)
+        by_signum: dict[str, dict[str, object]] = {}
+        by_bare: dict[str, dict[str, object]] = {}
+        for rec in records.values():
+            sig = " ".join(str(rec["signum"]).split())
+            bsig = bp.bare_signum(str(rec["rundata_signum"]))
+            by_signum[sig] = rec
+            by_bare[bsig] = rec
+
+        csv_path = REPO_ROOT / "data" / "wikidata-places.csv"
+        _, wd_rows = bp.read_wikidata_places(csv_path)
+        seen_qids: set[str] = set()
+        for row in wd_rows:
+            qid = row["wikidata_id"]
+            self.assertNotIn(qid, seen_qids, f"Duplicate Wikidata QID: {qid}")
+            seen_qids.add(qid)
+            countries: set[str] = set()
+            districts: set[str] = set()
+            for raw_sig in row["signums"]:  # type: ignore[union-attr]
+                sig = " ".join(str(raw_sig).split())
+                if not sig:
+                    continue
+                rec = by_signum.get(sig) or by_bare.get(sig)
+                self.assertIsNotNone(rec, f"Missing signum {sig} in {qid}")
+                assert rec is not None
+                fp = dict(dict(rec["object"])["find_place"])  # type: ignore[arg-type]
+                country = str(fp.get("country") or "").strip()
+                district = str(fp.get("district") or "").strip()
+                if country:
+                    countries.add(country)
+                if district:
+                    districts.add(district.split(",")[0].strip())
+            self.assertLessEqual(
+                len(countries),
+                1,
+                f"Row {qid} ({row['place']}) mixes countries: {sorted(countries)}",
+            )
+            self.assertLessEqual(
+                len(districts),
+                1,
+                f"Row {qid} ({row['place']}) mixes districts: {sorted(districts)}",
+            )
 
 
 if __name__ == "__main__":
