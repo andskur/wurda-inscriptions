@@ -62,6 +62,19 @@ three sources:
 
 Coins (`DR M...`) without a find place in Rundata receive no point.
 
+## Filter facets (`facets.json`)
+
+Filter facet pre-releases (`facets-*`) carry `facets.json`, a compact table of
+region, subregion, object group, material group, and flag bits (English
+translation, Latin text, and lost status) for all six signed Wurda inscription
+packs. It is generated with `wurda-web/scripts/inscriptionFacets.mjs` and its
+committed classification tables without duplicating those rules.
+
+Because `facets.json` is derived from both the Scandinavian Rundata-based packs
+and the Continental and Old English RuneS-based packs, it carries the licences
+of both sources: ODbL 1.0 and DbCL 1.0 for the Rundata-derived entries, and
+CC BY-SA 4.0 for the RuneS-derived entries.
+
 ## Cross-linking source: English Wiktionary via Wiktextract
 
 Auto-accepted links (`basis: "sources_agree"`) compare normalised Rundata
