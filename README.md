@@ -44,6 +44,8 @@ Runic-text Database itself.
   2020-12 JSON Schema for inscription records.
 - [schemas/points.schema.json](schemas/points.schema.json): Draft 2020-12 JSON
   Schema for `points.json`.
+- [schemas/facets.schema.json](schemas/facets.schema.json): Draft 2020-12 JSON
+  Schema for `facets.json`.
 - [schemas/reviewers.schema.json](schemas/reviewers.schema.json): Draft
   2020-12 JSON Schema for `reviewers.yaml`.
 - [reviewers.yaml](reviewers.yaml): Authorized reviewer registry for
