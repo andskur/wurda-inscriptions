@@ -483,7 +483,7 @@ def build_points_data(
         {
             "origin": ORIGIN_PLACED,
             "name": "Wurda village or parish placements",
-            "url": "https://github.com/andskur/wurda-inscriptions",
+            "url": "https://github.com/wurdanet/wurda-inscriptions",
             "licence": "ODbL-1.0 AND DbCL-1.0",
             "note": "Ten approximate village or parish positions used where source coordinates are missing or lie far from the named parish.",
         },
