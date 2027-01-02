@@ -5,7 +5,7 @@ complete and approved by the maintainer.
 
 ## Before release
 
-1. Verify `andskur/wurda-inscriptions` repository visibility decision:
+1. Verify `wurdanet/wurda-inscriptions` repository visibility decision:
    make `wurda-inscriptions` public with the next release when approved.
 2. Confirm Uppsala runforum (`runforum@nordiska.uu.se`) has been notified of
    Wurda's use of the Scandinavian Runic-text Database (`srd2014.zip`,
